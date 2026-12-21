@@ -11,6 +11,14 @@ The revised annual surplus is 2.464 TWh. Adjust for the extra day in 2024 and th
 
 [Calendar adjustment](calendar_levels.csv) · [Rolling comparisons](rolling_check.csv) · [Monthly scope](monthly_scope.csv)
 
+## Energy sources and geographic coverage
+
+Across 94 months from January 2019, solar exceeded wind in 21 and nuclear in 14, and never exceeded hydro, gas or coal. Its largest ratio to hydro was 85.98%. Total renewables exceeded coal in the last 14 of 83 rolling years through October 2026. Subtract China from both series and the count is 83 of 83. Replacing each month of hydro by its previous three same-month mean leaves a final run of 13 overlapping years in the world series. These are energy totals.
+
+A separate fixed panel of 51 economies has observations in each month from July 2022 through October 2026. Emissions intensity fell year over year in 40 of 40 comparisons when weighted by generation, in 30 with equal weights, and in 32 with generation weights after excluding China. Use the original Ember monthly release as an optional argument to breadth.py to validate panel.csv. Both tables are adapted from Ember under CC BY 4.0.
+
+[panel.csv](panel.csv) · `python3 crossings.py && python3 breadth.py`
+
 ## Check the result
 
 Run from this folder with Python 3.10 or later and assertions enabled.
