@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methane signals · 2,000 oil and gas sources</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,sans-serif;color:#152e37;background:#f8f8f3;font-variant-numeric:tabular-nums}
+header{background:#102e36;color:#fafaf4}main,article,footer{max-width:1040px;margin:auto;padding:0 40px}
+nav,.key,.bar,.ctrl,.between{display:flex;align-items:center;gap:16px}nav,.between{justify-content:space-between}
+nav{padding:20px 0;border-bottom:1px solid #ffffff40}nav b,.cap{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:730}
+button,select{font:inherit;font-size:15px;line-height:1.35;color:inherit;background:none;border:1px solid #7a959b;border-radius:5px;padding:8px 14px;cursor:pointer}
+button:hover,button:focus-visible{background:#365361}h1,h2{font-family:Georgia,"Songti SC",serif;letter-spacing:-.032em;line-height:1.09;margin:12px 0 18px;text-wrap:balance}
+h1{font-size:clamp(36px,5.8vw,66px);max-width:905px}h2{font-size:clamp(29px,4vw,42px)}
+header .cap{color:#9ad9c9;margin-top:36px}header p{font-size:19px;color:#dae6e6;margin:0;padding:0 0 35px;max-width:865px}
+section,footer{padding-top:34px;padding-bottom:34px;border-bottom:1px solid #b4c6c2}section>.cap,footer .cap{color:#126356}
+p{max-width:850px;margin:14px 0}.key{margin:15px 0;flex-wrap:wrap;font-size:14px;font-weight:650;gap:6px 25px}.key span:before{content:"";display:inline-block;width:10px;height:10px;background:#007265;border-radius:50%;margin-right:7px}
+.key span+span:before{background:#955432;border-radius:1px}.line{display:grid;grid-template-columns:26% 1fr 15%;align-items:center;gap:18px;padding:16px 0;border-top:1px solid #ced9d6}
+.line strong{line-height:1.35;font-size:16px}.bar{gap:10px;margin:3px 0;line-height:1.55}i{height:10px;display:block;flex:1;background:#e2e9e6;border-radius:2px}i span{display:block;height:100%;background:#007265;border-radius:2px}
+.bar+.bar i span{background:#955432}.bar b{font-size:15px;text-align:right;width:58px}.bar small{font-size:13px;color:#465e64;width:86px;text-align:right}
+.diff{justify-self:end;text-align:right;font-size:26px;font-weight:720;letter-spacing:-.025em}.diff small{display:block;font-size:12px;letter-spacing:0;color:#50656b;font-weight:550}
+.note,footer{color:#405a60;font-size:15px}.warn{padding:14px 19px;background:#f6eadc;border-left:4px solid #a66126}
+.panel{padding:21px 25px;margin-top:24px;background:white;border:1px solid #c8d7d3;border-radius:8px}.ctrl{align-items:end;flex-wrap:wrap;margin-bottom:17px}
+label{font-size:14px;font-weight:650;display:block;max-width:100%}select{display:block;margin-top:6px;max-width:100%;font-weight:480}
+#result p{font-size:15px;margin:10px 0 0}a{color:#005e56;text-decoration-thickness:1px;text-underline-offset:.16em}
+html[lang="en"] [lang="zh-CN"],html[lang="zh-CN"] [lang="en"]{display:none}html[lang="zh-CN"] :is(h1,h2){line-height:1.28;letter-spacing:0}
+@media(max-width:730px){article,main,footer{padding-left:19px;padding-right:19px}.line{grid-template-columns:1fr auto;gap:4px 8px}.line>div:nth-child(2){grid-row:2;grid-column:1/3}.diff{font-size:21px}.diff small{display:inline;margin-left:5px}.panel{padding:13px}.bar{gap:5px}.bar small{width:73px}nav b{font-size:10px}header p{font-size:17px}.ctrl{gap:8px}nav button{white-space:nowrap}.key{font-size:13px}}
+@media print{button{display:none}.line,.panel{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><article><nav><b>Climate &amp; Energy Observatory　/　CH₄</b><button id="toggle">简体中文</button></nav>
+<div class="cap">UNEP · IMEO · MARS　 /　21 DEC 2026</div>
+<h1><span lang="en">Two ways to read a methane alert</span><span lang="zh-CN">同一批甲烷排放源，两个指标给出多大的差距？</span></h1>
+<p lang="en">Across 2,000 oil and gas sources, those with a recorded reply were 38.6 percentage points more likely to be marked “Potentially ceased”. For a recorded detection frequency of zero, the gap was just 1.8 points.</p>
+<p lang="zh-CN">在 2,000 个油气排放源中，有反馈记录的一组被标为“可能已停止”的比例高出 38.6 个百分点。换看检出频率记为零的比例，差距只有 1.8 个百分点。</p></article></header>
+<main>
+<section><div class="cap">01　/　<span lang="en">Across 40 countries</span><span lang="zh-CN">同一份数据，覆盖 40 个国家</span></div>
+<p lang="en">A reply can come from a government or an operator. The two fields below cover six months, but answer different questions. Gaps are calculated before rounding, with the no-reply group as the reference.</p>
+<p lang="zh-CN">反馈可以来自政府或运营方。两个字段都涉及六个月的观测，判定条件不同。差值均以有反馈组减去无反馈记录组，先计算再四舍五入。</p>
+<div class="key"></div><div id="primary"></div>
+<p class="note" lang="en">“Potentially ceased” requires several validated plume-free hyperspectral observations. “In review” means observations await validation. The frequency field divides detections by high-quality observations. The first two rows keep all sources. The third removes 367 unknown frequencies, including 49 with a reply and 318 without one.</p>
+<p class="note" lang="zh-CN">“可能已停止”要求多次高光谱观测未发现羽流并通过验证。“审核中”表示观测仍待验证。检出频率按检出次数与高质量观测次数之比计算。前两行保留全部来源，第三行排除频率未知的 367 个来源，有反馈组排除 49 个，无反馈记录组排除 318 个。</p>
+<p class="warn" lang="en">Neither field confirms a repair. There are no reply dates or validation dates in these tables. The data cannot tell us whether a reply reduced emissions.</p>
+<p class="warn" lang="zh-CN">两个指标都不能确认设备修复。公开表缺少反馈日期和验证日期，无法据此判断反馈是否减少了排放。</p>
+</section>
+<section><div class="cap">02　/　<span lang="en">Follow the denominators</span><span lang="zh-CN">跟踪分母变化</span></div>
+<h2 lang="en">What if both groups recorded zero?</h2><h2 lang="zh-CN">两组的检出频率都为零时呢？</h2>
+<p lang="en">Among 1,037 sources with zero recorded frequency, 393 were marked “Potentially ceased”, 395 were in review, 135 were ongoing and 114 undetermined. The last row compares only the first two statuses. This narrows the question to how the records were classified.</p>
+<p lang="zh-CN">检出频率为零的 1,037 个来源中，393 个标为“可能已停止”，395 个“审核中”，135 个“仍在持续”，114 个“无法判断”。最后一行只保留前两种状态，比较这批记录如何分类。</p>
+<div class="key"></div><div id="zero"></div>
+<p class="note" lang="en">The fields can diverge because they use different criteria and may draw on different observations. The table cannot establish identical coverage, an error, or why a record is still in review.</p>
+<p class="note" lang="zh-CN">两字段的判定条件不同，使用的观测记录也可能不同。表中信息无法证明两组的观测机会相同、记录有误，或判定待审原因。</p></section>
+<section><div class="cap">03　/　<span lang="en">Interactive check</span><span lang="zh-CN">交互复核</span></div>
+<h2 lang="en">How much overlap is there?</h2><h2 lang="zh-CN">真正能放在一起比较的来源有多少？</h2>
+<p lang="en">Start with the 788 sources in the last row. Compare the share marked “Potentially ceased” within groups that have replies on one side and no recorded replies on the other. Both sides use the same weights.</p>
+<p lang="zh-CN">从上一行的 788 个来源出发，按所选条件分层，只在同时有两类反馈记录的层内比较“可能已停止”的占比。两组使用相同的分层权重。</p>
+<div class="panel"><div class="ctrl">
+<label><span lang="en">Compare within</span><span lang="zh-CN">分层条件</span><select id="stratum"></select></label>
+<label><span lang="en">Minimum on each side</span><span lang="zh-CN">每层每组至少几个来源</span><select id="limit"><option>1</option><option>3</option><option>5</option><option>10</option></select></label></div>
+<div class="key"></div><div id="result" role="status" aria-live="polite"></div></div>
+<p class="warn" lang="en">For the same country and first flagged quarter, 233 sources remain and the gap falls to +26.3 points. Require five on each side and only 36 remain across two countries. The gap is then −2.1 points. Each restriction changes the population.</p>
+<p class="warn" lang="zh-CN">限定同一国家和首次标记季度后，剩 233 个来源，差距缩至 +26.3 个百分点。要求每层每组至少 5 个来源后只剩 2 国的 36 个，差距为 −2.1 个百分点。每次收紧条件都改变了比较对象。</p>
+<p class="note" lang="en">The first flag refers to the earliest satellite observation marked as notified, not the date the alert was sent. Each stratum receives weight a × b / (a + b) for group sizes a and b. Removing one country at a time tests sensitivity, without giving a confidence interval.</p>
+<p class="note" lang="zh-CN">首次标记季度取自最早带通报标记的卫星观测，不能当作发出通报的季度。每层两组人数为 a 和 b，权重为 a × b / (a + b)。逐国剔除的范围反映结果对样本的敏感性，不能当作置信区间。</p></section>
+<section><div class="cap">04　/　<span lang="en">Time check</span><span lang="zh-CN">时间对照</span></div>
+<h2 lang="en">The groups differed before the first flag</h2><h2 lang="zh-CN">首次标记之前，两组已有差异</h2>
+<p lang="en">For 1,022 sources with a full year of calendar time through 31 October 2026, count whether a satellite saw at least one plume in each window. Day zero is the first flagged observation. No window is anchored to a reply.</p>
+<p lang="zh-CN">截至 2026 年 10 月 31 日，有 1,022 个来源距首次标记观测至少一年。以这次观测为第 0 天，计算各时段至少一次观测到羽流的比例。无法用反馈日期对齐。</p>
+<div class="key"></div><div id="windows"></div>
+<p class="note" lang="en">Compare groups within a row. Windows differ in length, and elapsed days do not measure satellite coverage. The groups are defined by reply status at download, even for earlier observations.</p>
+<p class="note" lang="zh-CN">请在同一行内比较。各时段长短不同，经过的天数也不能代表卫星观测次数。所有分组均使用下载时的反馈状态，包括对早期观测的比较。</p></section>
+</main><footer><div class="cap">05　/　<span lang="en">Sources and reuse</span><span lang="zh-CN">来源与再利用</span></div>
+<p lang="en">Independent analysis of the UN Environment Programme’s International Methane Emissions Observatory, Methane Alert and Response System. Of 4,445 sources in the public data, 2,397 had a notification. Feedback tracking did not apply to 397 of those. We tabulated the remaining 2,000 once each, joining 32,685 plume records by source. See the definitions PDF in the archive for all status labels.</p>
+<p lang="zh-CN">本研究独立分析联合国环境规划署国际甲烷排放观测站的甲烷预警与响应系统数据。公开表共 4,445 个来源，其中 2,397 个有通报，排除反馈追踪不适用的 397 个，剩余 2,000 个各计一次。按来源关联 32,685 条羽流记录。完整状态定义见压缩包中的说明文件。</p>
+<p><a href="https://methanedata.unep.org/download-dataset">UNEP data</a> · <a href="https://unepazeconomyadlsstorage.blob.core.windows.net/public/unep_methanedata_detected_plumes_csv.zip">CSV + definitions PDF</a> · <a href="https://methanedata.unep.org/frequently-asked-questions">FAQ</a> · <a href="https://wedocs.unep.org/server/api/core/bitstreams/3f416788-e9e0-45a2-9ca1-5afe10d8960e/content">MARS briefing</a></p>
+<p>UNEP IMEO MARS · 2026-12-21 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <span lang="en">Adapted, grouped and translated. No endorsement implied.</span><span lang="zh-CN">已分组、分析和翻译。未获官方背书。</span></p></footer>
+<script>
+const d=__DATA__,el=k=>document.getElementById(k),fmt=x=>Number(x).toFixed(1),sign=x=>(x>0?'+':x<0?'−':'')+fmt(Math.abs(x));
+let cn=location.hash==='#zh';const t=(a,b)=>cn?b:a;
+function line(name,r,count=true){
+ let bars=['yes','no'].map(k=>'<div class="bar"><i aria-hidden="true"><span style="width:'+r[k+'_pct']+'%"></span></i><b>'+fmt(r[k+'_pct'])+'%</b><small>'+(count?r[k+'_n']+'/':'n = ')+r[k+'_total']+'</small></div>').join('');
+ return '<div class="line"><strong>'+name+'</strong><div>'+bars+'</div><div class="diff">'+sign(r.gap_pp)+'<small>'+t('pp','百分点')+'</small></div></div>'
+}
+function render(){
+ document.documentElement.lang=cn?'zh-CN':'en';el('toggle').textContent=t('简体中文','English');
+ document.title=t('Two ways to read a methane alert','甲烷预警的两个指标')+' · MARS';
+ document.querySelectorAll('.key').forEach(k=>k.innerHTML='<span>'+t('Reply recorded','有反馈记录')+'</span><span>'+t('No reply recorded','无反馈记录')+'</span>');
+ let v=el('stratum').value||'1';
+ el('stratum').innerHTML=[t('Country','国家'),t('Country + first flagged quarter','国家 + 首次标记季度'),t('Country + last plume quarter','国家 + 最近羽流季度'),t('Country + source type','国家 + 来源类型')].map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('');
+ el('stratum').value=v;
+ const draw=(k,n)=>line(n,d.r[k]);
+ el('primary').innerHTML=draw('tracked/potential',t('Potentially ceased','可能已停止'))+draw('tracked/zero',t('Zero frequency · all sources','检出频率为零 · 全部来源'))+draw('known_frequency/zero',t('Zero frequency · known values','检出频率为零 · 频率已知'));
+ el('zero').innerHTML=draw('zero_frequency/potential',t('Potentially ceased','可能已停止'))+draw('zero_frequency/pending',t('In review','审核中'))+draw('zero_two/potential',t('Potentially ceased · two statuses only','可能已停止 · 只留两种状态'));
+ el('windows').innerHTML=d.w.map((r,i)=>line([t('180 days before','此前 180 天'),...['1–30','31–90','91–180','181–365'].map(x=>t('Days '+x,'第 '+x+' 天'))][i],r)).join('');
+ compare()
+}
+function compare(){
+ const r=d.m[el('stratum').value+'/'+el('limit').value];
+ if(!r){el('result').textContent=t('No stratum qualifies. A gap cannot be estimated.','没有符合条件的分层，无法估算差距。');return}
+ const n=r.yes_total+r.no_total;
+ el('result').innerHTML=line(t('Weighted shares','加权占比'),r,false)+'<p>'+n+'/788 '+t('sources in ',' 个来源，')+r.cells+t(' strata across ',' 层，')+r.countries+t(' countries.',' 个国家。')+'</p><p>'+t('Strata with positive / negative / zero gaps　','正差 / 负差 / 持平的层数　')+[r.positive,r.negative,r.equal].join(' / ')+'</p>'+(r.countries>1?'<p>'+t('Leave-one-country-out range　','逐国剔除范围　')+sign(r.drop_country_low)+' '+t('to','至')+' '+sign(r.drop_country_high)+t(' pp',' 个百分点')+'</p>':'')
+}
+el('toggle').onclick=()=>{cn=!cn;render()};el('limit').onchange=el('stratum').onchange=compare;render()
+</script></html>

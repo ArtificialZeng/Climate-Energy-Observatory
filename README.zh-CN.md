@@ -12,6 +12,7 @@
 
 | 专题 | 主要发现 | 证据 |
 | --- | --- | --- |
+| [甲烷预警的两个指标](studies/MethaneSignals/README.zh-CN.md) | 有无反馈两组的“可能已停止”占比相差 38.6 个百分点，检出频率记为零的比例相差 1.8 个百分点。无法据此判定反馈的效果。 | [计数](studies/MethaneSignals/cells.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneSignals/MethaneSignals.html) |
 | [风光发电增量跨过 100% 的结论有多稳](studies/PowerShift/README.zh-CN.md) | 两次发布中，2025 年全球风光发电增量与需求增量之比从 98.99% 变为 100.29%。 | [数据](studies/PowerShift/bridge.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/PowerShift/PowerShift.html) |
 | [卫星何时会再看到同一甲烷来源](studies/MethaneReturn/README.zh-CN.md) | 2025 年高频组的 50 个来源中，40 个在次年观察期再次出现。只用 Sentinel-2 选点，再用其他平台复核，有 36 个中的 29 个再次出现。 | [数据](studies/MethaneReturn/standardization.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneReturn/MethaneReturn.html) |
 | [四个近期海冰低值为何取决于截止月份](studies/IceWindows/README.zh-CN.md) | 若以 11 月截止，最近四个十二个月窗口在两极合计海冰范围和面积上均为最低四期。其余十个可检验截止月均未复现。 | [数据](studies/IceWindows/monthly_ranks.csv) |
@@ -30,14 +31,21 @@
 * [固定复看 50 个来源的回测](studies/MethaneReturn/README.zh-CN.md) · [CSV](studies/MethaneReturn/budget_inputs.csv)
 * [连续七个日最低温达标日](studies/HeatCheck/README.zh-CN.md) · [CSV](studies/HeatCheck/streaks.csv)
 
+* [是否由某一个月主导？](studies/IceWindows/README.zh-CN.md)　固定 11 月截止后，逐次剔除一个日历月，**12 次**两极合计范围和面积都保留原有排序结论。
+
+* [发电总排放如何变化？](studies/PowerShift/README.zh-CN.md)　全球发电碳强度连续 40 个月同比下降，其中 **27 个月**总排放同比增加。
+
+* [首尾改善，意味着每年都改善吗？](studies/PowerShift/README.zh-CN.md)　截至 2026 年 10 月，首尾对比有 51 个中的 22 个增发电且降排放，三次同比都做到的为零。
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
 
 ~~~sh
-(cd studies/PowerShift && python3 check.py && python3 revisions.py && python3 calendar_check.py && python3 windows.py)
+(cd studies/MethaneSignals && python3 audit.py && python3 sql_check.py && python3 windows.py)
+(cd studies/PowerShift && python3 check.py && python3 revisions.py && python3 calendar_check.py && python3 windows.py && python3 total_change.py && python3 endpoints.py)
 (cd studies/MethaneReturn && python3 recount.py && python3 standardize.py && python3 thresholds.py)
-(cd studies/IceWindows && python3 check.py)
+(cd studies/IceWindows && python3 check.py && python3 omit_month.py)
 (cd studies/HeatCheck && python3 verify.py)
 ~~~
 

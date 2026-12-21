@@ -1,0 +1,1564 @@
+country_group,source_type_group,first_flag_quarter,last_plume_quarter,quiet_7mo,feedback,status,frequency,sources
+C01,T05,2024Q2,2026Q3,0,No,Potentially ceased,persistent,1
+C01,T05,2024Q2,2026Q4,0,Yes,Ongoing,sporadic,1
+C01,T05,2024Q3,2024Q3,1,Yes,Potentially ceased,absent,1
+C01,T05,2024Q3,2025Q4,1,No,Potentially ceased,absent,1
+C01,T05,2024Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C01,T05,2024Q3,2026Q3,0,No,Potentially ceased,Undetermined,1
+C01,T05,2024Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C01,T05,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C01,T05,2024Q4,2025Q2,1,No,Potentially ceased,absent,1
+C01,T05,2024Q4,2025Q4,1,No,In review,absent,1
+C01,T05,2024Q4,2026Q3,0,No,Potentially ceased,sporadic,1
+C01,T05,2024Q4,2026Q4,0,No,Ongoing,sporadic,1
+C01,T05,2025Q1,2025Q3,1,No,Potentially ceased,absent,1
+C01,T05,2025Q1,2026Q3,0,No,Undetermined,sporadic,1
+C01,T05,2025Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C01,T05,2025Q2,2026Q3,0,No,Undetermined,sporadic,1
+C01,T05,2025Q2,2026Q4,0,No,Ongoing,persistent,1
+C01,T05,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C01,T05,2025Q3,2025Q4,1,No,In review,absent,1
+C01,T05,2025Q3,2026Q1,1,No,In review,absent,1
+C01,T05,2025Q3,2026Q2,1,No,Potentially ceased,absent,1
+C01,T05,2025Q4,2025Q4,1,No,In review,absent,2
+C01,T05,2025Q4,2026Q1,1,No,Ongoing,absent,2
+C01,T05,2025Q4,2026Q2,0,No,Ongoing,absent,1
+C01,T05,2025Q4,2026Q4,0,No,Ongoing,persistent,1
+C01,T05,2026Q1,2026Q1,1,No,In review,absent,2
+C01,T05,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C01,T05,2026Q1,2026Q2,0,No,Potentially ceased,sporadic,1
+C01,T05,2026Q1,2026Q2,1,No,In review,absent,1
+C01,T05,2026Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C01,T05,2026Q1,2026Q3,0,No,Ongoing,sporadic,1
+C01,T05,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C01,T05,2026Q2,2026Q2,0,No,Potentially ceased,absent,1
+C01,T05,2026Q2,2026Q2,0,No,Undetermined,sporadic,1
+C01,T05,2026Q2,2026Q2,1,No,Ongoing,absent,1
+C01,T05,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C01,T05,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C01,T05,2026Q2,2026Q3,0,No,Ongoing,sporadic,1
+C01,T05,2026Q2,2026Q4,0,No,Ongoing,sporadic,1
+C01,T05,2026Q3,2026Q3,0,No,In review,Undetermined,2
+C01,T05,2026Q3,2026Q3,0,No,In review,sporadic,1
+C01,T05,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C01,T05,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C01,T05,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C01,T05,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C01,T05,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C01,T05,2026Q3,2026Q4,0,No,Ongoing,absent,1
+C01,T05,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C01,T05,2026Q3,2026Q4,0,No,Undetermined,sporadic,1
+C01,T05,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C01,T05,2026Q4,2026Q4,0,No,Undetermined,Undetermined,1
+C01,T07,2024Q2,2024Q4,1,Yes,Potentially ceased,absent,1
+C01,T07,2024Q2,2026Q4,0,No,Undetermined,sporadic,1
+C01,T07,2024Q3,2024Q4,1,No,Potentially ceased,absent,1
+C01,T07,2024Q3,2024Q4,1,Yes,Potentially ceased,absent,1
+C01,T07,2024Q3,2026Q1,1,No,In review,absent,1
+C01,T07,2024Q3,2026Q3,0,No,In review,sporadic,1
+C01,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,3
+C01,T07,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C01,T07,2024Q4,2025Q3,1,No,In review,absent,1
+C01,T07,2024Q4,2025Q4,1,No,Potentially ceased,absent,1
+C01,T07,2024Q4,2026Q3,0,Yes,Undetermined,sporadic,1
+C01,T07,2025Q1,2025Q1,1,No,In review,absent,4
+C01,T07,2025Q1,2025Q1,1,No,Ongoing,absent,1
+C01,T07,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C01,T07,2025Q1,2025Q1,1,No,Undetermined,absent,1
+C01,T07,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,2
+C01,T07,2025Q1,2025Q2,1,No,In review,absent,1
+C01,T07,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C01,T07,2025Q1,2025Q4,1,No,Undetermined,absent,1
+C01,T07,2025Q2,2025Q2,1,No,In review,absent,13
+C01,T07,2025Q2,2025Q2,1,No,Ongoing,absent,2
+C01,T07,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C01,T07,2025Q2,2025Q3,1,No,In review,absent,1
+C01,T07,2025Q2,2025Q4,1,No,In review,absent,1
+C01,T07,2025Q2,2025Q4,1,No,Potentially ceased,absent,1
+C01,T07,2025Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C01,T07,2025Q3,2025Q3,1,No,In review,absent,2
+C01,T07,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C01,T07,2025Q3,2026Q1,1,No,Potentially ceased,absent,1
+C01,T07,2025Q3,2026Q2,0,No,In review,sporadic,1
+C01,T07,2025Q3,2026Q2,1,No,In review,absent,1
+C01,T07,2025Q3,2026Q3,0,No,Ongoing,sporadic,1
+C01,T07,2025Q3,2026Q4,0,No,Ongoing,persistent,1
+C01,T07,2025Q4,2025Q4,1,No,In review,absent,10
+C01,T07,2025Q4,2025Q4,1,No,Ongoing,absent,2
+C01,T07,2025Q4,2025Q4,1,No,Potentially ceased,absent,2
+C01,T07,2025Q4,2025Q4,1,No,Undetermined,absent,2
+C01,T07,2025Q4,2026Q1,1,No,In review,absent,1
+C01,T07,2025Q4,2026Q1,1,No,Ongoing,absent,1
+C01,T07,2025Q4,2026Q3,0,No,In review,frequent,1
+C01,T07,2025Q4,2026Q3,0,No,Ongoing,Undetermined,1
+C01,T07,2025Q4,2026Q4,0,No,Ongoing,persistent,1
+C01,T07,2025Q4,2026Q4,0,No,Ongoing,sporadic,3
+C01,T07,2026Q1,2026Q1,1,No,In review,absent,8
+C01,T07,2026Q1,2026Q1,1,No,Ongoing,absent,5
+C01,T07,2026Q1,2026Q1,1,No,Potentially ceased,absent,3
+C01,T07,2026Q1,2026Q1,1,No,Undetermined,absent,1
+C01,T07,2026Q1,2026Q2,0,No,Ongoing,sporadic,1
+C01,T07,2026Q1,2026Q2,1,No,In review,absent,1
+C01,T07,2026Q1,2026Q3,0,No,In review,Undetermined,1
+C01,T07,2026Q1,2026Q3,0,No,In review,absent,1
+C01,T07,2026Q1,2026Q3,0,No,In review,sporadic,1
+C01,T07,2026Q1,2026Q4,0,No,Ongoing,persistent,1
+C01,T07,2026Q1,2026Q4,0,No,Ongoing,sporadic,1
+C01,T07,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C01,T07,2026Q2,2026Q2,0,No,In review,absent,1
+C01,T07,2026Q2,2026Q2,0,No,In review,frequent,1
+C01,T07,2026Q2,2026Q2,0,No,In review,sporadic,2
+C01,T07,2026Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C01,T07,2026Q2,2026Q2,0,No,Ongoing,sporadic,2
+C01,T07,2026Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C01,T07,2026Q2,2026Q2,1,No,In review,absent,4
+C01,T07,2026Q2,2026Q2,1,No,Ongoing,absent,2
+C01,T07,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C01,T07,2026Q2,2026Q3,0,No,Ongoing,sporadic,1
+C01,T07,2026Q2,2026Q3,0,No,Potentially ceased,frequent,1
+C01,T07,2026Q2,2026Q4,0,No,Ongoing,sporadic,2
+C01,T07,2026Q3,2026Q3,0,No,Blank,Undetermined,1
+C01,T07,2026Q3,2026Q3,0,No,In review,Undetermined,5
+C01,T07,2026Q3,2026Q3,0,No,In review,absent,5
+C01,T07,2026Q3,2026Q3,0,No,In review,sporadic,3
+C01,T07,2026Q3,2026Q3,0,No,Ongoing,Undetermined,3
+C01,T07,2026Q3,2026Q3,0,No,Ongoing,absent,2
+C01,T07,2026Q3,2026Q3,0,No,Ongoing,sporadic,6
+C01,T07,2026Q3,2026Q3,0,No,Potentially ceased,frequent,1
+C01,T07,2026Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C01,T07,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C01,T07,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C01,T07,2026Q3,2026Q4,0,No,Ongoing,Undetermined,2
+C01,T07,2026Q3,2026Q4,0,No,Ongoing,persistent,2
+C01,T07,2026Q3,2026Q4,0,No,Undetermined,absent,1
+C01,T07,2026Q4,2026Q4,0,No,Ongoing,Undetermined,10
+C01,T07,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C01,T07,2026Q4,2026Q4,0,No,Ongoing,sporadic,6
+C01,T07,2026Q4,2026Q4,0,No,Undetermined,sporadic,1
+C01,T08,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C01,T10,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C01,T10,2025Q2,2026Q3,0,No,In review,Undetermined,1
+C01,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C01,T10,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C01,T11,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C01,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C01,T11,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C01,T11,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C01,T11,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C01,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C01,T11,2026Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C01,T11,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C01,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C01,T11,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C01,T11,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C01,T11,2026Q4,2026Q4,0,No,Potentially ceased,sporadic,1
+C01,T11,2026Q4,2026Q4,0,No,Undetermined,absent,1
+C01,T15,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C01,T15,2026Q3,2026Q4,0,No,Ongoing,Undetermined,1
+C01,T17,2024Q2,2026Q4,0,No,Undetermined,sporadic,1
+C01,T17,2025Q1,2025Q1,1,No,In review,absent,1
+C01,T17,2025Q3,2026Q4,0,No,Undetermined,absent,1
+C01,T17,2026Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C01,T17,2026Q3,2026Q3,0,No,In review,absent,1
+C01,T17,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C01,T17,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C01,T17,2026Q3,2026Q4,0,No,Undetermined,sporadic,1
+C01,T17,2026Q4,2026Q4,0,No,Undetermined,absent,1
+C01,T17,2026Q4,2026Q4,0,No,Undetermined,sporadic,1
+C01,T20,2026Q3,2026Q3,0,No,In review,absent,1
+C01,T20,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C01,T20,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C01,T22,2025Q2,2025Q2,1,No,In review,absent,1
+C01,T22,2025Q4,2025Q4,1,No,In review,absent,1
+C01,T22,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C01,T22,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C01,T22,2026Q2,2026Q2,1,No,In review,absent,2
+C01,T22,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C01,T22,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C01,T25,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C01,T25,2025Q4,2025Q4,1,No,In review,absent,1
+C01,T25,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C01,T26,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C02,T18,2024Q1,2025Q4,1,Yes,Potentially ceased,absent,1
+C02,T18,2025Q1,2026Q1,1,Yes,Undetermined,absent,1
+C03,T01,2025Q4,2025Q4,1,Yes,Undetermined,absent,1
+C03,T03,2026Q4,2026Q4,0,No,Potentially ceased,Undetermined,1
+C03,T05,2024Q2,2026Q3,0,Yes,Potentially ceased,absent,1
+C03,T05,2025Q1,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C03,T05,2025Q4,2026Q2,1,Yes,Potentially ceased,absent,1
+C03,T05,2025Q4,2026Q4,0,Yes,Undetermined,Undetermined,1
+C03,T05,2026Q1,2026Q4,0,Yes,Ongoing,Undetermined,1
+C03,T05,2026Q2,2026Q2,1,Yes,Undetermined,Undetermined,1
+C03,T05,2026Q3,2026Q3,0,Yes,Undetermined,sporadic,1
+C03,T06,2023Q1,2023Q1,1,Yes,Potentially ceased,absent,1
+C03,T06,2024Q1,2024Q1,1,Yes,Potentially ceased,absent,1
+C03,T06,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C03,T07,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C03,T07,2025Q1,2026Q4,0,Yes,Potentially ceased,sporadic,1
+C03,T07,2026Q3,2026Q3,0,Yes,Potentially ceased,absent,1
+C03,T08,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C03,T08,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C03,T08,2026Q3,2026Q3,0,Yes,Ongoing,absent,1
+C03,T08,2026Q3,2026Q3,0,Yes,Potentially ceased,absent,1
+C03,T08,2026Q3,2026Q4,0,Yes,Ongoing,absent,1
+C03,T10,2025Q1,2025Q1,1,Yes,Undetermined,absent,1
+C03,T10,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,2
+C03,T11,2026Q3,2026Q3,0,Yes,In review,Undetermined,1
+C03,T11,2026Q3,2026Q3,0,Yes,In review,absent,2
+C03,T11,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C03,T11,2026Q3,2026Q3,0,Yes,Ongoing,absent,1
+C03,T11,2026Q4,2026Q4,0,Yes,Potentially ceased,sporadic,1
+C03,T16,2026Q3,2026Q3,0,Yes,In review,absent,1
+C03,T16,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C03,T17,2026Q3,2026Q3,0,Yes,Potentially ceased,absent,1
+C03,T20,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C03,T20,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C03,T20,2026Q1,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C03,T20,2026Q3,2026Q3,0,Yes,In review,absent,1
+C03,T20,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C03,T20,2026Q3,2026Q3,0,Yes,Ongoing,absent,1
+C03,T20,2026Q3,2026Q3,0,Yes,Potentially ceased,absent,1
+C03,T22,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C03,T25,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C03,T25,2026Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C04,T08,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C04,T09,2025Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C04,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C04,T22,2025Q2,2025Q2,1,No,In review,absent,1
+C04,T25,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C04,T25,2026Q4,2026Q4,0,Yes,Ongoing,absent,1
+C04,T25,2026Q4,2026Q4,0,Yes,Ongoing,sporadic,1
+C05,T07,2024Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C05,T07,2025Q2,2025Q3,1,Yes,Potentially ceased,absent,1
+C05,T08,2025Q2,2026Q3,0,Yes,Ongoing,persistent,1
+C05,T08,2025Q3,2026Q3,0,Yes,In review,absent,1
+C05,T08,2026Q3,2026Q3,0,Yes,Ongoing,absent,2
+C05,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C05,T10,2026Q3,2026Q3,0,Yes,Ongoing,absent,1
+C05,T11,2024Q2,2026Q2,0,Yes,In review,frequent,1
+C05,T11,2024Q2,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C05,T11,2024Q3,2025Q2,1,No,Potentially ceased,absent,1
+C05,T11,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C05,T15,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C05,T17,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C05,T18,2024Q3,2024Q3,1,Yes,Potentially ceased,absent,3
+C05,T18,2024Q3,2025Q2,1,Yes,Potentially ceased,absent,1
+C05,T18,2024Q3,2026Q2,0,Yes,In review,sporadic,2
+C05,T18,2024Q3,2026Q2,0,Yes,Potentially ceased,sporadic,2
+C05,T18,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,6
+C05,T18,2025Q2,2026Q2,0,Yes,In review,frequent,1
+C05,T18,2026Q2,2026Q2,0,Yes,In review,Undetermined,1
+C05,T18,2026Q2,2026Q2,0,Yes,In review,sporadic,2
+C05,T18,2026Q2,2026Q2,0,Yes,Ongoing,Undetermined,1
+C05,T18,2026Q2,2026Q2,0,Yes,Ongoing,frequent,1
+C05,T21,2024Q2,2026Q3,0,Yes,Ongoing,persistent,1
+C05,T25,2026Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C06,T05,2025Q3,2025Q3,1,Yes,In review,absent,1
+C06,T05,2026Q3,2026Q3,0,Yes,In review,absent,1
+C06,T06,2026Q3,2026Q3,0,No,In review,absent,1
+C06,T07,2026Q3,2026Q3,0,Yes,In review,absent,1
+C06,T08,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C06,T11,2025Q4,2025Q4,1,No,In review,absent,1
+C06,T11,2026Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C06,T11,2026Q3,2026Q3,0,No,In review,absent,1
+C06,T11,2026Q3,2026Q3,0,Yes,Blank,Undetermined,1
+C06,T15,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C06,T15,2026Q4,2026Q4,0,Yes,Blank,Undetermined,1
+C06,T17,2024Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C06,T17,2024Q3,2025Q2,1,Yes,In review,absent,1
+C06,T17,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C06,T17,2025Q2,2026Q3,0,Yes,In review,sporadic,1
+C06,T17,2025Q4,2025Q4,1,Yes,In review,absent,1
+C06,T17,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C06,T17,2025Q4,2026Q1,1,Yes,Potentially ceased,absent,1
+C06,T17,2026Q3,2026Q3,0,No,Potentially ceased,absent,1
+C06,T20,2026Q3,2026Q3,0,Yes,Blank,Undetermined,1
+C06,T22,2025Q2,2025Q2,1,Yes,In review,absent,1
+C07,T03,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C07,T18,2025Q4,2025Q4,1,Yes,Ongoing,absent,3
+C07,T18,2025Q4,2025Q4,1,Yes,Potentially ceased,Undetermined,1
+C07,T18,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,4
+C07,T18,2025Q4,2025Q4,1,Yes,Undetermined,absent,2
+C07,T18,2025Q4,2026Q1,1,Yes,Potentially ceased,absent,1
+C08,T03,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C08,T16,2026Q2,2026Q2,1,Yes,Potentially ceased,absent,1
+C08,T16,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C08,T16,2026Q4,2026Q4,0,Yes,Ongoing,Undetermined,1
+C08,T20,2026Q2,2026Q2,1,Yes,Potentially ceased,absent,1
+C09,T05,2025Q1,2025Q1,1,No,In review,absent,1
+C09,T05,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C09,T05,2025Q2,2025Q2,1,No,In review,absent,1
+C09,T05,2025Q2,2025Q2,1,No,Ongoing,Undetermined,1
+C09,T05,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C09,T05,2025Q2,2025Q4,1,No,Ongoing,Undetermined,1
+C09,T05,2025Q2,2026Q2,0,No,In review,Undetermined,1
+C09,T05,2025Q4,2026Q1,1,No,Ongoing,absent,1
+C09,T05,2026Q1,2026Q3,0,No,Ongoing,persistent,1
+C09,T05,2026Q3,2026Q3,0,No,In review,sporadic,1
+C09,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C09,T05,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C09,T06,2025Q1,2025Q1,1,No,In review,absent,1
+C09,T06,2025Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C09,T07,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C09,T10,2024Q3,2025Q4,1,No,Ongoing,Undetermined,1
+C09,T10,2024Q4,2024Q4,1,No,Potentially ceased,Undetermined,1
+C09,T10,2024Q4,2024Q4,1,No,Potentially ceased,absent,2
+C09,T10,2024Q4,2025Q2,1,No,Potentially ceased,absent,1
+C09,T10,2024Q4,2026Q2,1,No,Ongoing,Undetermined,1
+C09,T10,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C09,T10,2025Q1,2025Q3,1,No,In review,absent,1
+C09,T10,2025Q1,2025Q3,1,No,Potentially ceased,absent,1
+C09,T10,2025Q1,2026Q1,1,No,Ongoing,absent,1
+C09,T10,2025Q2,2025Q2,1,No,In review,absent,1
+C09,T10,2025Q2,2025Q2,1,No,Potentially ceased,Undetermined,1
+C09,T10,2025Q3,2025Q3,1,No,Ongoing,Undetermined,1
+C09,T10,2025Q3,2025Q4,1,No,Undetermined,Undetermined,1
+C09,T10,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C09,T10,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C09,T11,2025Q4,2025Q4,1,No,Ongoing,Undetermined,2
+C09,T11,2025Q4,2025Q4,1,No,Ongoing,absent,1
+C09,T11,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C09,T11,2025Q4,2026Q1,1,No,Potentially ceased,Undetermined,1
+C09,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C09,T11,2026Q2,2026Q2,1,No,Ongoing,Undetermined,1
+C09,T11,2026Q3,2026Q3,0,No,In review,frequent,1
+C09,T11,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C09,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C09,T12,2026Q1,2026Q1,1,No,Ongoing,absent,2
+C09,T12,2026Q1,2026Q1,1,No,Undetermined,absent,3
+C09,T12,2026Q2,2026Q2,1,No,Ongoing,absent,1
+C09,T12,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C09,T15,2025Q4,2025Q4,1,No,Ongoing,Undetermined,1
+C09,T15,2025Q4,2025Q4,1,No,Potentially ceased,absent,3
+C09,T15,2025Q4,2026Q2,1,No,Ongoing,Undetermined,1
+C09,T16,2026Q4,2026Q4,0,No,Potentially ceased,absent,1
+C09,T17,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C09,T20,2025Q1,2025Q2,1,No,In review,absent,1
+C09,T20,2025Q1,2025Q3,1,No,Potentially ceased,absent,1
+C09,T20,2026Q1,2026Q1,1,No,Undetermined,Undetermined,1
+C09,T20,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C09,T21,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C09,T22,2025Q1,2025Q1,1,No,In review,absent,1
+C09,T22,2025Q1,2025Q1,1,No,Potentially ceased,Undetermined,1
+C09,T22,2025Q1,2025Q2,1,No,In review,absent,1
+C09,T22,2025Q1,2025Q3,1,No,Potentially ceased,absent,1
+C09,T22,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C09,T22,2026Q2,2026Q2,1,No,Ongoing,Undetermined,1
+C09,T25,2024Q4,2024Q4,1,No,Potentially ceased,absent,2
+C09,T25,2024Q4,2026Q1,1,No,Potentially ceased,Undetermined,1
+C09,T25,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C09,T25,2025Q2,2025Q2,1,No,Potentially ceased,Undetermined,2
+C09,T25,2025Q3,2025Q3,1,No,Ongoing,Undetermined,2
+C09,T25,2025Q4,2025Q4,1,No,Undetermined,Undetermined,1
+C09,T25,2025Q4,2025Q4,1,No,Undetermined,absent,1
+C09,T25,2026Q1,2026Q1,1,No,Ongoing,Undetermined,1
+C09,T25,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C09,T25,2026Q1,2026Q1,1,No,Undetermined,Undetermined,1
+C09,T25,2026Q1,2026Q2,0,No,In review,frequent,1
+C09,T25,2026Q1,2026Q3,0,No,In review,frequent,1
+C09,T25,2026Q1,2026Q3,0,No,Ongoing,frequent,1
+C09,T25,2026Q2,2026Q2,1,No,Ongoing,Undetermined,2
+C09,T25,2026Q2,2026Q3,0,No,Ongoing,Undetermined,1
+C09,T25,2026Q2,2026Q3,0,No,Ongoing,persistent,1
+C09,T25,2026Q3,2026Q3,0,No,In review,sporadic,1
+C09,T25,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C09,T26,2026Q1,2026Q1,1,No,In review,Undetermined,1
+C10,T20,2026Q3,2026Q3,0,Yes,Undetermined,Undetermined,1
+C11,T05,2024Q1,2024Q4,1,No,Potentially ceased,absent,1
+C11,T05,2025Q2,2026Q3,0,Yes,Ongoing,persistent,1
+C11,T05,2026Q1,2026Q1,1,No,In review,absent,1
+C11,T05,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C11,T07,2024Q2,2026Q3,0,No,In review,sporadic,2
+C11,T07,2024Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C11,T07,2024Q3,2026Q1,1,No,In review,absent,1
+C11,T07,2024Q4,2025Q1,1,No,In review,absent,1
+C11,T07,2024Q4,2026Q4,0,No,Ongoing,frequent,1
+C11,T07,2025Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C11,T07,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C11,T07,2025Q3,2026Q3,0,No,In review,sporadic,1
+C11,T07,2025Q4,2025Q4,1,No,In review,absent,1
+C11,T07,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C11,T07,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C11,T07,2026Q1,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C11,T07,2026Q2,2026Q3,0,No,In review,sporadic,1
+C11,T07,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C11,T07,2026Q3,2026Q3,0,No,In review,sporadic,2
+C11,T08,2024Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C11,T08,2024Q2,2026Q4,0,No,Ongoing,persistent,1
+C11,T11,2026Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C11,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C11,T15,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C11,T16,2025Q4,2025Q4,1,No,Ongoing,absent,1
+C11,T16,2025Q4,2025Q4,1,No,Undetermined,absent,1
+C11,T20,2025Q2,2026Q1,1,No,Ongoing,absent,1
+C11,T25,2026Q2,2026Q2,0,No,Potentially ceased,Undetermined,1
+C11,T26,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C12,T02,2024Q1,2026Q1,1,No,Potentially ceased,Undetermined,1
+C12,T05,2024Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C12,T08,2024Q2,2026Q2,1,No,Potentially ceased,Undetermined,1
+C12,T08,2024Q2,2026Q2,1,No,Potentially ceased,absent,1
+C12,T08,2026Q1,2026Q1,1,No,In review,absent,1
+C12,T10,2024Q3,2025Q1,1,No,Ongoing,Undetermined,1
+C12,T10,2024Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C12,T10,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C12,T11,2024Q1,2026Q3,0,Yes,Ongoing,sporadic,1
+C12,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C12,T11,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C12,T11,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C12,T17,2024Q2,2025Q4,1,No,In review,absent,1
+C12,T20,2025Q3,2026Q2,1,No,Undetermined,Undetermined,1
+C12,T24,2024Q2,2026Q2,1,No,Undetermined,Undetermined,1
+C12,T25,2024Q3,2026Q1,1,No,In review,absent,1
+C12,T25,2026Q1,2026Q1,1,No,In review,absent,2
+C12,T25,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C13,T03,2026Q2,2026Q2,0,No,In review,absent,1
+C13,T03,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T05,2023Q3,2026Q3,0,No,Ongoing,sporadic,1
+C13,T05,2023Q4,2025Q4,1,No,In review,absent,1
+C13,T05,2024Q2,2025Q1,1,No,Potentially ceased,absent,1
+C13,T05,2024Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C13,T05,2024Q2,2026Q2,1,No,In review,absent,1
+C13,T05,2024Q2,2026Q3,0,No,Ongoing,frequent,1
+C13,T05,2024Q2,2026Q3,0,No,Ongoing,sporadic,1
+C13,T05,2024Q2,2026Q4,0,No,Ongoing,persistent,1
+C13,T05,2024Q3,2026Q2,1,No,Ongoing,absent,1
+C13,T05,2024Q4,2024Q4,1,No,In review,absent,1
+C13,T05,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C13,T05,2024Q4,2025Q4,1,No,Potentially ceased,absent,1
+C13,T05,2024Q4,2026Q2,0,No,Ongoing,sporadic,1
+C13,T05,2025Q1,2025Q2,1,No,Undetermined,absent,1
+C13,T05,2025Q2,2025Q2,1,No,Ongoing,Undetermined,1
+C13,T05,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C13,T05,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C13,T05,2025Q2,2025Q4,1,No,In review,absent,1
+C13,T05,2025Q2,2025Q4,1,No,Potentially ceased,absent,2
+C13,T05,2025Q2,2026Q1,1,No,In review,absent,1
+C13,T05,2025Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T05,2025Q2,2026Q3,0,No,Ongoing,frequent,1
+C13,T05,2025Q2,2026Q4,0,No,Ongoing,frequent,1
+C13,T05,2025Q3,2025Q3,1,No,In review,absent,1
+C13,T05,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C13,T05,2025Q3,2026Q2,0,No,Undetermined,sporadic,1
+C13,T05,2025Q3,2026Q3,0,No,Ongoing,sporadic,1
+C13,T05,2025Q4,2025Q4,1,No,In review,absent,5
+C13,T05,2025Q4,2025Q4,1,No,Ongoing,absent,1
+C13,T05,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C13,T05,2026Q1,2026Q2,1,No,Ongoing,absent,1
+C13,T05,2026Q2,2026Q2,0,No,In review,sporadic,3
+C13,T05,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T05,2026Q2,2026Q2,0,No,Undetermined,sporadic,2
+C13,T05,2026Q2,2026Q2,1,No,Ongoing,absent,1
+C13,T05,2026Q2,2026Q3,0,No,In review,sporadic,1
+C13,T05,2026Q2,2026Q3,0,No,Ongoing,frequent,1
+C13,T05,2026Q2,2026Q3,0,No,Ongoing,sporadic,1
+C13,T05,2026Q2,2026Q4,0,No,Ongoing,frequent,1
+C13,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C13,T05,2026Q3,2026Q3,0,No,Ongoing,sporadic,5
+C13,T05,2026Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C13,T05,2026Q3,2026Q3,0,No,Undetermined,sporadic,4
+C13,T05,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C13,T05,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C13,T06,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C13,T07,2024Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T07,2024Q2,2026Q3,0,No,Ongoing,sporadic,1
+C13,T07,2024Q3,2025Q4,1,No,In review,absent,1
+C13,T07,2024Q3,2026Q2,1,No,Ongoing,absent,1
+C13,T07,2024Q4,2026Q3,0,No,Ongoing,sporadic,1
+C13,T07,2025Q1,2025Q2,1,No,Ongoing,absent,1
+C13,T07,2025Q1,2026Q1,1,No,Potentially ceased,absent,1
+C13,T07,2025Q1,2026Q2,1,No,In review,absent,1
+C13,T07,2025Q1,2026Q3,0,No,Potentially ceased,Undetermined,1
+C13,T07,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C13,T07,2025Q2,2025Q4,1,No,In review,absent,1
+C13,T07,2025Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C13,T07,2025Q3,2025Q3,1,No,In review,absent,1
+C13,T07,2025Q3,2025Q4,1,No,In review,absent,1
+C13,T07,2026Q2,2026Q2,0,No,In review,sporadic,1
+C13,T07,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T07,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C13,T07,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C13,T08,2024Q2,2025Q3,1,No,Potentially ceased,absent,1
+C13,T08,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C13,T08,2024Q4,2026Q2,1,No,Ongoing,absent,1
+C13,T08,2024Q4,2026Q4,0,No,Potentially ceased,sporadic,1
+C13,T08,2025Q2,2025Q2,1,No,In review,absent,1
+C13,T08,2025Q2,2025Q2,1,No,Undetermined,absent,1
+C13,T10,2024Q1,2026Q2,0,No,Ongoing,sporadic,1
+C13,T10,2024Q2,2026Q2,0,No,Undetermined,Undetermined,1
+C13,T10,2024Q2,2026Q3,0,No,Ongoing,persistent,1
+C13,T10,2024Q4,2025Q1,1,No,Potentially ceased,absent,1
+C13,T10,2025Q2,2025Q2,1,No,In review,absent,2
+C13,T10,2025Q2,2025Q2,1,No,Ongoing,Undetermined,1
+C13,T10,2025Q2,2025Q3,1,No,Undetermined,absent,1
+C13,T10,2025Q2,2025Q4,1,No,In review,absent,1
+C13,T10,2025Q2,2025Q4,1,No,Potentially ceased,absent,1
+C13,T10,2025Q2,2026Q3,0,No,Ongoing,sporadic,1
+C13,T10,2025Q3,2025Q3,1,No,In review,Undetermined,1
+C13,T10,2025Q3,2025Q3,1,No,In review,absent,2
+C13,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C13,T10,2025Q3,2026Q1,1,No,Potentially ceased,absent,1
+C13,T11,2024Q2,2026Q4,0,No,Ongoing,sporadic,1
+C13,T11,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C13,T11,2025Q4,2025Q4,1,No,In review,absent,1
+C13,T11,2025Q4,2026Q4,0,No,Ongoing,sporadic,1
+C13,T11,2026Q2,2026Q2,0,No,In review,absent,1
+C13,T11,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C13,T11,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C13,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C13,T15,2026Q2,2026Q2,0,No,In review,sporadic,1
+C13,T15,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C13,T16,2026Q1,2026Q1,1,No,Ongoing,Undetermined,1
+C13,T16,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C13,T16,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C13,T20,2025Q2,2025Q2,1,No,Undetermined,absent,1
+C13,T20,2025Q3,2025Q3,1,No,In review,absent,1
+C13,T20,2026Q3,2026Q3,0,No,Ongoing,frequent,2
+C13,T21,2024Q2,2025Q2,1,No,In review,absent,1
+C13,T21,2024Q2,2025Q2,1,No,Potentially ceased,absent,1
+C13,T21,2024Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C13,T21,2024Q2,2026Q4,0,No,Ongoing,sporadic,1
+C13,T21,2024Q3,2026Q2,0,No,Ongoing,sporadic,1
+C13,T21,2024Q4,2024Q4,1,No,Ongoing,absent,1
+C13,T22,2025Q1,2025Q1,1,No,In review,absent,1
+C13,T22,2025Q1,2026Q2,0,No,Undetermined,Undetermined,1
+C13,T22,2025Q1,2026Q2,0,No,Undetermined,absent,2
+C13,T22,2025Q3,2025Q3,1,No,In review,Undetermined,1
+C13,T22,2025Q3,2026Q4,0,No,Ongoing,frequent,1
+C13,T22,2025Q4,2025Q4,1,No,In review,absent,1
+C13,T22,2026Q1,2026Q1,1,No,Ongoing,Undetermined,1
+C13,T22,2026Q2,2026Q2,0,No,Ongoing,sporadic,2
+C13,T22,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C13,T25,2024Q2,2026Q2,0,No,Undetermined,Undetermined,1
+C14,T05,2022Q3,2026Q1,1,Yes,Potentially ceased,absent,1
+C14,T05,2022Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C14,T05,2023Q1,2025Q4,1,Yes,Potentially ceased,Undetermined,1
+C14,T05,2023Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C14,T05,2023Q1,2026Q2,0,No,Potentially ceased,Undetermined,1
+C14,T05,2023Q1,2026Q2,0,No,Potentially ceased,sporadic,1
+C14,T05,2023Q3,2025Q3,1,No,Potentially ceased,Undetermined,1
+C14,T05,2024Q2,2026Q4,0,Yes,Ongoing,persistent,1
+C14,T05,2024Q4,2025Q2,1,Yes,Potentially ceased,absent,1
+C14,T05,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,3
+C14,T05,2026Q3,2026Q3,0,Yes,Ongoing,frequent,1
+C14,T05,2026Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C14,T05,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C14,T05,2026Q3,2026Q4,0,Yes,Ongoing,frequent,1
+C14,T05,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C14,T05,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C14,T05,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C14,T05,2026Q4,2026Q4,0,Yes,Potentially ceased,frequent,1
+C14,T07,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C14,T08,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C14,T10,2023Q1,2026Q2,0,Yes,Potentially ceased,frequent,1
+C14,T10,2024Q1,2025Q1,1,No,Potentially ceased,absent,1
+C14,T10,2025Q4,2026Q3,0,No,Potentially ceased,sporadic,1
+C14,T11,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C14,T11,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C14,T11,2026Q1,2026Q4,0,Yes,Ongoing,persistent,1
+C14,T11,2026Q3,2026Q4,0,Yes,Potentially ceased,absent,1
+C14,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C14,T15,2026Q1,2026Q2,1,Yes,Potentially ceased,absent,1
+C14,T15,2026Q3,2026Q3,0,Yes,Ongoing,Undetermined,1
+C14,T16,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C14,T17,2023Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C14,T17,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C14,T17,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C14,T22,2023Q4,2024Q3,1,Yes,Potentially ceased,absent,1
+C14,T22,2024Q2,2025Q2,1,No,Potentially ceased,absent,1
+C14,T22,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C14,T22,2026Q2,2026Q3,0,Yes,Potentially ceased,frequent,1
+C14,T25,2026Q4,2026Q4,0,Yes,Potentially ceased,absent,1
+C15,T11,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C15,T22,2026Q4,2026Q4,0,Yes,Undetermined,Undetermined,1
+C15,T25,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C16,T07,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C16,T10,2024Q1,2026Q3,0,No,Ongoing,sporadic,1
+C16,T10,2025Q3,2025Q4,1,No,Ongoing,absent,1
+C16,T11,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C16,T22,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C16,T22,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C16,T22,2026Q2,2026Q2,0,No,Ongoing,persistent,1
+C16,T22,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C17,T05,2024Q2,2025Q3,1,No,Ongoing,Undetermined,1
+C17,T05,2026Q2,2026Q2,0,No,Potentially ceased,Undetermined,1
+C17,T05,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C17,T05,2026Q3,2026Q4,0,No,Ongoing,sporadic,1
+C17,T05,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C17,T07,2024Q2,2025Q4,1,No,In review,absent,1
+C17,T07,2024Q3,2026Q3,0,No,Ongoing,sporadic,1
+C17,T07,2024Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C17,T07,2024Q3,2026Q4,0,No,Ongoing,frequent,1
+C17,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C17,T07,2025Q1,2026Q3,0,No,In review,frequent,1
+C17,T07,2025Q2,2025Q2,1,Yes,In review,absent,1
+C17,T07,2026Q1,2026Q4,0,No,Ongoing,frequent,1
+C17,T07,2026Q2,2026Q2,0,No,Potentially ceased,absent,1
+C17,T07,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T07,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C17,T08,2025Q1,2025Q2,1,Yes,Potentially ceased,absent,1
+C17,T10,2024Q2,2025Q2,1,No,Potentially ceased,absent,1
+C17,T10,2024Q3,2024Q3,1,Yes,Potentially ceased,absent,1
+C17,T10,2024Q3,2026Q4,0,No,Ongoing,frequent,1
+C17,T10,2024Q4,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T10,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C17,T10,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,4
+C17,T10,2025Q2,2026Q2,0,No,Potentially ceased,absent,1
+C17,T10,2025Q2,2026Q3,0,No,Potentially ceased,sporadic,1
+C17,T10,2025Q2,2026Q4,0,Yes,Ongoing,sporadic,1
+C17,T10,2025Q3,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T10,2026Q3,2026Q4,0,No,Ongoing,persistent,1
+C17,T11,2025Q4,2025Q4,1,No,In review,absent,1
+C17,T11,2026Q2,2026Q2,0,No,In review,frequent,2
+C17,T11,2026Q2,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T11,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C17,T11,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C17,T11,2026Q3,2026Q3,0,No,Ongoing,persistent,2
+C17,T11,2026Q3,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T11,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,2
+C17,T11,2026Q3,2026Q4,0,Yes,Ongoing,persistent,1
+C17,T15,2026Q1,2026Q1,1,No,Potentially ceased,Undetermined,1
+C17,T15,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T15,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C17,T16,2026Q2,2026Q2,0,No,In review,absent,1
+C17,T16,2026Q3,2026Q3,0,No,In review,frequent,1
+C17,T16,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C17,T16,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C17,T16,2026Q3,2026Q3,0,No,Undetermined,Undetermined,3
+C17,T16,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C17,T16,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T16,2026Q3,2026Q3,0,Yes,Potentially ceased,persistent,1
+C17,T16,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C17,T16,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C17,T16,2026Q4,2026Q4,0,No,Undetermined,Undetermined,2
+C17,T21,2024Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C17,T21,2025Q4,2025Q4,1,No,In review,absent,1
+C17,T21,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C17,T21,2026Q3,2026Q3,0,Yes,Ongoing,persistent,1
+C17,T22,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C17,T22,2025Q1,2025Q1,1,Yes,Undetermined,absent,1
+C17,T22,2025Q2,2025Q2,1,No,In review,Undetermined,1
+C17,T22,2025Q2,2025Q2,1,No,In review,absent,1
+C17,T22,2025Q2,2025Q2,1,No,Ongoing,Undetermined,1
+C17,T22,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C17,T22,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C17,T22,2025Q2,2025Q3,1,No,In review,absent,1
+C17,T22,2025Q2,2025Q4,1,No,Potentially ceased,absent,1
+C17,T22,2025Q3,2025Q3,1,No,In review,absent,3
+C17,T22,2025Q3,2025Q4,1,No,Potentially ceased,absent,1
+C17,T22,2025Q4,2026Q2,0,No,Potentially ceased,absent,1
+C17,T22,2026Q2,2026Q2,0,No,In review,absent,1
+C17,T22,2026Q2,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T22,2026Q3,2026Q3,0,No,In review,sporadic,1
+C17,T22,2026Q3,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T22,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C17,T25,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C17,T25,2025Q2,2026Q4,0,No,Ongoing,persistent,1
+C17,T25,2025Q2,2026Q4,0,No,Ongoing,sporadic,1
+C17,T25,2026Q2,2026Q2,0,No,Potentially ceased,frequent,1
+C17,T25,2026Q2,2026Q3,0,No,In review,persistent,1
+C17,T25,2026Q2,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T25,2026Q2,2026Q3,0,No,Potentially ceased,sporadic,1
+C17,T25,2026Q3,2026Q3,0,No,Potentially ceased,frequent,1
+C17,T25,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C17,T25,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C17,T26,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C18,T03,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C18,T05,2024Q3,2026Q1,1,No,In review,absent,1
+C18,T05,2024Q3,2026Q2,0,No,Ongoing,sporadic,1
+C18,T05,2024Q3,2026Q4,0,No,Ongoing,Undetermined,1
+C18,T05,2026Q1,2026Q1,1,No,In review,absent,1
+C18,T05,2026Q3,2026Q3,0,No,In review,absent,2
+C18,T05,2026Q3,2026Q4,0,No,Ongoing,Undetermined,1
+C18,T05,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C18,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,2
+C18,T07,2024Q4,2026Q3,0,No,Ongoing,absent,1
+C18,T07,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C18,T07,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C18,T07,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C18,T11,2026Q3,2026Q3,0,No,Ongoing,Undetermined,2
+C18,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C18,T11,2026Q3,2026Q4,0,No,Blank,Undetermined,2
+C18,T11,2026Q4,2026Q4,0,No,Blank,Undetermined,2
+C18,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C18,T15,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C18,T20,2026Q3,2026Q3,0,No,Ongoing,Undetermined,2
+C18,T20,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C18,T22,2025Q3,2026Q2,1,No,In review,absent,1
+C18,T22,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C18,T22,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C18,T25,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C19,T05,2024Q2,2025Q3,1,No,Potentially ceased,absent,1
+C19,T05,2024Q2,2025Q4,1,Yes,Potentially ceased,absent,1
+C19,T05,2024Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C19,T05,2024Q3,2025Q3,1,No,Potentially ceased,absent,1
+C19,T05,2024Q3,2025Q4,1,No,Potentially ceased,absent,1
+C19,T05,2024Q3,2026Q2,1,Yes,Potentially ceased,absent,2
+C19,T05,2024Q3,2026Q4,0,Yes,Ongoing,persistent,1
+C19,T05,2024Q4,2024Q4,1,No,In review,absent,1
+C19,T05,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C19,T05,2024Q4,2026Q1,1,Yes,Potentially ceased,absent,1
+C19,T05,2024Q4,2026Q3,0,Yes,Ongoing,sporadic,1
+C19,T05,2025Q1,2025Q1,1,No,In review,absent,1
+C19,T05,2025Q1,2025Q2,1,No,Undetermined,absent,1
+C19,T05,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C19,T05,2025Q2,2025Q2,1,No,Undetermined,absent,1
+C19,T05,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C19,T05,2025Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C19,T05,2025Q3,2025Q3,1,Yes,Potentially ceased,Undetermined,1
+C19,T05,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,2
+C19,T05,2025Q3,2026Q2,1,Yes,Potentially ceased,absent,1
+C19,T05,2025Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C19,T05,2025Q3,2026Q4,0,Yes,Ongoing,sporadic,1
+C19,T05,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,3
+C19,T05,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C19,T05,2026Q1,2026Q4,0,Yes,Ongoing,Undetermined,1
+C19,T05,2026Q3,2026Q3,0,Yes,Ongoing,persistent,1
+C19,T05,2026Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C19,T05,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C19,T05,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C19,T05,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C19,T05,2026Q4,2026Q4,0,Yes,Ongoing,frequent,1
+C19,T05,2026Q4,2026Q4,0,Yes,Potentially ceased,sporadic,1
+C19,T07,2025Q1,2025Q1,1,No,In review,absent,1
+C19,T07,2025Q1,2025Q1,1,No,Ongoing,absent,1
+C19,T07,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C19,T07,2025Q1,2025Q2,1,No,In review,absent,1
+C19,T07,2025Q2,2025Q2,1,No,In review,absent,1
+C19,T07,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C19,T07,2025Q2,2026Q3,0,Yes,Potentially ceased,frequent,1
+C19,T07,2025Q3,2025Q3,1,No,Undetermined,absent,1
+C19,T07,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,1
+C19,T07,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,4
+C19,T07,2025Q4,2026Q1,1,Yes,Ongoing,absent,1
+C19,T07,2025Q4,2026Q1,1,Yes,Potentially ceased,absent,1
+C19,T07,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C19,T07,2026Q2,2026Q2,0,Yes,Ongoing,sporadic,1
+C19,T07,2026Q2,2026Q4,0,Yes,Ongoing,Undetermined,1
+C19,T07,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C19,T07,2026Q4,2026Q4,0,No,Undetermined,absent,1
+C19,T08,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C19,T08,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C19,T10,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C19,T10,2025Q1,2025Q1,1,No,In review,absent,1
+C19,T10,2025Q1,2025Q1,1,No,Ongoing,absent,1
+C19,T10,2025Q1,2025Q1,1,No,Undetermined,absent,1
+C19,T10,2025Q2,2025Q2,1,No,In review,absent,1
+C19,T10,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C19,T10,2025Q2,2025Q2,1,Yes,Undetermined,absent,1
+C19,T11,2026Q3,2026Q3,0,Yes,In review,Undetermined,1
+C19,T11,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C19,T15,2026Q2,2026Q2,0,Yes,Potentially ceased,absent,1
+C19,T15,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C19,T16,2026Q3,2026Q3,0,Yes,Ongoing,absent,1
+C19,T17,2025Q1,2025Q1,1,No,Undetermined,absent,1
+C19,T17,2025Q1,2026Q4,0,Yes,Ongoing,frequent,1
+C19,T17,2025Q4,2026Q1,1,Yes,Ongoing,absent,1
+C19,T17,2026Q2,2026Q2,0,Yes,Ongoing,sporadic,1
+C19,T17,2026Q3,2026Q3,0,Yes,Potentially ceased,Undetermined,1
+C19,T20,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C19,T20,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C19,T22,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C19,T22,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C19,T22,2026Q4,2026Q4,0,No,Undetermined,Undetermined,1
+C20,T18,2022Q1,2026Q3,0,Yes,Undetermined,sporadic,1
+C20,T18,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C21,T03,2026Q1,2026Q1,1,Yes,Potentially ceased,Undetermined,1
+C21,T03,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C21,T04,2026Q2,2026Q3,0,Yes,Ongoing,frequent,1
+C21,T05,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C21,T05,2025Q1,2025Q4,1,Yes,Undetermined,Undetermined,1
+C21,T05,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,2
+C21,T05,2026Q3,2026Q3,0,No,Undetermined,Undetermined,1
+C21,T06,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C21,T06,2026Q1,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C21,T08,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,1
+C21,T10,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C21,T11,2026Q1,2026Q2,1,Yes,Potentially ceased,absent,1
+C21,T11,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C21,T16,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C21,T17,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C21,T18,2023Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C21,T18,2024Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C21,T18,2025Q3,2026Q4,0,Yes,Ongoing,sporadic,1
+C21,T18,2026Q1,2026Q4,0,Yes,Ongoing,frequent,1
+C21,T20,2026Q1,2026Q4,0,Yes,Ongoing,persistent,1
+C21,T20,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C21,T21,2026Q1,2026Q1,1,Yes,Undetermined,Undetermined,1
+C21,T22,2026Q2,2026Q4,0,Yes,Undetermined,Undetermined,1
+C21,T25,2023Q2,2025Q4,1,Yes,Potentially ceased,absent,1
+C21,T25,2023Q2,2026Q3,0,No,In review,Undetermined,1
+C21,T25,2025Q3,2025Q3,1,Yes,In review,absent,1
+C21,T25,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,2
+C21,T25,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C21,T25,2026Q3,2026Q3,0,Yes,In review,frequent,1
+C22,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C23,T25,2026Q4,2026Q4,0,No,Potentially ceased,sporadic,1
+C24,T03,2024Q2,2024Q2,1,Yes,Potentially ceased,Undetermined,1
+C24,T03,2024Q4,2024Q4,1,Yes,Potentially ceased,Undetermined,1
+C24,T05,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C24,T06,2025Q1,2025Q1,1,No,In review,Undetermined,1
+C24,T06,2025Q1,2025Q4,1,No,Undetermined,Undetermined,1
+C24,T10,2024Q2,2024Q2,1,Yes,Potentially ceased,Undetermined,1
+C24,T10,2024Q4,2024Q4,1,Yes,Ongoing,Undetermined,1
+C24,T10,2025Q1,2025Q1,1,No,In review,absent,2
+C24,T15,2026Q4,2026Q4,0,Yes,Ongoing,Undetermined,1
+C24,T17,2024Q2,2025Q1,1,No,In review,absent,1
+C24,T22,2025Q1,2025Q1,1,Yes,In review,Undetermined,1
+C24,T25,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C25,T05,2023Q4,2024Q1,1,Yes,Undetermined,absent,1
+C25,T05,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C25,T05,2026Q2,2026Q2,0,Yes,In review,sporadic,1
+C25,T07,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C25,T10,2023Q4,2023Q4,1,Yes,Potentially ceased,absent,1
+C25,T10,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,1
+C25,T10,2025Q3,2025Q4,1,Yes,Potentially ceased,absent,1
+C25,T11,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C25,T11,2026Q4,2026Q4,0,Yes,Ongoing,Undetermined,1
+C25,T17,2025Q3,2026Q1,1,Yes,Potentially ceased,absent,1
+C25,T17,2026Q3,2026Q3,0,Yes,In review,frequent,1
+C25,T20,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C26,T05,2024Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C26,T05,2025Q1,2025Q3,1,No,In review,Undetermined,1
+C26,T06,2025Q1,2025Q1,1,No,In review,Undetermined,1
+C26,T06,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C26,T08,2023Q4,2026Q4,0,No,Ongoing,frequent,1
+C26,T08,2024Q4,2026Q2,0,No,Ongoing,Undetermined,1
+C26,T08,2025Q2,2025Q2,1,No,In review,Undetermined,1
+C26,T08,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C26,T11,2026Q1,2026Q1,1,No,In review,Undetermined,1
+C27,T14,2025Q4,2025Q4,1,Yes,Undetermined,Undetermined,1
+C27,T18,2024Q3,2024Q3,1,Yes,Undetermined,absent,1
+C28,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C29,T03,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C29,T05,2025Q3,2025Q3,1,No,Ongoing,Undetermined,1
+C29,T05,2026Q1,2026Q1,1,No,In review,absent,1
+C29,T05,2026Q2,2026Q2,0,No,In review,sporadic,1
+C29,T05,2026Q2,2026Q2,1,No,Ongoing,Undetermined,1
+C29,T07,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C29,T10,2025Q3,2025Q3,1,No,In review,absent,1
+C29,T10,2025Q3,2025Q3,1,No,Undetermined,Undetermined,2
+C29,T11,2026Q1,2026Q1,1,No,Ongoing,Undetermined,1
+C29,T11,2026Q1,2026Q1,1,No,Undetermined,Undetermined,1
+C29,T11,2026Q2,2026Q2,0,No,In review,sporadic,1
+C29,T11,2026Q3,2026Q3,0,No,In review,absent,1
+C29,T11,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C29,T11,2026Q3,2026Q3,0,No,Undetermined,Undetermined,3
+C29,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C29,T11,2026Q4,2026Q4,0,No,Undetermined,Undetermined,1
+C29,T16,2025Q3,2025Q3,1,No,Undetermined,Undetermined,2
+C29,T16,2026Q1,2026Q1,1,No,Undetermined,absent,1
+C29,T16,2026Q2,2026Q2,0,No,In review,absent,2
+C29,T16,2026Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C29,T16,2026Q2,2026Q2,1,No,Ongoing,Undetermined,1
+C29,T16,2026Q2,2026Q2,1,No,Undetermined,Undetermined,5
+C29,T16,2026Q3,2026Q3,0,No,In review,absent,1
+C29,T16,2026Q3,2026Q3,0,No,Ongoing,Undetermined,2
+C29,T16,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C29,T16,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C29,T16,2026Q3,2026Q3,0,No,Undetermined,Undetermined,4
+C29,T16,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C29,T16,2026Q4,2026Q4,0,No,Ongoing,absent,2
+C29,T16,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C29,T16,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C29,T16,2026Q4,2026Q4,0,No,Undetermined,Undetermined,5
+C29,T16,2026Q4,2026Q4,0,No,Undetermined,sporadic,1
+C29,T21,2025Q2,2025Q2,1,No,In review,absent,1
+C29,T21,2026Q3,2026Q3,0,No,In review,sporadic,1
+C29,T22,2025Q1,2025Q1,1,No,In review,absent,1
+C29,T22,2025Q2,2025Q2,1,No,In review,absent,2
+C29,T22,2025Q2,2025Q2,1,No,Ongoing,Undetermined,4
+C29,T22,2025Q2,2025Q3,1,No,In review,absent,1
+C29,T22,2025Q3,2025Q3,1,No,In review,absent,4
+C29,T22,2025Q3,2025Q3,1,No,Ongoing,Undetermined,4
+C29,T22,2025Q3,2025Q3,1,No,Undetermined,Undetermined,5
+C29,T22,2026Q4,2026Q4,0,No,Undetermined,Undetermined,1
+C29,T23,2025Q3,2025Q3,1,No,In review,Undetermined,1
+C29,T25,2026Q2,2026Q2,1,No,Ongoing,absent,1
+C29,T25,2026Q3,2026Q4,0,No,Ongoing,persistent,1
+C30,T10,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C30,T10,2025Q3,2026Q4,0,No,Ongoing,sporadic,1
+C30,T11,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C30,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C31,T11,2025Q4,2026Q4,0,No,Ongoing,frequent,2
+C32,T05,2024Q1,2026Q3,0,No,In review,sporadic,1
+C32,T05,2024Q2,2026Q3,0,No,In review,Undetermined,1
+C32,T05,2025Q1,2026Q3,0,No,In review,Undetermined,1
+C32,T05,2026Q2,2026Q3,0,No,Potentially ceased,sporadic,1
+C32,T07,2024Q3,2025Q2,1,No,In review,Undetermined,1
+C32,T07,2024Q3,2025Q3,1,No,Potentially ceased,absent,1
+C32,T07,2024Q3,2026Q3,0,No,In review,sporadic,1
+C32,T07,2024Q3,2026Q3,0,No,Ongoing,persistent,3
+C32,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C32,T07,2024Q4,2026Q2,0,No,In review,sporadic,1
+C32,T07,2024Q4,2026Q3,0,No,In review,sporadic,1
+C32,T07,2024Q4,2026Q3,0,No,Ongoing,persistent,1
+C32,T07,2024Q4,2026Q3,0,No,Ongoing,sporadic,1
+C32,T07,2025Q1,2025Q1,1,No,In review,absent,2
+C32,T07,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C32,T07,2025Q1,2025Q3,1,No,Potentially ceased,absent,1
+C32,T07,2025Q1,2026Q3,0,No,In review,Undetermined,1
+C32,T07,2025Q2,2025Q2,1,No,In review,Undetermined,1
+C32,T07,2025Q2,2025Q3,1,No,In review,absent,1
+C32,T07,2025Q2,2026Q1,1,No,In review,absent,1
+C32,T07,2025Q2,2026Q1,1,No,Potentially ceased,absent,1
+C32,T07,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C32,T07,2025Q4,2026Q2,0,No,In review,sporadic,1
+C32,T07,2025Q4,2026Q3,0,No,Potentially ceased,Undetermined,1
+C32,T07,2025Q4,2026Q3,0,No,Potentially ceased,sporadic,1
+C32,T07,2026Q2,2026Q4,0,No,Ongoing,sporadic,1
+C32,T07,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C32,T10,2024Q2,2024Q4,1,No,Potentially ceased,absent,1
+C32,T10,2024Q2,2025Q3,1,No,Potentially ceased,absent,1
+C32,T10,2024Q3,2026Q1,1,No,In review,absent,1
+C32,T10,2025Q1,2026Q3,0,No,Potentially ceased,Undetermined,1
+C32,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C32,T10,2025Q3,2026Q1,1,No,Potentially ceased,absent,1
+C32,T10,2025Q4,2025Q4,1,No,In review,absent,1
+C32,T17,2025Q3,2025Q3,1,No,In review,absent,1
+C32,T17,2025Q3,2026Q3,0,No,In review,frequent,1
+C32,T17,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C32,T22,2026Q2,2026Q2,1,No,In review,absent,1
+C32,T25,2024Q2,2025Q3,1,No,In review,Undetermined,1
+C32,T25,2025Q2,2025Q2,1,No,In review,absent,1
+C32,T25,2026Q1,2026Q1,1,No,In review,absent,1
+C33,T18,2026Q1,2026Q2,0,Yes,Undetermined,sporadic,1
+C34,T01,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C34,T03,2025Q4,2026Q4,0,Yes,Ongoing,sporadic,1
+C34,T05,2024Q2,2025Q4,1,Yes,Potentially ceased,absent,1
+C34,T05,2024Q2,2026Q1,1,No,Potentially ceased,absent,1
+C34,T05,2024Q2,2026Q3,0,No,Ongoing,frequent,1
+C34,T05,2024Q2,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C34,T05,2024Q2,2026Q4,0,No,Ongoing,persistent,1
+C34,T05,2024Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C34,T05,2024Q3,2025Q3,1,No,In review,absent,1
+C34,T05,2024Q3,2026Q2,1,No,Potentially ceased,absent,1
+C34,T05,2024Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C34,T05,2024Q3,2026Q3,0,Yes,Ongoing,persistent,1
+C34,T05,2024Q3,2026Q4,0,Yes,Ongoing,frequent,1
+C34,T05,2024Q3,2026Q4,0,Yes,Ongoing,persistent,1
+C34,T05,2025Q2,2025Q2,1,No,In review,absent,1
+C34,T05,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C34,T05,2025Q2,2025Q3,1,No,In review,absent,1
+C34,T05,2025Q2,2025Q3,1,No,Potentially ceased,absent,1
+C34,T05,2025Q2,2026Q4,0,No,Ongoing,persistent,1
+C34,T05,2025Q3,2026Q3,0,No,Ongoing,sporadic,1
+C34,T05,2025Q4,2025Q4,1,No,In review,absent,1
+C34,T05,2025Q4,2025Q4,1,No,Potentially ceased,absent,2
+C34,T05,2025Q4,2026Q3,0,No,Ongoing,sporadic,1
+C34,T05,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,2
+C34,T05,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C34,T05,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C34,T05,2026Q2,2026Q3,0,No,Ongoing,sporadic,2
+C34,T05,2026Q3,2026Q3,0,No,In review,sporadic,1
+C34,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C34,T05,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C34,T05,2026Q3,2026Q3,0,Yes,Ongoing,frequent,1
+C34,T05,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C34,T05,2026Q3,2026Q4,0,No,Ongoing,sporadic,1
+C34,T05,2026Q3,2026Q4,0,Yes,Ongoing,persistent,1
+C34,T06,2025Q3,2025Q3,1,No,In review,absent,1
+C34,T07,2024Q2,2025Q4,1,No,Ongoing,absent,1
+C34,T07,2024Q2,2026Q2,0,Yes,Ongoing,sporadic,1
+C34,T07,2024Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C34,T07,2024Q2,2026Q3,0,No,Ongoing,frequent,1
+C34,T07,2024Q2,2026Q3,0,Yes,In review,frequent,1
+C34,T07,2024Q2,2026Q3,0,Yes,Ongoing,frequent,1
+C34,T07,2024Q2,2026Q4,0,Yes,Ongoing,persistent,2
+C34,T07,2024Q3,2025Q1,1,Yes,Potentially ceased,absent,1
+C34,T07,2024Q3,2026Q2,0,No,Ongoing,Undetermined,1
+C34,T07,2024Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C34,T07,2024Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C34,T07,2024Q3,2026Q4,0,No,Ongoing,persistent,1
+C34,T07,2024Q3,2026Q4,0,Yes,Undetermined,frequent,1
+C34,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C34,T07,2024Q4,2026Q3,0,No,Undetermined,sporadic,1
+C34,T07,2025Q1,2025Q3,1,No,In review,absent,1
+C34,T07,2025Q1,2026Q2,0,Yes,In review,sporadic,1
+C34,T07,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C34,T07,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C34,T07,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C34,T07,2025Q2,2025Q3,1,No,Ongoing,absent,1
+C34,T07,2025Q2,2026Q2,1,Yes,In review,absent,1
+C34,T07,2025Q2,2026Q3,0,No,In review,sporadic,1
+C34,T07,2025Q2,2026Q3,0,No,Undetermined,sporadic,1
+C34,T07,2025Q2,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C34,T07,2025Q2,2026Q4,0,Yes,Ongoing,frequent,1
+C34,T07,2025Q3,2025Q3,1,No,In review,absent,1
+C34,T07,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C34,T07,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C34,T07,2025Q3,2025Q4,1,No,Potentially ceased,absent,1
+C34,T07,2025Q3,2026Q2,1,No,Ongoing,absent,1
+C34,T07,2025Q4,2025Q4,1,No,In review,absent,2
+C34,T07,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C34,T07,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C34,T07,2026Q2,2026Q3,0,No,Undetermined,sporadic,1
+C34,T07,2026Q2,2026Q4,0,No,Undetermined,frequent,1
+C34,T07,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C34,T07,2026Q3,2026Q3,0,No,Ongoing,sporadic,6
+C34,T07,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C34,T07,2026Q4,2026Q4,0,No,Ongoing,Undetermined,2
+C34,T07,2026Q4,2026Q4,0,No,Ongoing,persistent,1
+C34,T08,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C34,T08,2024Q4,2025Q2,1,No,Undetermined,absent,1
+C34,T10,2024Q2,2025Q2,1,No,Potentially ceased,absent,1
+C34,T10,2024Q2,2025Q4,1,Yes,Potentially ceased,absent,1
+C34,T10,2024Q2,2026Q2,1,No,Ongoing,absent,1
+C34,T10,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C34,T10,2024Q4,2026Q3,0,No,Undetermined,sporadic,1
+C34,T10,2024Q4,2026Q4,0,No,Ongoing,frequent,1
+C34,T10,2025Q1,2025Q1,1,No,In review,absent,1
+C34,T10,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C34,T10,2025Q1,2026Q3,0,No,Ongoing,frequent,1
+C34,T10,2025Q2,2025Q2,1,No,In review,absent,1
+C34,T10,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C34,T10,2025Q2,2025Q2,1,No,Undetermined,absent,1
+C34,T10,2025Q2,2025Q2,1,Yes,In review,absent,1
+C34,T10,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,1
+C34,T10,2025Q2,2026Q3,0,No,Ongoing,sporadic,1
+C34,T10,2025Q2,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C34,T10,2025Q3,2025Q3,1,No,In review,absent,3
+C34,T10,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C34,T10,2025Q3,2025Q3,1,No,Undetermined,absent,4
+C34,T10,2025Q3,2026Q4,0,No,Ongoing,persistent,1
+C34,T10,2025Q4,2025Q4,1,No,In review,absent,1
+C34,T10,2025Q4,2025Q4,1,No,Ongoing,absent,1
+C34,T10,2025Q4,2025Q4,1,No,Potentially ceased,absent,2
+C34,T10,2025Q4,2026Q2,1,No,In review,absent,1
+C34,T10,2026Q1,2026Q2,1,No,Potentially ceased,absent,1
+C34,T10,2026Q2,2026Q2,0,Yes,Potentially ceased,sporadic,1
+C34,T10,2026Q2,2026Q3,0,No,Ongoing,sporadic,1
+C34,T10,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C34,T10,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C34,T11,2025Q4,2025Q4,1,No,In review,absent,2
+C34,T11,2025Q4,2026Q2,1,No,Undetermined,absent,1
+C34,T11,2026Q2,2026Q2,0,No,In review,sporadic,1
+C34,T11,2026Q2,2026Q2,0,No,Undetermined,sporadic,1
+C34,T11,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C34,T11,2026Q2,2026Q3,0,No,Ongoing,sporadic,3
+C34,T11,2026Q2,2026Q4,0,No,Ongoing,frequent,1
+C34,T11,2026Q2,2026Q4,0,No,Undetermined,frequent,1
+C34,T11,2026Q3,2026Q3,0,No,In review,sporadic,1
+C34,T11,2026Q3,2026Q3,0,No,Ongoing,persistent,1
+C34,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,3
+C34,T11,2026Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C34,T11,2026Q3,2026Q3,0,No,Undetermined,sporadic,3
+C34,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C34,T11,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C34,T11,2026Q4,2026Q4,0,No,Undetermined,absent,1
+C34,T15,2024Q2,2026Q3,0,No,Undetermined,sporadic,1
+C34,T15,2024Q2,2026Q4,0,Yes,Undetermined,frequent,1
+C34,T15,2026Q2,2026Q2,0,No,In review,sporadic,1
+C34,T15,2026Q2,2026Q2,0,No,Ongoing,frequent,1
+C34,T15,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C34,T15,2026Q2,2026Q2,0,Yes,Potentially ceased,absent,1
+C34,T15,2026Q2,2026Q2,1,No,In review,absent,1
+C34,T15,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C34,T15,2026Q2,2026Q3,0,No,Ongoing,sporadic,1
+C34,T15,2026Q2,2026Q4,0,No,Ongoing,persistent,1
+C34,T15,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C34,T16,2025Q3,2025Q3,1,Yes,In review,absent,1
+C34,T16,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,1
+C34,T16,2025Q4,2025Q4,1,No,In review,absent,2
+C34,T16,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C34,T16,2025Q4,2026Q4,0,Yes,Ongoing,absent,1
+C34,T16,2026Q2,2026Q2,1,No,In review,absent,1
+C34,T16,2026Q2,2026Q2,1,No,Potentially ceased,absent,1
+C34,T16,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C34,T16,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C34,T16,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C34,T17,2024Q3,2026Q2,0,Yes,Potentially ceased,absent,1
+C34,T17,2025Q2,2026Q2,1,No,Potentially ceased,absent,1
+C34,T17,2025Q2,2026Q4,0,No,Ongoing,persistent,1
+C34,T20,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C34,T20,2025Q3,2026Q2,0,No,Ongoing,Undetermined,1
+C34,T20,2026Q3,2026Q4,0,No,Undetermined,persistent,1
+C34,T21,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C34,T21,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C34,T22,2024Q2,2025Q1,1,Yes,Ongoing,absent,1
+C34,T22,2024Q2,2026Q3,0,No,Ongoing,persistent,1
+C34,T22,2024Q3,2025Q2,1,No,Potentially ceased,absent,1
+C34,T22,2024Q3,2026Q2,0,No,In review,frequent,1
+C34,T22,2024Q3,2026Q2,0,No,Undetermined,sporadic,1
+C34,T22,2024Q3,2026Q4,0,Yes,Ongoing,sporadic,1
+C34,T22,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C34,T22,2024Q4,2025Q2,1,No,Undetermined,absent,1
+C34,T22,2024Q4,2025Q2,1,Yes,Potentially ceased,absent,1
+C34,T22,2024Q4,2026Q2,0,Yes,Ongoing,absent,1
+C34,T22,2024Q4,2026Q2,1,No,Undetermined,absent,3
+C34,T22,2024Q4,2026Q3,0,No,Undetermined,frequent,1
+C34,T22,2025Q1,2025Q1,1,No,In review,absent,6
+C34,T22,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C34,T22,2025Q1,2025Q2,1,No,In review,absent,1
+C34,T22,2025Q1,2025Q4,1,Yes,Ongoing,absent,1
+C34,T22,2025Q1,2026Q4,0,Yes,Ongoing,frequent,1
+C34,T22,2025Q2,2025Q2,1,No,In review,absent,1
+C34,T22,2025Q2,2025Q2,1,No,Potentially ceased,absent,4
+C34,T22,2025Q2,2025Q2,1,No,Undetermined,absent,3
+C34,T22,2025Q2,2025Q2,1,Yes,Potentially ceased,absent,2
+C34,T22,2025Q2,2025Q2,1,Yes,Undetermined,absent,1
+C34,T22,2025Q2,2025Q3,1,No,Undetermined,absent,1
+C34,T22,2025Q2,2025Q3,1,Yes,In review,absent,1
+C34,T22,2025Q2,2025Q3,1,Yes,Potentially ceased,absent,1
+C34,T22,2025Q2,2025Q4,1,No,Potentially ceased,absent,1
+C34,T22,2025Q2,2026Q2,1,No,Undetermined,absent,1
+C34,T22,2025Q2,2026Q3,0,No,In review,Undetermined,1
+C34,T22,2025Q2,2026Q3,0,No,Ongoing,frequent,2
+C34,T22,2025Q2,2026Q3,0,Yes,Ongoing,sporadic,1
+C34,T22,2025Q3,2025Q3,1,No,In review,absent,3
+C34,T22,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C34,T22,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C34,T22,2025Q3,2025Q3,1,No,Undetermined,absent,9
+C34,T22,2025Q3,2026Q1,1,Yes,Potentially ceased,absent,1
+C34,T22,2025Q3,2026Q2,0,No,Ongoing,sporadic,1
+C34,T22,2025Q3,2026Q2,1,No,In review,absent,1
+C34,T22,2025Q3,2026Q2,1,No,Undetermined,absent,3
+C34,T22,2025Q3,2026Q3,0,No,Undetermined,frequent,1
+C34,T22,2025Q3,2026Q3,0,No,Undetermined,sporadic,2
+C34,T22,2025Q4,2025Q4,1,No,In review,absent,1
+C34,T22,2025Q4,2025Q4,1,No,Potentially ceased,absent,2
+C34,T22,2025Q4,2025Q4,1,No,Undetermined,absent,1
+C34,T22,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C34,T22,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C34,T22,2026Q1,2026Q2,0,No,Ongoing,Undetermined,1
+C34,T22,2026Q1,2026Q2,0,No,Ongoing,sporadic,1
+C34,T22,2026Q1,2026Q2,1,No,Ongoing,absent,1
+C34,T22,2026Q1,2026Q4,0,No,Ongoing,sporadic,1
+C34,T22,2026Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C34,T22,2026Q2,2026Q2,0,No,Ongoing,absent,1
+C34,T22,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C34,T22,2026Q2,2026Q2,0,No,Undetermined,sporadic,4
+C34,T22,2026Q2,2026Q2,1,No,Ongoing,absent,4
+C34,T22,2026Q2,2026Q2,1,No,Undetermined,absent,11
+C34,T22,2026Q2,2026Q3,0,No,Ongoing,sporadic,2
+C34,T22,2026Q2,2026Q4,0,No,Ongoing,frequent,1
+C34,T22,2026Q2,2026Q4,0,No,Undetermined,frequent,1
+C34,T22,2026Q3,2026Q3,0,No,In review,sporadic,1
+C34,T22,2026Q3,2026Q3,0,No,Ongoing,persistent,1
+C34,T22,2026Q3,2026Q3,0,No,Ongoing,sporadic,4
+C34,T22,2026Q3,2026Q3,0,No,Undetermined,sporadic,1
+C34,T22,2026Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C34,T22,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C34,T22,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C34,T22,2026Q3,2026Q4,0,No,Ongoing,persistent,1
+C34,T22,2026Q3,2026Q4,0,No,Undetermined,persistent,1
+C34,T22,2026Q4,2026Q4,0,No,Ongoing,sporadic,2
+C34,T22,2026Q4,2026Q4,0,No,Potentially ceased,sporadic,1
+C34,T22,2026Q4,2026Q4,0,No,Undetermined,sporadic,2
+C34,T22,2026Q4,2026Q4,0,Yes,Ongoing,sporadic,1
+C34,T25,2024Q2,2024Q4,1,No,Potentially ceased,absent,1
+C34,T25,2025Q1,2025Q1,1,No,In review,absent,1
+C34,T25,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C35,T18,2025Q3,2025Q3,1,No,In review,absent,1
+C35,T18,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C35,T18,2025Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T01,2026Q2,2026Q2,0,No,In review,sporadic,1
+C36,T03,2025Q1,2026Q1,1,No,In review,absent,1
+C36,T03,2025Q4,2025Q4,1,No,In review,absent,2
+C36,T03,2026Q1,2026Q1,1,No,In review,absent,4
+C36,T03,2026Q2,2026Q2,0,No,In review,frequent,1
+C36,T03,2026Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C36,T03,2026Q2,2026Q2,1,No,In review,Undetermined,1
+C36,T03,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C36,T03,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T03,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C36,T05,2024Q2,2026Q3,0,No,In review,Undetermined,1
+C36,T05,2024Q3,2024Q3,1,Yes,Potentially ceased,absent,1
+C36,T05,2024Q4,2025Q2,1,No,Potentially ceased,absent,1
+C36,T05,2025Q1,2025Q1,1,No,In review,absent,2
+C36,T05,2025Q3,2025Q3,1,No,In review,absent,1
+C36,T05,2026Q1,2026Q1,1,No,In review,absent,5
+C36,T05,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C36,T05,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C36,T05,2026Q2,2026Q2,0,No,In review,absent,2
+C36,T05,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C36,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T05,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C36,T05,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C36,T06,2024Q1,2025Q3,1,No,Ongoing,absent,1
+C36,T06,2024Q2,2024Q2,1,Yes,Potentially ceased,absent,1
+C36,T06,2024Q2,2025Q1,1,No,Potentially ceased,absent,1
+C36,T06,2024Q3,2025Q4,1,No,Ongoing,absent,1
+C36,T06,2025Q1,2025Q1,1,No,Potentially ceased,Undetermined,1
+C36,T06,2025Q1,2025Q2,1,No,Potentially ceased,absent,1
+C36,T06,2025Q1,2025Q3,1,No,In review,absent,1
+C36,T06,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C36,T06,2025Q2,2025Q3,1,No,In review,absent,1
+C36,T06,2025Q3,2025Q3,1,No,In review,Undetermined,1
+C36,T06,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T06,2025Q3,2026Q4,0,No,Ongoing,frequent,1
+C36,T06,2026Q2,2026Q2,0,No,In review,absent,1
+C36,T06,2026Q2,2026Q2,0,No,Potentially ceased,Undetermined,1
+C36,T06,2026Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C36,T06,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C36,T08,2023Q2,2024Q4,1,Yes,Potentially ceased,absent,1
+C36,T08,2023Q3,2025Q1,1,No,Ongoing,absent,1
+C36,T08,2024Q1,2024Q4,1,No,Undetermined,absent,1
+C36,T08,2024Q1,2024Q4,1,Yes,Potentially ceased,absent,1
+C36,T08,2024Q1,2025Q1,1,No,In review,absent,1
+C36,T08,2024Q1,2025Q1,1,No,Ongoing,absent,1
+C36,T08,2024Q1,2025Q2,1,No,Ongoing,absent,2
+C36,T08,2024Q1,2025Q3,1,No,In review,absent,1
+C36,T08,2024Q1,2025Q4,1,No,In review,absent,1
+C36,T08,2024Q1,2026Q1,1,No,Undetermined,absent,1
+C36,T08,2024Q1,2026Q2,1,No,Ongoing,absent,1
+C36,T08,2024Q1,2026Q3,0,No,Ongoing,sporadic,1
+C36,T08,2024Q1,2026Q4,0,No,Ongoing,sporadic,1
+C36,T08,2024Q2,2026Q3,0,No,In review,frequent,1
+C36,T08,2024Q3,2025Q1,1,No,In review,absent,1
+C36,T08,2024Q3,2025Q2,1,No,In review,absent,1
+C36,T08,2024Q3,2025Q3,1,No,Ongoing,absent,1
+C36,T08,2024Q4,2024Q4,1,No,In review,absent,2
+C36,T08,2024Q4,2024Q4,1,Yes,Ongoing,absent,1
+C36,T08,2024Q4,2024Q4,1,Yes,Undetermined,absent,2
+C36,T08,2024Q4,2026Q2,0,No,Potentially ceased,frequent,1
+C36,T08,2025Q1,2025Q1,1,No,In review,absent,3
+C36,T08,2025Q1,2025Q1,1,No,Potentially ceased,absent,2
+C36,T08,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C36,T08,2025Q1,2026Q2,0,No,Ongoing,frequent,1
+C36,T08,2025Q2,2025Q2,1,No,In review,absent,5
+C36,T08,2025Q2,2025Q2,1,No,Undetermined,Undetermined,1
+C36,T08,2025Q2,2026Q2,0,No,In review,Undetermined,1
+C36,T08,2025Q3,2025Q3,1,No,In review,absent,5
+C36,T08,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C36,T08,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T08,2025Q3,2025Q3,1,No,Undetermined,absent,1
+C36,T08,2025Q4,2025Q4,1,No,In review,absent,1
+C36,T08,2026Q1,2026Q1,1,No,In review,absent,1
+C36,T08,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C36,T08,2026Q2,2026Q2,0,No,In review,sporadic,1
+C36,T08,2026Q2,2026Q2,0,No,Ongoing,Undetermined,1
+C36,T08,2026Q2,2026Q2,1,No,Ongoing,Undetermined,1
+C36,T08,2026Q3,2026Q3,0,No,In review,sporadic,1
+C36,T08,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T08,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C36,T08,2026Q3,2026Q3,0,No,Ongoing,persistent,1
+C36,T08,2026Q3,2026Q4,0,No,Ongoing,frequent,1
+C36,T08,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C36,T10,2024Q4,2024Q4,1,No,In review,absent,1
+C36,T10,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C36,T10,2024Q4,2025Q1,1,No,In review,absent,1
+C36,T10,2025Q1,2025Q1,1,No,In review,absent,1
+C36,T10,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C36,T10,2025Q1,2026Q2,1,No,Ongoing,absent,1
+C36,T10,2025Q1,2026Q4,0,No,Ongoing,sporadic,1
+C36,T10,2025Q2,2025Q2,1,No,In review,absent,3
+C36,T10,2025Q2,2025Q2,1,No,Ongoing,absent,1
+C36,T10,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C36,T10,2025Q2,2026Q3,0,No,In review,sporadic,1
+C36,T10,2025Q2,2026Q4,0,No,Ongoing,frequent,1
+C36,T10,2025Q3,2025Q3,1,No,In review,absent,1
+C36,T10,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C36,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T10,2025Q4,2025Q4,1,No,In review,absent,2
+C36,T10,2025Q4,2025Q4,1,No,Undetermined,absent,1
+C36,T10,2025Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C36,T10,2026Q2,2026Q4,0,No,Ongoing,frequent,1
+C36,T10,2026Q3,2026Q3,0,No,In review,sporadic,4
+C36,T10,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T11,2025Q3,2025Q3,1,No,In review,absent,2
+C36,T11,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C36,T11,2025Q4,2025Q4,1,No,In review,absent,2
+C36,T11,2026Q1,2026Q1,1,No,In review,absent,7
+C36,T11,2026Q1,2026Q1,1,No,Potentially ceased,absent,2
+C36,T11,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C36,T11,2026Q2,2026Q2,0,No,In review,absent,2
+C36,T11,2026Q2,2026Q2,0,No,In review,sporadic,2
+C36,T11,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C36,T11,2026Q2,2026Q2,0,No,Potentially ceased,absent,1
+C36,T11,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C36,T11,2026Q3,2026Q3,0,No,In review,Undetermined,2
+C36,T11,2026Q3,2026Q3,0,No,In review,frequent,1
+C36,T11,2026Q3,2026Q3,0,No,In review,sporadic,1
+C36,T11,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T11,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C36,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T11,2026Q3,2026Q3,0,Yes,Ongoing,frequent,1
+C36,T11,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C36,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,4
+C36,T11,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C36,T11,2026Q4,2026Q4,0,No,Potentially ceased,Undetermined,1
+C36,T13,2025Q3,2025Q3,1,No,In review,absent,1
+C36,T13,2026Q1,2026Q1,1,No,In review,absent,1
+C36,T14,2026Q2,2026Q2,0,No,In review,sporadic,1
+C36,T15,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T15,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C36,T16,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C36,T16,2025Q4,2025Q4,1,No,In review,absent,2
+C36,T16,2026Q1,2026Q1,1,No,In review,absent,4
+C36,T16,2026Q2,2026Q2,1,No,In review,absent,1
+C36,T16,2026Q4,2026Q4,0,No,Ongoing,absent,2
+C36,T16,2026Q4,2026Q4,0,No,Undetermined,Undetermined,2
+C36,T16,2026Q4,2026Q4,0,Yes,Ongoing,Undetermined,1
+C36,T19,2025Q4,2025Q4,1,No,Ongoing,Undetermined,1
+C36,T20,2023Q2,2023Q2,1,Yes,Potentially ceased,absent,1
+C36,T20,2024Q1,2025Q4,1,No,In review,absent,1
+C36,T20,2024Q4,2024Q4,1,No,In review,absent,1
+C36,T20,2024Q4,2024Q4,1,Yes,Potentially ceased,absent,1
+C36,T20,2024Q4,2026Q3,0,No,In review,Undetermined,1
+C36,T20,2025Q1,2025Q1,1,No,In review,absent,2
+C36,T20,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C36,T20,2025Q3,2025Q3,1,No,In review,absent,3
+C36,T20,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T20,2025Q3,2026Q4,0,No,Ongoing,persistent,1
+C36,T20,2025Q4,2026Q2,0,No,Potentially ceased,Undetermined,1
+C36,T20,2026Q1,2026Q1,1,No,In review,absent,2
+C36,T20,2026Q1,2026Q3,0,No,In review,Undetermined,1
+C36,T20,2026Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T20,2026Q1,2026Q3,0,No,Potentially ceased,sporadic,1
+C36,T20,2026Q2,2026Q2,0,No,In review,Undetermined,3
+C36,T20,2026Q2,2026Q2,0,No,In review,absent,1
+C36,T20,2026Q2,2026Q2,0,No,In review,sporadic,2
+C36,T20,2026Q2,2026Q2,0,No,Ongoing,Undetermined,2
+C36,T20,2026Q2,2026Q2,0,No,Ongoing,sporadic,1
+C36,T20,2026Q2,2026Q2,0,No,Potentially ceased,sporadic,1
+C36,T20,2026Q2,2026Q3,0,No,In review,sporadic,1
+C36,T20,2026Q2,2026Q4,0,No,Ongoing,sporadic,1
+C36,T20,2026Q3,2026Q3,0,No,In review,Undetermined,3
+C36,T20,2026Q3,2026Q3,0,No,In review,frequent,1
+C36,T20,2026Q3,2026Q3,0,No,In review,sporadic,4
+C36,T20,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T20,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C36,T20,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T20,2026Q3,2026Q3,0,Yes,Potentially ceased,frequent,1
+C36,T20,2026Q4,2026Q4,0,No,Ongoing,Undetermined,2
+C36,T20,2026Q4,2026Q4,0,No,Ongoing,frequent,2
+C36,T20,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C36,T21,2023Q4,2025Q4,1,No,In review,absent,1
+C36,T21,2024Q1,2025Q1,1,No,In review,absent,1
+C36,T21,2024Q1,2025Q4,1,No,Ongoing,absent,1
+C36,T21,2024Q3,2025Q1,1,No,Ongoing,absent,1
+C36,T21,2024Q3,2025Q1,1,No,Potentially ceased,absent,1
+C36,T21,2024Q3,2025Q4,1,No,Ongoing,absent,1
+C36,T21,2025Q1,2025Q1,1,No,Ongoing,absent,1
+C36,T21,2025Q2,2025Q2,1,No,In review,absent,2
+C36,T21,2025Q2,2026Q1,1,No,In review,absent,1
+C36,T21,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T21,2026Q2,2026Q2,0,No,In review,absent,1
+C36,T21,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T22,2024Q3,2025Q3,1,No,Potentially ceased,absent,1
+C36,T22,2024Q4,2024Q4,1,No,In review,absent,1
+C36,T22,2024Q4,2025Q1,1,No,In review,absent,1
+C36,T22,2025Q1,2025Q1,1,No,In review,Undetermined,1
+C36,T22,2025Q1,2025Q1,1,No,In review,absent,2
+C36,T22,2025Q2,2025Q2,1,No,In review,absent,1
+C36,T22,2025Q3,2025Q3,1,No,In review,absent,1
+C36,T22,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C36,T22,2026Q1,2026Q1,1,No,In review,absent,2
+C36,T22,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C36,T22,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C36,T22,2026Q3,2026Q3,0,No,Ongoing,frequent,1
+C36,T22,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C36,T22,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C36,T22,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C36,T25,2024Q3,2024Q4,1,Yes,Potentially ceased,absent,1
+C36,T25,2025Q1,2025Q1,1,No,In review,absent,2
+C36,T25,2025Q1,2025Q1,1,No,Potentially ceased,absent,2
+C36,T25,2025Q1,2025Q1,1,No,Undetermined,absent,1
+C36,T25,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C36,T25,2025Q2,2025Q2,1,No,In review,absent,1
+C36,T25,2025Q2,2025Q2,1,No,Ongoing,absent,2
+C36,T25,2025Q3,2025Q3,1,No,In review,absent,2
+C36,T25,2025Q4,2025Q4,1,No,In review,absent,6
+C36,T25,2025Q4,2025Q4,1,No,Ongoing,absent,1
+C36,T25,2026Q1,2026Q1,1,No,In review,absent,2
+C36,T25,2026Q1,2026Q1,1,No,Potentially ceased,absent,3
+C36,T25,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C36,T25,2026Q2,2026Q2,0,No,In review,sporadic,1
+C36,T25,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C36,T25,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T25,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C36,T25,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C36,T26,2026Q2,2026Q2,0,No,In review,Undetermined,1
+C36,T26,2026Q2,2026Q2,0,No,In review,sporadic,1
+C36,T26,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C36,T26,2026Q3,2026Q3,0,No,In review,sporadic,1
+C36,T26,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C36,T26,2026Q3,2026Q3,0,No,Potentially ceased,Undetermined,1
+C36,T26,2026Q4,2026Q4,0,No,Ongoing,frequent,1
+C37,T03,2026Q2,2026Q2,0,No,In review,sporadic,1
+C37,T03,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C37,T03,2026Q4,2026Q4,0,Yes,Ongoing,sporadic,1
+C37,T05,2024Q1,2024Q4,1,No,Potentially ceased,absent,1
+C37,T05,2024Q2,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T05,2024Q3,2026Q3,0,Yes,Ongoing,sporadic,1
+C37,T05,2024Q4,2024Q4,1,No,In review,absent,1
+C37,T05,2024Q4,2024Q4,1,No,Potentially ceased,absent,2
+C37,T05,2025Q2,2025Q2,1,No,In review,absent,1
+C37,T05,2025Q2,2026Q3,0,No,Ongoing,persistent,1
+C37,T05,2025Q2,2026Q3,0,No,Potentially ceased,absent,1
+C37,T05,2025Q3,2025Q3,1,No,In review,absent,1
+C37,T05,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C37,T05,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C37,T05,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C37,T05,2026Q1,2026Q4,0,No,Ongoing,sporadic,1
+C37,T05,2026Q2,2026Q2,0,No,In review,sporadic,2
+C37,T05,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C37,T05,2026Q3,2026Q3,0,No,In review,sporadic,3
+C37,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T05,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C37,T05,2026Q4,2026Q4,0,Yes,Ongoing,Undetermined,1
+C37,T06,2024Q4,2025Q2,1,No,Potentially ceased,absent,1
+C37,T06,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T07,2024Q3,2024Q4,1,No,Potentially ceased,absent,1
+C37,T07,2024Q3,2026Q3,0,No,In review,sporadic,1
+C37,T07,2024Q4,2024Q4,1,No,In review,absent,4
+C37,T07,2024Q4,2024Q4,1,No,Potentially ceased,absent,5
+C37,T07,2024Q4,2025Q3,1,No,In review,absent,2
+C37,T07,2024Q4,2026Q2,0,No,In review,frequent,1
+C37,T07,2025Q2,2025Q2,1,No,In review,absent,3
+C37,T07,2026Q4,2026Q4,0,No,Undetermined,absent,1
+C37,T08,2024Q4,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T10,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C37,T10,2024Q4,2026Q3,0,No,Ongoing,sporadic,1
+C37,T10,2025Q1,2025Q1,1,No,Potentially ceased,absent,2
+C37,T10,2025Q2,2025Q2,1,No,In review,absent,4
+C37,T10,2025Q2,2025Q2,1,No,Ongoing,Undetermined,1
+C37,T10,2025Q2,2026Q3,0,No,Ongoing,sporadic,1
+C37,T10,2025Q3,2025Q3,1,No,In review,absent,3
+C37,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C37,T11,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C37,T11,2025Q4,2026Q2,0,No,Potentially ceased,Undetermined,1
+C37,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C37,T11,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C37,T11,2026Q1,2026Q2,0,No,Ongoing,Undetermined,1
+C37,T11,2026Q2,2026Q2,0,No,In review,frequent,1
+C37,T11,2026Q2,2026Q2,0,No,In review,sporadic,1
+C37,T11,2026Q3,2026Q3,0,No,In review,frequent,1
+C37,T11,2026Q3,2026Q3,0,No,Ongoing,sporadic,2
+C37,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,2
+C37,T11,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C37,T15,2026Q2,2026Q2,0,No,In review,sporadic,1
+C37,T15,2026Q3,2026Q3,0,No,In review,sporadic,1
+C37,T16,2026Q3,2026Q3,0,No,In review,absent,1
+C37,T16,2026Q3,2026Q3,0,No,In review,sporadic,1
+C37,T16,2026Q3,2026Q3,0,No,Ongoing,absent,1
+C37,T16,2026Q4,2026Q4,0,No,Undetermined,Undetermined,1
+C37,T17,2024Q3,2026Q1,1,No,Potentially ceased,absent,1
+C37,T17,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C37,T17,2026Q3,2026Q3,0,No,In review,sporadic,1
+C37,T21,2024Q2,2026Q4,0,Yes,Ongoing,persistent,1
+C37,T21,2025Q3,2025Q4,1,No,In review,absent,1
+C37,T21,2026Q2,2026Q2,1,Yes,Potentially ceased,absent,1
+C37,T22,2024Q4,2024Q4,1,No,In review,absent,1
+C37,T22,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C37,T22,2025Q1,2025Q1,1,No,In review,absent,1
+C37,T22,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C37,T22,2025Q2,2025Q2,1,No,In review,absent,4
+C37,T22,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C37,T22,2025Q3,2025Q3,1,No,In review,absent,1
+C37,T22,2025Q3,2025Q3,1,No,Potentially ceased,absent,3
+C37,T22,2025Q3,2026Q1,1,No,In review,absent,1
+C37,T22,2025Q3,2026Q3,0,No,In review,absent,1
+C37,T22,2025Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T22,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C37,T22,2026Q4,2026Q4,0,No,Ongoing,persistent,1
+C37,T25,2025Q2,2025Q2,1,No,In review,Undetermined,1
+C37,T25,2025Q2,2025Q2,1,No,In review,absent,2
+C37,T25,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C37,T25,2026Q4,2026Q4,0,No,Ongoing,absent,1
+C37,T26,2026Q3,2026Q3,0,No,In review,sporadic,1
+C38,T05,2024Q3,2026Q1,1,No,In review,absent,1
+C38,T05,2024Q3,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T05,2024Q3,2026Q4,0,No,Ongoing,frequent,1
+C38,T05,2024Q4,2025Q1,1,No,Undetermined,absent,1
+C38,T05,2024Q4,2026Q2,1,No,Undetermined,absent,1
+C38,T05,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C38,T05,2025Q1,2025Q4,1,No,Undetermined,absent,1
+C38,T05,2025Q1,2026Q1,1,No,In review,absent,1
+C38,T05,2025Q1,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T05,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C38,T05,2025Q3,2025Q3,1,No,Potentially ceased,absent,4
+C38,T05,2025Q3,2025Q3,1,No,Undetermined,absent,1
+C38,T05,2025Q3,2025Q4,1,No,Undetermined,absent,2
+C38,T05,2025Q3,2026Q1,1,No,In review,absent,1
+C38,T05,2025Q3,2026Q2,1,No,In review,absent,2
+C38,T05,2025Q3,2026Q3,0,No,Ongoing,sporadic,2
+C38,T05,2025Q4,2025Q4,1,No,Potentially ceased,absent,1
+C38,T05,2026Q1,2026Q1,1,No,In review,absent,1
+C38,T05,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C38,T05,2026Q2,2026Q2,1,No,In review,absent,1
+C38,T05,2026Q3,2026Q3,0,No,Ongoing,Undetermined,1
+C38,T06,2024Q3,2025Q3,1,No,In review,absent,1
+C38,T06,2024Q3,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T06,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C38,T06,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C38,T06,2025Q3,2025Q4,1,No,Undetermined,absent,1
+C38,T08,2025Q3,2025Q3,1,No,Undetermined,absent,1
+C38,T10,2024Q1,2025Q2,1,No,Undetermined,absent,1
+C38,T10,2024Q1,2025Q4,1,No,Undetermined,absent,1
+C38,T10,2024Q3,2026Q1,1,No,In review,absent,1
+C38,T10,2024Q4,2024Q4,1,No,Ongoing,absent,1
+C38,T10,2024Q4,2024Q4,1,No,Potentially ceased,absent,1
+C38,T10,2024Q4,2026Q1,1,No,In review,absent,1
+C38,T10,2025Q2,2025Q2,1,No,In review,absent,1
+C38,T10,2025Q2,2025Q2,1,No,Potentially ceased,absent,2
+C38,T10,2025Q2,2025Q2,1,No,Undetermined,Undetermined,1
+C38,T10,2025Q2,2025Q2,1,No,Undetermined,absent,2
+C38,T10,2025Q2,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T10,2025Q3,2025Q3,1,No,In review,absent,1
+C38,T10,2025Q3,2025Q3,1,No,Potentially ceased,absent,2
+C38,T10,2025Q3,2025Q3,1,No,Undetermined,absent,3
+C38,T10,2026Q1,2026Q1,1,No,Ongoing,absent,1
+C38,T11,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C38,T11,2025Q4,2025Q4,1,No,Undetermined,absent,1
+C38,T11,2026Q1,2026Q1,1,No,In review,absent,1
+C38,T11,2026Q2,2026Q2,1,No,Undetermined,absent,1
+C38,T11,2026Q4,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T12,2026Q1,2026Q1,1,No,Potentially ceased,absent,1
+C38,T12,2026Q1,2026Q3,0,No,Potentially ceased,frequent,1
+C38,T12,2026Q3,2026Q3,0,No,In review,sporadic,1
+C38,T12,2026Q3,2026Q3,0,No,Ongoing,frequent,3
+C38,T17,2025Q1,2026Q4,0,No,Ongoing,Undetermined,1
+C38,T17,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C38,T17,2025Q2,2025Q2,1,No,Undetermined,absent,1
+C38,T17,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C38,T17,2025Q3,2025Q3,1,No,Potentially ceased,absent,1
+C38,T17,2026Q1,2026Q4,0,No,Ongoing,sporadic,1
+C38,T18,2025Q1,2025Q1,1,No,In review,absent,3
+C38,T18,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C38,T18,2025Q1,2026Q1,1,No,In review,absent,1
+C38,T18,2025Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C38,T18,2025Q1,2026Q3,0,No,Ongoing,frequent,4
+C38,T18,2025Q2,2026Q3,0,No,In review,frequent,1
+C38,T18,2026Q1,2026Q1,1,No,In review,absent,2
+C38,T18,2026Q1,2026Q1,1,No,Potentially ceased,absent,2
+C38,T18,2026Q1,2026Q3,0,No,Ongoing,frequent,2
+C38,T18,2026Q1,2026Q3,0,No,Ongoing,sporadic,1
+C38,T18,2026Q1,2026Q3,0,No,Potentially ceased,frequent,1
+C38,T18,2026Q3,2026Q3,0,No,In review,Undetermined,1
+C38,T18,2026Q3,2026Q3,0,No,In review,frequent,1
+C38,T18,2026Q3,2026Q3,0,No,In review,sporadic,3
+C38,T18,2026Q3,2026Q3,0,No,Ongoing,frequent,2
+C38,T18,2026Q3,2026Q3,0,No,Ongoing,persistent,1
+C38,T18,2026Q3,2026Q3,0,No,Ongoing,sporadic,1
+C38,T18,2026Q3,2026Q3,0,No,Potentially ceased,sporadic,1
+C38,T20,2025Q1,2026Q3,0,No,Ongoing,Undetermined,1
+C38,T20,2025Q2,2025Q4,1,No,Undetermined,absent,1
+C38,T21,2025Q3,2025Q3,1,No,Undetermined,absent,1
+C38,T21,2025Q4,2025Q4,1,No,In review,Undetermined,1
+C38,T22,2025Q1,2025Q1,1,No,Undetermined,absent,1
+C38,T22,2025Q3,2025Q3,1,No,In review,absent,1
+C38,T25,2024Q4,2024Q4,1,No,Undetermined,absent,1
+C38,T25,2025Q2,2025Q2,1,No,Potentially ceased,absent,1
+C38,T25,2025Q3,2025Q3,1,No,Ongoing,absent,1
+C38,T25,2025Q4,2025Q4,1,No,In review,absent,1
+C38,T25,2026Q1,2026Q1,1,No,In review,absent,1
+C39,T18,2026Q2,2026Q2,1,Yes,Undetermined,Undetermined,1
+C40,T05,2024Q2,2026Q4,0,Yes,Ongoing,persistent,1
+C40,T05,2025Q1,2026Q2,1,Yes,Potentially ceased,absent,1
+C40,T07,2025Q3,2025Q3,1,Yes,Potentially ceased,absent,2
+C40,T07,2025Q4,2026Q1,1,No,Potentially ceased,absent,1
+C40,T07,2025Q4,2026Q3,0,Yes,In review,sporadic,1
+C40,T07,2026Q1,2026Q1,1,Yes,Potentially ceased,absent,1
+C40,T07,2026Q1,2026Q2,0,Yes,In review,frequent,1
+C40,T07,2026Q3,2026Q3,0,Yes,In review,sporadic,2
+C40,T07,2026Q3,2026Q3,0,Yes,Potentially ceased,sporadic,1
+C40,T07,2026Q3,2026Q4,0,Yes,Ongoing,frequent,1
+C40,T07,2026Q4,2026Q4,0,No,Ongoing,sporadic,1
+C40,T08,2025Q2,2026Q3,0,Yes,Ongoing,Undetermined,1
+C40,T10,2024Q3,2025Q2,1,Yes,Potentially ceased,absent,1
+C40,T10,2025Q1,2025Q1,1,Yes,Potentially ceased,absent,1
+C40,T11,2026Q1,2026Q4,0,No,Undetermined,persistent,1
+C40,T15,2025Q4,2025Q4,1,Yes,Potentially ceased,absent,1
+C40,T22,2025Q1,2025Q1,1,No,Potentially ceased,absent,1
+C40,T25,2026Q3,2026Q3,0,Yes,In review,sporadic,1

@@ -68,3 +68,17 @@ IEA (2026), [Annual change in global electricity generation by source, 2024–20
 Run **python3 calendar_check.py** to check the revision files and the additional time-normalized comparison. Add --fetch to validate all three Ember source files and the IEA chart. The April report [already identifies a calendar effect](https://ember-energy.org/app/uploads/2026/04/Global-Electricity-Review-2026.pdf#page=53). We test the revised wind-and-solar threshold. In calendar_results.json arrays list wind-plus-solar growth, demand growth, their gap, fossil generation growth (all TWh) and change in total power emissions (MtCO2e). Each historical pair shows raw totals then the change in daily averages multiplied by days in the later year. The February-only sensitivity replaces February 2024 by 28/29 of that month’s value. It is an estimate, not observed leap-day output. Components and differences are rounded separately.
 
 In the December annual series, fossil generation fell by 48.210 TWh and power emissions by 22.245 MtCO2e. Their changes at a common 365 days were +2.190 TWh and +17.924 MtCO2e. Both normalized signs differ in the monthly file (−16.607 TWh and −0.454 MtCO2e). Avoid claiming a robust reversal of fossil generation or emissions. April power sector emissions are reconstructed by adding the clean and fossil categories. Aggregation and revisions affect the last digits.
+
+## What happened to total emissions?
+
+Global power emissions rose in **27 of 40 months** with lower emissions intensity year over year.
+
+From July 2023 to October 2026 generation rose and emissions per unit fell year over year every month. Comparing daily averages to account for leap years changes the total-emissions count from 27 to 28. In a fixed 51-economy panel the count is 22 either way. The panel and the World series cover different populations.
+
+Run from this folder [`python3 total_change.py`](total_change.py).
+
+## Does a three-year improvement hold every year?
+
+Compare the first and last of four consecutive 12-month periods ending in October 2026. Of 51 economies, **22 generated more electricity with lower total emissions**. None did both in all three year-over-year comparisons. Czechia and Germany met both criteria across the full span but never in a single step. The count meeting both at every step changes from three to two to one to zero to zero as the end month moves from June through October 2026. This measures production in this panel and window only.
+
+[`python3 endpoints.py`](endpoints.py)
