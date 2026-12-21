@@ -1,0 +1,73 @@
+sample,strata,min_each,cells,countries,yes_total,no_total,yes_pct,no_pct,gap_pp,drop_country_low,drop_country_high,positive,negative,equal
+tracked,country_group,1,17,17,342,1095,58.81255,26.18768,32.62487,29.46215,34.34438,12,3,2
+tracked,country_group,3,14,14,298,1076,59.14405,25.81197,33.33208,30.17738,35.13944,11,2,1
+tracked,country_group,5,9,9,215,1033,59.88217,24.78963,35.09254,31.8025,37.77084,8,1,0
+tracked,country_group,10,5,5,180,647,61.60789,25.19993,36.40796,32.59011,40.96799,5,0,0
+tracked,country_group + first_flag_quarter,1,62,16,184,567,58.94679,28.44793,30.49886,26.77176,33.59044,36,15,11
+tracked,country_group + first_flag_quarter,3,15,5,92,272,52.58482,25.18804,27.39678,21.74194,38.43854,11,3,1
+tracked,country_group + first_flag_quarter,5,8,4,68,107,58.50179,28.70529,29.7965,21.49155,44.61411,7,1,0
+tracked,country_group + first_flag_quarter,10,3,2,38,59,59.04784,27.70886,31.33898,13.48268,66.96833,3,0,0
+tracked,country_group + last_plume_quarter,1,53,17,204,670,53.03931,25.9417,27.09761,24.2571,28.97091,25,9,19
+tracked,country_group + last_plume_quarter,3,19,9,121,371,51.33867,20.30431,31.03435,27.55896,37.20744,15,2,2
+tracked,country_group + last_plume_quarter,5,7,3,70,213,50.85029,18.85753,31.99277,25.99311,51.89426,6,1,0
+tracked,country_group + last_plume_quarter,10,3,2,40,120,41.47157,13.52809,27.94349,14.57482,56.9697,2,1,0
+tracked,country_group + source_type_group,1,59,16,228,837,60.64929,24.80926,35.84003,32.60883,39.01879,41,8,10
+tracked,country_group + source_type_group,3,15,6,139,528,60.07551,22.4258,37.64971,35.14365,47.02617,15,0,0
+tracked,country_group + source_type_group,5,11,6,125,459,58.27693,23.02261,35.25432,32.1518,42.40809,11,0,0
+tracked,country_group + source_type_group,10,3,1,42,164,38.58131,16.00346,22.57785,,,3,0,0
+tracked,country_group + first_flag_quarter + source_type_group,1,72,13,119,255,61.58415,26.76102,34.82313,30.29059,41.45777,45,13,14
+tracked,country_group + first_flag_quarter + source_type_group,3,9,3,31,45,46.70542,28.64179,18.06363,6.66667,22.76844,6,2,1
+tracked,country_group + first_flag_quarter + source_type_group,5,1,1,6,14,50.0,35.71429,14.28571,,,1,0,0
+tracked,country_group + last_plume_quarter + source_type_group,1,73,14,129,351,53.47781,23.88042,29.59739,25.62243,35.37198,37,9,27
+tracked,country_group + last_plume_quarter + source_type_group,3,12,5,43,88,37.33346,15.08268,22.25078,18.51834,37.27034,8,1,3
+tracked,country_group + first_flag_quarter + last_plume_quarter,1,62,16,130,414,61.03572,22.78658,38.24914,36.30594,40.8248,34,7,21
+tracked,country_group + first_flag_quarter + last_plume_quarter,3,10,5,48,138,62.66394,21.34784,41.3161,33.17548,46.14394,9,1,0
+tracked,country_group + first_flag_quarter + last_plume_quarter,5,4,3,29,42,75.50229,30.32126,45.18103,26.95925,54.66238,4,0,0
+tracked,country_group + first_flag_quarter + last_plume_quarter,10,1,1,12,14,91.66667,21.42857,70.2381,,,1,0,0
+tracked,country_group + first_flag_quarter + last_plume_quarter + source_type_group,1,53,11,67,144,64.5607,20.87735,43.68334,39.31661,54.09253,31,3,19
+tracked,country_group + first_flag_quarter + last_plume_quarter + source_type_group,3,1,1,3,8,66.66667,50.0,16.66667,,,1,0,0
+zero_frequency,country_group,1,15,15,150,596,78.17899,35.77255,42.40644,39.01057,45.48007,11,2,2
+zero_frequency,country_group,3,8,8,123,503,76.69995,35.62316,41.07679,37.03276,44.38489,5,2,1
+zero_frequency,country_group,5,7,7,108,500,76.8212,33.3045,43.51671,39.809,47.07693,5,1,1
+zero_frequency,country_group,10,4,4,80,347,76.09329,29.04279,47.0505,43.22745,50.38859,4,0,0
+zero_frequency,country_group + first_flag_quarter,1,33,11,84,246,75.10613,42.33002,32.77611,28.56549,35.37275,23,3,7
+zero_frequency,country_group + first_flag_quarter,3,7,4,34,91,63.77279,37.0975,26.67529,24.15371,29.17616,7,0,0
+zero_frequency,country_group + first_flag_quarter,5,4,3,25,45,62.52244,39.45242,23.07002,19.5122,25.99094,4,0,0
+zero_frequency,country_group + last_plume_quarter,1,29,11,93,223,73.74424,44.03994,29.7043,24.94951,33.03749,16,3,10
+zero_frequency,country_group + last_plume_quarter,3,10,5,46,154,69.55983,36.50164,33.05819,29.27662,35.98971,9,0,1
+zero_frequency,country_group + last_plume_quarter,5,3,3,22,33,72.37699,40.72835,31.64865,18.79148,40.3044,3,0,0
+zero_frequency,country_group + source_type_group,1,35,13,99,409,77.42512,33.35485,44.07027,40.52199,47.8249,21,4,10
+zero_frequency,country_group + source_type_group,3,11,5,66,280,75.14591,27.64741,47.4985,41.46883,55.22055,9,0,2
+zero_frequency,country_group + source_type_group,5,6,4,49,234,75.73381,19.65971,56.0741,50.58656,64.78283,6,0,0
+zero_frequency,country_group + source_type_group,10,1,1,12,65,58.33333,16.92308,41.41026,,,1,0,0
+zero_frequency,country_group + first_flag_quarter + source_type_group,1,36,8,52,126,78.1914,38.271,39.9204,36.38269,44.77318,23,3,10
+zero_frequency,country_group + first_flag_quarter + source_type_group,3,2,1,8,15,62.21837,30.32929,31.88908,,,2,0,0
+zero_frequency,country_group + first_flag_quarter + source_type_group,5,1,1,5,11,60.0,45.45455,14.54545,,,1,0,0
+zero_frequency,country_group + last_plume_quarter + source_type_group,1,38,10,59,139,74.65863,44.12402,30.53461,25.08753,36.2957,20,5,13
+zero_frequency,country_group + last_plume_quarter + source_type_group,3,3,3,12,18,71.5094,46.72385,24.78554,18.64754,33.62218,2,0,1
+zero_frequency,country_group + first_flag_quarter + last_plume_quarter,1,31,11,62,180,74.17604,36.85065,37.3254,33.85249,41.36504,20,3,8
+zero_frequency,country_group + first_flag_quarter + last_plume_quarter,3,4,4,20,33,64.3346,39.23954,25.09506,20.92457,29.54764,4,0,0
+zero_frequency,country_group + first_flag_quarter + last_plume_quarter,5,2,2,11,22,57.05329,30.09404,26.95925,19.60784,40.0,2,0,0
+zero_frequency,country_group + first_flag_quarter + last_plume_quarter + source_type_group,1,27,8,34,66,78.79699,33.17392,45.62307,42.47314,50.31306,19,1,7
+zero_frequency,country_group + first_flag_quarter + last_plume_quarter + source_type_group,3,1,1,3,8,66.66667,50.0,16.66667,,,1,0,0
+zero_two,country_group,1,14,14,119,447,89.88888,49.54922,40.33966,33.43291,44.03845,10,2,2
+zero_two,country_group,3,8,8,107,364,88.92545,49.69414,39.23131,31.33143,43.23542,5,2,1
+zero_two,country_group,5,7,7,95,361,88.80803,47.53923,41.2688,33.36933,45.58842,5,1,1
+zero_two,country_group,10,3,3,58,223,91.88787,43.47923,48.40864,37.42355,62.0365,3,0,0
+zero_two,country_group + first_flag_quarter,1,32,11,70,163,85.98924,59.70535,26.28389,18.41612,32.20671,18,3,11
+zero_two,country_group + first_flag_quarter,3,3,2,17,36,69.60721,64.25766,5.34955,2.59481,11.90476,2,1,0
+zero_two,country_group + first_flag_quarter,5,2,2,14,22,70.46714,72.60491,-2.13777,-10.83333,11.90476,1,1,0
+zero_two,country_group + last_plume_quarter,1,28,11,83,147,85.53285,58.30658,27.22627,19.71855,31.09658,14,2,12
+zero_two,country_group + last_plume_quarter,3,7,4,31,74,82.20597,55.92871,26.27726,15.49294,36.57143,6,0,1
+zero_two,country_group + last_plume_quarter,5,3,3,18,24,88.38821,55.45927,32.92894,9.36768,49.23077,3,0,0
+zero_two,country_group + source_type_group,1,30,11,84,281,91.00413,47.65298,43.35115,35.82097,48.56291,20,2,8
+zero_two,country_group + source_type_group,3,9,5,52,167,92.48475,44.75167,47.73309,42.2848,59.8618,8,0,1
+zero_two,country_group + source_type_group,5,4,3,31,115,91.77608,42.86226,48.91382,39.07563,60.72165,4,0,0
+zero_two,country_group + first_flag_quarter + source_type_group,1,28,8,39,69,92.85027,58.5819,34.26837,26.05502,46.13181,16,3,9
+zero_two,country_group + first_flag_quarter + source_type_group,3,1,1,4,6,75.0,83.33333,-8.33333,,,0,1,0
+zero_two,country_group + last_plume_quarter + source_type_group,1,30,10,46,71,92.2156,61.75297,30.46263,21.16212,36.63317,17,2,11
+zero_two,country_group + last_plume_quarter + source_type_group,3,2,2,6,11,100.0,84.26966,15.73034,0.0,28.57143,1,0,1
+zero_two,country_group + first_flag_quarter + last_plume_quarter,1,25,11,46,117,83.20608,53.97555,29.23053,21.76205,38.08003,14,2,9
+zero_two,country_group + first_flag_quarter + last_plume_quarter,3,2,2,11,15,81.37045,73.66167,7.70878,7.27273,8.33333,2,0,0
+zero_two,country_group + first_flag_quarter + last_plume_quarter,5,1,1,5,11,80.0,72.72727,7.27273,,,1,0,0
+zero_two,country_group + first_flag_quarter + last_plume_quarter + source_type_group,1,19,8,22,43,95.59055,51.77603,43.81452,37.01454,53.00055,13,1,5

@@ -31,3 +31,11 @@ Run python3 check.py with the standard library to reproduce dual.csv and monthly
 Each of 11 possible ending months with data available in 2026 defines one series of non-overlapping twelve-month windows. The first available windows end in 1979 or 1980. If either hemisphere is missing a month for the metric, drop that window. We average months by actual days, fixed non-leap days or equal weights. y1 through y5 are the five lowest end years and gap compares ranks four and five. Only November puts the four most recent periods in the four lowest places for both indicators. This holds under all three weight choices. The November series has 47 usable windows for extent and 46 for area. This is sensitive to the end month and cannot establish a calendar-year record. The January 2025 sensor transition also matters. For scale, adding 0.15436 million square kilometres to both the 2025 and 2026 annual combined extent averages would change the fourth-place comparison. The hypothetical change tests sensitivity. It does not estimate sensor bias.
 
 The daily comparison uses 354 common dates from January 1 to December 20 without February 29 in 1989 through 2026. A date qualifies when each hemisphere independently ranks in the lowest five for that month and day. Ties use the number strictly below plus one. dual.csv gives annual counts and the mean of the daily sums. In 2026, 85 dates met this test, below 151 in 2025 and 123 in 2024.
+
+## Does one month drive the result?
+
+With the November boundary fixed, both sea-ice comparisons survived **all 12** single-month omissions.
+
+For every December–November period starting with the one ending in 1979, omit the same calendar month and weight the remaining observations by days. For both global measures the periods ending in 2023–2026 still occupy the four lowest positions in every trial. The Northern Hemisphere alone never gives this result. Omitting a month keeps the endpoints fixed. Moving the entire window tests a different question.
+
+Run from this folder [`python3 omit_month.py`](omit_month.py).
