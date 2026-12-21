@@ -1,0 +1,120 @@
+{
+  "primary": {
+    "n": 121,
+    "codes": 22,
+    "increase": 68,
+    "decrease": 3,
+    "same": 50,
+    "median": 0.073146,
+    "mean": 9.315,
+    "code_weighted": 19.1525,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "full_years": {
+    "n": 69,
+    "codes": 14,
+    "increase": 44,
+    "decrease": 2,
+    "same": 23,
+    "median": 0.15,
+    "mean": 7.6929,
+    "code_weighted": 20.6665,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "strict": {
+    "n": 68,
+    "codes": 14,
+    "increase": 43,
+    "decrease": 2,
+    "same": 23,
+    "median": 0.15,
+    "mean": 7.8053,
+    "code_weighted": 20.6863,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "complete": {
+    "n": 37,
+    "codes": 8,
+    "increase": 24,
+    "decrease": 1,
+    "same": 12,
+    "median": 0.15,
+    "mean": 9.5527,
+    "code_weighted": 26.8058,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "paired": {
+    "n": 110,
+    "codes": 21,
+    "increase": 63,
+    "decrease": 2,
+    "same": 45,
+    "median": 0.1026315,
+    "mean": 9.7498,
+    "code_weighted": 19.7987,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "paired_source": {
+    "n": 43,
+    "codes": 15,
+    "increase": 17,
+    "decrease": 1,
+    "same": 25,
+    "median": 0.0,
+    "mean": 1.3332,
+    "code_weighted": 0.4228,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  },
+  "28C": {
+    "n": 121,
+    "codes": 22,
+    "increase": 35,
+    "decrease": 4,
+    "same": 82,
+    "median": 0.0,
+    "mean": 1.0065,
+    "code_weighted": 0.5936,
+    "emerged": [
+      "RMW00040710"
+    ],
+    "exceeds": [
+      "RMW00040710"
+    ],
+    "exceeds_even_if_missing": [
+      "RMW00040710"
+    ],
+    "opposite": []
+  },
+  "30C": {
+    "n": 121,
+    "codes": 22,
+    "increase": 13,
+    "decrease": 4,
+    "same": 104,
+    "median": 0.0,
+    "mean": 0.3435,
+    "code_weighted": 0.0343,
+    "emerged": [],
+    "exceeds": [],
+    "exceeds_even_if_missing": [],
+    "opposite": []
+  }
+}
