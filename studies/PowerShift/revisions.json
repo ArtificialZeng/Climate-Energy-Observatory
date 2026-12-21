@@ -1,0 +1,115 @@
+{
+  "order_GWh": [
+    "wind_solar",
+    "demand",
+    "generation",
+    "gap_demand",
+    "gap_generation"
+  ],
+  "April": [
+    840530,
+    849140,
+    849140,
+    -8610,
+    -8610
+  ],
+  "December": [
+    866222,
+    863758,
+    863758,
+    2464,
+    2464
+  ],
+  "April_residual": [
+    10060,
+    32070,
+    47590,
+    -22010,
+    -37530
+  ],
+  "December_residual": [
+    11825,
+    19077,
+    34401,
+    -7252,
+    -22576
+  ],
+  "shift": [
+    25692,
+    14618,
+    14618,
+    11074,
+    11074
+  ],
+  "terms": {
+    "common": [
+      8572,
+      -14663,
+      -13911,
+      23235,
+      22483
+    ],
+    "enter": [
+      15355,
+      41774,
+      41218,
+      -26419,
+      -25863
+    ],
+    "leave": [
+      0,
+      500,
+      500,
+      -500,
+      -500
+    ],
+    "residual": [
+      1765,
+      -12993,
+      -13189,
+      14758,
+      14954
+    ]
+  },
+  "common_n": 90,
+  "entrants": [
+    "ALB",
+    "ARE",
+    "IDN",
+    "ISL",
+    "SAU"
+  ],
+  "leavers": [
+    "QAT"
+  ],
+  "December_demand_growth_only": [
+    825200,
+    908829,
+    874473,
+    -83629,
+    -49273
+  ],
+  "reversal_if_term_held_back": {
+    "gap_demand": [
+      "AUS",
+      "CHN",
+      "IND",
+      "JPN",
+      "KGZ",
+      "KWT",
+      "MYS",
+      "USA"
+    ],
+    "gap_generation": [
+      "AUS",
+      "CHN",
+      "IND",
+      "JPN",
+      "KGZ",
+      "KWT",
+      "MDA",
+      "MYS",
+      "THA"
+    ]
+  }
+}

@@ -1,0 +1,2202 @@
+row_in_source,area,period,series,TWh,published_YoY_TWh
+1242,Afghanistan,2024,Solar,0.787,0.37
+1243,Afghanistan,2024,Wind,0.0,0.0
+1252,Afghanistan,2024,Wind and solar,0.787,0.37
+1255,Afghanistan,2024,Clean,1.537,0.37
+1256,Afghanistan,2024,Fossil,0.13,0.0
+1257,Afghanistan,2024,Total generation,1.667,0.37
+1258,Afghanistan,2024,Demand,7.497,-0.02
+2083,Albania,2024,Solar,0.628,0.385
+2084,Albania,2024,Wind,0.0,0.0
+2093,Albania,2024,Wind and solar,0.628,0.385
+2096,Albania,2024,Clean,8.628,-0.325
+2097,Albania,2024,Fossil,0.0,0.0
+2098,Albania,2024,Total generation,8.628,-0.325
+2099,Albania,2024,Demand,8.958,0.925
+2100,Albania,2025,Solar,0.964,0.336
+2101,Albania,2025,Wind,0.0,0.0
+2110,Albania,2025,Wind and solar,0.964,0.336
+2113,Albania,2025,Clean,9.059,0.431
+2114,Albania,2025,Fossil,0.0,0.0
+2115,Albania,2025,Total generation,9.059,0.431
+2116,Albania,2025,Demand,9.939,0.981
+2525,Algeria,2024,Solar,0.93,0.06
+2526,Algeria,2024,Wind,0.02,0.0
+2535,Algeria,2024,Wind and solar,0.95,0.06
+2538,Algeria,2024,Clean,0.97,0.06
+2539,Algeria,2024,Fossil,95.33,0.36
+2540,Algeria,2024,Total generation,96.3,0.42
+2541,Algeria,2024,Demand,93.78,0.34
+2950,American Samoa,2024,Solar,0.015,0.006
+2951,American Samoa,2024,Wind,0.0,0.0
+2960,American Samoa,2024,Wind and solar,0.015,0.006
+2963,American Samoa,2024,Clean,0.015,0.006
+2964,American Samoa,2024,Fossil,0.17,0.0
+2965,American Samoa,2024,Total generation,0.185,0.006
+2966,American Samoa,2024,Demand,0.185,0.006
+3375,Angola,2024,Solar,0.684,0.063
+3376,Angola,2024,Wind,0.0,0.0
+3385,Angola,2024,Wind and solar,0.684,0.063
+3388,Angola,2024,Clean,11.734,-0.157
+3389,Angola,2024,Fossil,4.1,0.01
+3390,Angola,2024,Total generation,15.834,-0.147
+3391,Angola,2024,Demand,15.834,-0.147
+3800,Antigua and Barbuda,2024,Solar,0.027,0.001
+3801,Antigua and Barbuda,2024,Wind,0.0,0.0
+3810,Antigua and Barbuda,2024,Wind and solar,0.027,0.001
+3813,Antigua and Barbuda,2024,Clean,0.027,0.001
+3814,Antigua and Barbuda,2024,Fossil,0.34,0.0
+3815,Antigua and Barbuda,2024,Total generation,0.367,0.001
+3816,Antigua and Barbuda,2024,Demand,0.367,0.001
+4411,Argentina,2024,Solar,4.364,0.681
+4412,Argentina,2024,Wind,16.165,1.686
+4420,Argentina,2024,Wind and solar,20.529,2.368
+4423,Argentina,2024,Clean,63.084,2.062
+4424,Argentina,2024,Fossil,90.53,2.576
+4425,Argentina,2024,Total generation,153.614,4.639
+4426,Argentina,2024,Demand,162.782,-1.536
+4427,Argentina,2025,Solar,5.532,1.168
+4428,Argentina,2025,Wind,18.632,2.467
+4436,Argentina,2025,Wind and solar,24.164,3.635
+4439,Argentina,2025,Clean,63.022,-0.062
+4440,Argentina,2025,Fossil,90.705,0.175
+4441,Argentina,2025,Total generation,153.726,0.112
+4442,Argentina,2025,Demand,163.006,0.224
+4851,Armenia,2024,Solar,0.6,-0.17
+4852,Armenia,2024,Wind,0.0,0.0
+4861,Armenia,2024,Wind and solar,0.6,-0.17
+4864,Armenia,2024,Clean,5.23,0.3
+4865,Armenia,2024,Fossil,3.52,-0.2
+4866,Armenia,2024,Total generation,8.75,0.1
+4867,Armenia,2024,Demand,7.36,-0.15
+4868,Armenia,2025,Solar,0.833,0.233
+4869,Armenia,2025,Wind,0.0,0.0
+4878,Armenia,2025,Wind and solar,0.833,0.233
+4881,Armenia,2025,Clean,5.216,-0.014
+4882,Armenia,2025,Fossil,3.378,-0.142
+4883,Armenia,2025,Total generation,8.593,-0.157
+4884,Armenia,2025,Demand,6.737,-0.623
+5293,Aruba,2024,Solar,0.044,0.006
+5294,Aruba,2024,Wind,0.14,0.0
+5303,Aruba,2024,Wind and solar,0.184,0.006
+5306,Aruba,2024,Clean,0.184,0.006
+5307,Aruba,2024,Fossil,0.83,0.0
+5308,Aruba,2024,Total generation,1.014,0.006
+5309,Aruba,2024,Demand,1.014,0.006
+6282,Australia,2024,Solar,51.849,5.927
+6283,Australia,2024,Wind,32.894,1.051
+6290,Australia,2024,Wind and solar,84.743,6.978
+6293,Australia,2024,Clean,101.51,5.348
+6294,Australia,2024,Fossil,182.411,3.793
+6295,Australia,2024,Total generation,283.92,9.14
+6296,Australia,2024,Demand,283.92,9.14
+6297,Australia,2025,Solar,58.381,6.532
+6298,Australia,2025,Wind,39.594,6.7
+6305,Australia,2025,Wind and solar,97.975,13.232
+6308,Australia,2025,Clean,113.69,12.18
+6309,Australia,2025,Fossil,172.232,-10.179
+6310,Australia,2025,Total generation,285.922,2.002
+6311,Australia,2025,Demand,285.922,2.002
+6890,Austria,2024,Solar,8.14,1.25
+6891,Austria,2024,Wind,9.147,1.107
+6900,Austria,2024,Wind and solar,17.287,2.357
+6903,Austria,2024,Clean,67.667,7.507
+6904,Austria,2024,Fossil,10.81,-0.01
+6905,Austria,2024,Total generation,78.477,7.497
+6906,Austria,2024,Demand,71.697,0.787
+6907,Austria,2025,Solar,10.304,2.164
+6908,Austria,2025,Wind,8.321,-0.826
+6917,Austria,2025,Wind and solar,18.625,1.338
+6920,Austria,2025,Clean,61.264,-6.403
+6921,Austria,2025,Fossil,11.975,1.165
+6922,Austria,2025,Total generation,73.239,-5.238
+6923,Austria,2025,Demand,77.349,5.652
+7332,Azerbaijan,2024,Solar,0.438,0.168
+7333,Azerbaijan,2024,Wind,0.09,0.01
+7342,Azerbaijan,2024,Wind and solar,0.528,0.178
+7345,Azerbaijan,2024,Clean,3.628,1.528
+7346,Azerbaijan,2024,Fossil,24.57,-2.62
+7347,Azerbaijan,2024,Total generation,28.198,-1.092
+7348,Azerbaijan,2024,Demand,26.968,0.708
+7349,Azerbaijan,2025,Solar,0.453,0.015
+7350,Azerbaijan,2025,Wind,0.088,-0.002
+7359,Azerbaijan,2025,Wind and solar,0.542,0.014
+7362,Azerbaijan,2025,Clean,3.476,-0.152
+7363,Azerbaijan,2025,Fossil,24.698,0.128
+7364,Azerbaijan,2025,Total generation,28.174,-0.024
+7365,Azerbaijan,2025,Demand,26.647,-0.321
+7774,Bahamas,2024,Solar,0.047,0.02
+7775,Bahamas,2024,Wind,0.0,0.0
+7784,Bahamas,2024,Wind and solar,0.047,0.02
+7787,Bahamas,2024,Clean,0.047,0.02
+7788,Bahamas,2024,Fossil,2.23,0.04
+7789,Bahamas,2024,Total generation,2.277,0.06
+7790,Bahamas,2024,Demand,2.277,0.06
+8199,Bahrain,2024,Solar,0.1,0.016
+8200,Bahrain,2024,Wind,0.0,0.0
+8209,Bahrain,2024,Wind and solar,0.1,0.016
+8212,Bahrain,2024,Clean,0.1,0.016
+8213,Bahrain,2024,Fossil,37.85,0.47
+8214,Bahrain,2024,Total generation,37.95,0.486
+8215,Bahrain,2024,Demand,38.44,0.496
+8624,Bangladesh,2024,Solar,1.619,0.513
+8625,Bangladesh,2024,Wind,0.0,0.0
+8634,Bangladesh,2024,Wind and solar,1.619,0.513
+8637,Bangladesh,2024,Clean,2.319,0.563
+8638,Bangladesh,2024,Fossil,99.82,0.81
+8639,Bangladesh,2024,Total generation,102.139,1.373
+8640,Bangladesh,2024,Demand,112.139,0.943
+8641,Bangladesh,2025,Solar,2.501,0.882
+8642,Bangladesh,2025,Wind,0.0,0.0
+8651,Bangladesh,2025,Wind and solar,2.501,0.882
+8654,Bangladesh,2025,Clean,3.142,0.823
+8655,Bangladesh,2025,Fossil,101.179,1.359
+8656,Bangladesh,2025,Total generation,104.321,2.182
+8657,Bangladesh,2025,Demand,118.972,6.833
+9066,Barbados,2024,Solar,0.218,0.043
+9067,Barbados,2024,Wind,0.0,0.0
+9076,Barbados,2024,Wind and solar,0.218,0.043
+9079,Barbados,2024,Clean,0.218,0.043
+9080,Barbados,2024,Fossil,1.01,0.0
+9081,Barbados,2024,Total generation,1.228,0.043
+9082,Barbados,2024,Demand,1.228,0.043
+9491,Belarus,2024,Solar,0.307,-0.001
+9492,Belarus,2024,Wind,0.2,0.01
+9501,Belarus,2024,Wind and solar,0.507,0.009
+9504,Belarus,2024,Clean,17.147,3.999
+9505,Belarus,2024,Fossil,28.72,0.05
+9506,Belarus,2024,Total generation,45.867,4.049
+9507,Belarus,2024,Demand,45.267,3.759
+9508,Belarus,2025,Solar,0.295,-0.012
+9509,Belarus,2025,Wind,0.2,0.0
+9518,Belarus,2025,Wind and solar,0.495,-0.012
+9521,Belarus,2025,Clean,18.358,1.211
+9522,Belarus,2025,Fossil,27.196,-1.524
+9523,Belarus,2025,Total generation,45.554,-0.313
+9524,Belarus,2025,Demand,44.967,-0.3
+10103,Belgium,2024,Solar,8.56,0.73
+10104,Belgium,2024,Wind,14.028,-1.412
+10113,Belgium,2024,Wind and solar,22.588,-0.682
+10116,Belgium,2024,Clean,57.998,-2.392
+10117,Belgium,2024,Fossil,17.98,-3.76
+10118,Belgium,2024,Total generation,75.978,-6.152
+10119,Belgium,2024,Demand,86.318,2.548
+10120,Belgium,2025,Solar,10.434,1.874
+10121,Belgium,2025,Wind,13.432,-0.596
+10130,Belgium,2025,Wind and solar,23.866,1.278
+10133,Belgium,2025,Clean,51.949,-6.049
+10134,Belgium,2025,Fossil,20.131,2.151
+10135,Belgium,2025,Total generation,72.08,-3.898
+10136,Belgium,2025,Demand,85.48,-0.838
+10545,Belize,2024,Solar,0.027,0.01
+10546,Belize,2024,Wind,0.0,0.0
+10555,Belize,2024,Wind and solar,0.027,0.01
+10558,Belize,2024,Clean,0.427,0.02
+10559,Belize,2024,Fossil,0.06,0.01
+10560,Belize,2024,Total generation,0.487,0.03
+10561,Belize,2024,Demand,0.867,0.13
+10970,Benin,2024,Solar,0.231,0.054
+10971,Benin,2024,Wind,0.0,0.0
+10980,Benin,2024,Wind and solar,0.231,0.054
+10983,Benin,2024,Clean,0.231,0.054
+10984,Benin,2024,Fossil,0.97,0.0
+10985,Benin,2024,Total generation,1.201,0.054
+10986,Benin,2024,Demand,2.501,0.064
+11395,Bhutan,2024,Solar,0.006,0.005
+11396,Bhutan,2024,Wind,0.0,0.0
+11405,Bhutan,2024,Wind and solar,0.006,0.005
+11408,Bhutan,2024,Clean,11.006,-0.155
+11409,Bhutan,2024,Fossil,0.0,0.0
+11410,Bhutan,2024,Total generation,11.006,-0.155
+11411,Bhutan,2024,Demand,12.466,0.475
+11820,Bolivia,2024,Solar,0.4,0.05
+11821,Bolivia,2024,Wind,0.48,0.04
+11830,Bolivia,2024,Wind and solar,0.88,0.09
+11833,Bolivia,2024,Clean,4.6,0.42
+11834,Bolivia,2024,Fossil,8.93,0.56
+11835,Bolivia,2024,Total generation,13.53,0.98
+11836,Bolivia,2024,Demand,13.53,0.98
+11837,Bolivia,2025,Solar,0.407,0.007
+11838,Bolivia,2025,Wind,0.273,-0.207
+11847,Bolivia,2025,Wind and solar,0.68,-0.2
+11850,Bolivia,2025,Clean,4.918,0.318
+11851,Bolivia,2025,Fossil,8.703,-0.227
+11852,Bolivia,2025,Total generation,13.62,0.09
+11853,Bolivia,2025,Demand,13.62,0.09
+12193,Bosnia Herzegovina,2024,Solar,0.409,0.233
+12194,Bosnia Herzegovina,2024,Wind,0.367,0.007
+12203,Bosnia Herzegovina,2024,Wind and solar,0.776,0.24
+12206,Bosnia Herzegovina,2024,Clean,6.271,-1.055
+12207,Bosnia Herzegovina,2024,Fossil,9.293,-0.487
+12208,Bosnia Herzegovina,2024,Total generation,15.564,-1.542
+12209,Bosnia Herzegovina,2024,Demand,13.104,0.228
+12210,Bosnia Herzegovina,2025,Solar,0.684,0.275
+12211,Bosnia Herzegovina,2025,Wind,0.384,0.017
+12220,Bosnia Herzegovina,2025,Wind and solar,1.069,0.293
+12223,Bosnia Herzegovina,2025,Clean,6.397,0.126
+12224,Bosnia Herzegovina,2025,Fossil,8.259,-1.034
+12225,Bosnia Herzegovina,2025,Total generation,14.656,-0.908
+12226,Bosnia Herzegovina,2025,Demand,12.375,-0.729
+12635,Botswana,2024,Solar,0.067,0.046
+12636,Botswana,2024,Wind,0.0,0.0
+12645,Botswana,2024,Wind and solar,0.067,0.046
+12648,Botswana,2024,Clean,0.067,0.046
+12649,Botswana,2024,Fossil,3.42,0.2
+12650,Botswana,2024,Total generation,3.487,0.246
+12651,Botswana,2024,Demand,4.727,-0.024
+13256,Brazil,2024,Solar,70.665,20.032
+13257,Brazil,2024,Wind,107.654,11.853
+13265,Brazil,2024,Wind and solar,178.319,31.885
+13268,Brazil,2024,Clean,677.317,32.628
+13269,Brazil,2024,Fossil,74.018,10.588
+13270,Brazil,2024,Total generation,751.335,43.216
+13271,Brazil,2024,Demand,762.924,39.697
+13272,Brazil,2025,Solar,88.016,17.351
+13273,Brazil,2025,Wind,115.837,8.183
+13281,Brazil,2025,Wind and solar,203.853,25.534
+13284,Brazil,2025,Clean,679.142,1.825
+13285,Brazil,2025,Fossil,84.531,10.513
+13286,Brazil,2025,Total generation,763.673,12.338
+13287,Brazil,2025,Demand,775.261,12.337
+13696,Brunei Darussalam,2024,Solar,0.009,0.001
+13697,Brunei Darussalam,2024,Wind,0.0,0.0
+13706,Brunei Darussalam,2024,Wind and solar,0.009,0.001
+13709,Brunei Darussalam,2024,Clean,0.009,0.001
+13710,Brunei Darussalam,2024,Fossil,5.55,-0.05
+13711,Brunei Darussalam,2024,Total generation,5.559,-0.049
+13712,Brunei Darussalam,2024,Demand,5.559,-0.049
+14287,Bulgaria,2024,Solar,5.49,1.97
+14288,Bulgaria,2024,Wind,1.435,-0.145
+14297,Bulgaria,2024,Wind and solar,6.925,1.825
+14300,Bulgaria,2024,Clean,27.215,1.005
+14301,Bulgaria,2024,Fossil,11.06,-2.81
+14302,Bulgaria,2024,Total generation,38.275,-1.805
+14303,Bulgaria,2024,Demand,37.285,0.535
+14304,Bulgaria,2025,Solar,6.933,1.443
+14305,Bulgaria,2025,Wind,1.345,-0.09
+14314,Bulgaria,2025,Wind and solar,8.279,1.354
+14317,Bulgaria,2025,Clean,27.367,0.152
+14318,Bulgaria,2025,Fossil,10.705,-0.355
+14319,Bulgaria,2025,Total generation,38.072,-0.203
+14320,Bulgaria,2025,Demand,36.752,-0.533
+14729,Burkina Faso,2024,Solar,0.383,0.102
+14730,Burkina Faso,2024,Wind,0.0,0.0
+14739,Burkina Faso,2024,Wind and solar,0.383,0.102
+14742,Burkina Faso,2024,Clean,0.563,0.102
+14743,Burkina Faso,2024,Fossil,1.4,-0.02
+14744,Burkina Faso,2024,Total generation,1.963,0.082
+14745,Burkina Faso,2024,Demand,3.463,0.002
+15154,Burundi,2024,Solar,0.028,0.001
+15155,Burundi,2024,Wind,0.0,0.0
+15164,Burundi,2024,Wind and solar,0.028,0.001
+15167,Burundi,2024,Clean,0.398,-0.009
+15168,Burundi,2024,Fossil,0.12,0.0
+15169,Burundi,2024,Total generation,0.518,-0.009
+15170,Burundi,2024,Demand,0.598,-0.029
+15579,Cabo Verde,2024,Solar,0.045,0.007
+15580,Cabo Verde,2024,Wind,0.08,0.01
+15589,Cabo Verde,2024,Wind and solar,0.125,0.017
+15592,Cabo Verde,2024,Clean,0.125,0.017
+15593,Cabo Verde,2024,Fossil,0.36,0.0
+15594,Cabo Verde,2024,Total generation,0.485,0.017
+15595,Cabo Verde,2024,Demand,0.485,0.017
+15908,Cambodia,2024,Solar,1.07,0.25
+15914,Cambodia,2024,Wind and solar,1.07,0.25
+15917,Cambodia,2024,Clean,5.52,-0.21
+15918,Cambodia,2024,Fossil,9.96,2.09
+15919,Cambodia,2024,Total generation,15.48,1.88
+15920,Cambodia,2024,Demand,20.0,3.03
+15921,Cambodia,2025,Solar,1.89,0.82
+15927,Cambodia,2025,Wind and solar,1.89,0.82
+15930,Cambodia,2025,Clean,7.26,1.74
+15931,Cambodia,2025,Fossil,10.5,0.54
+15932,Cambodia,2025,Total generation,17.76,2.28
+15933,Cambodia,2025,Demand,22.39,2.39
+16342,Cameroon,2024,Solar,0.303,0.154
+16343,Cameroon,2024,Wind,0.0,0.0
+16352,Cameroon,2024,Wind and solar,0.303,0.154
+16355,Cameroon,2024,Clean,5.573,0.154
+16356,Cameroon,2024,Fossil,1.95,0.02
+16357,Cameroon,2024,Total generation,7.523,0.174
+16358,Cameroon,2024,Demand,7.583,0.174
+16963,Canada,2024,Solar,7.93,0.858
+16964,Canada,2024,Wind,47.748,6.913
+16972,Canada,2024,Wind and solar,55.678,7.771
+16975,Canada,2024,Clean,497.595,-8.966
+16976,Canada,2024,Fossil,144.988,8.094
+16977,Canada,2024,Total generation,642.583,-0.872
+16978,Canada,2024,Demand,630.155,14.459
+16979,Canada,2025,Solar,9.036,1.106
+16980,Canada,2025,Wind,52.585,4.837
+16988,Canada,2025,Wind and solar,61.621,5.943
+16991,Canada,2025,Clean,504.878,7.283
+16992,Canada,2025,Fossil,155.304,10.316
+16993,Canada,2025,Total generation,660.182,17.599
+16994,Canada,2025,Demand,653.56,23.405
+17403,Cayman Islands,2024,Solar,0.023,0.001
+17404,Cayman Islands,2024,Wind,0.0,0.0
+17413,Cayman Islands,2024,Wind and solar,0.023,0.001
+17416,Cayman Islands,2024,Clean,0.023,0.001
+17417,Cayman Islands,2024,Fossil,0.68,0.0
+17418,Cayman Islands,2024,Total generation,0.703,0.001
+17419,Cayman Islands,2024,Demand,0.703,0.001
+18236,Chad,2024,Solar,0.065,0.008
+18237,Chad,2024,Wind,0.01,0.0
+18246,Chad,2024,Wind and solar,0.075,0.008
+18249,Chad,2024,Clean,0.085,0.008
+18250,Chad,2024,Fossil,0.35,0.01
+18251,Chad,2024,Total generation,0.435,0.018
+18252,Chad,2024,Demand,0.435,0.018
+18661,Chile,2024,Solar,20.19,2.25
+18662,Chile,2024,Wind,10.43,0.97
+18671,Chile,2024,Wind and solar,30.62,3.22
+18674,Chile,2024,Clean,62.07,5.73
+18675,Chile,2024,Fossil,26.55,-6.34
+18676,Chile,2024,Total generation,88.62,-0.61
+18677,Chile,2024,Demand,88.62,-0.61
+18678,Chile,2025,Solar,22.18,1.99
+18679,Chile,2025,Wind,11.58,1.15
+18688,Chile,2025,Wind and solar,33.76,3.14
+18691,Chile,2025,Clean,58.74,-3.33
+18692,Chile,2025,Fossil,29.76,3.21
+18693,Chile,2025,Total generation,88.5,-0.12
+18694,Chile,2025,Demand,88.5,-0.12
+19304,China,2024,Solar,839.04,254.89
+19305,China,2024,Wind,997.04,111.17
+19313,China,2024,Wind and solar,1836.08,366.06
+19316,China,2024,Clean,3774.923,519.308
+19317,China,2024,Fossil,6250.085,102.958
+19318,China,2024,Total generation,10025.008,622.266
+19319,China,2024,Demand,10008.008,622.346
+19320,China,2025,Solar,1173.24,334.2
+19321,China,2025,Wind,1127.92,130.88
+19329,China,2025,Wind and solar,2301.16,465.08
+19332,China,2025,Clean,4315.19,540.267
+19333,China,2025,Fossil,6190.551,-59.534
+19334,China,2025,Total generation,10505.74,480.732
+19335,China,2025,Demand,10486.272,478.264
+19743,Colombia,2024,Solar,3.408,1.737
+19744,Colombia,2024,Wind,0.144,-0.055
+19753,Colombia,2024,Wind and solar,3.553,1.683
+19756,Colombia,2024,Clean,54.67,-1.426
+19757,Colombia,2024,Fossil,34.593,5.944
+19758,Colombia,2024,Total generation,89.263,4.517
+19759,Colombia,2024,Demand,88.776,4.061
+19760,Colombia,2025,Solar,5.397,1.989
+19761,Colombia,2025,Wind,0.151,0.007
+19770,Colombia,2025,Wind and solar,5.548,1.995
+19773,Colombia,2025,Clean,70.375,15.705
+19774,Colombia,2025,Fossil,20.845,-13.748
+19775,Colombia,2025,Total generation,91.22,1.957
+19776,Colombia,2025,Demand,91.521,2.745
+20593,Congo,2024,Solar,0.01,0.005
+20594,Congo,2024,Wind,0.0,0.0
+20603,Congo,2024,Wind and solar,0.01,0.005
+20606,Congo,2024,Clean,1.14,-0.115
+20607,Congo,2024,Fossil,4.32,0.22
+20608,Congo,2024,Total generation,5.46,0.105
+20609,Congo,2024,Demand,5.38,0.075
+21018,Congo (DRC),2024,Solar,0.161,0.063
+21019,Congo (DRC),2024,Wind,0.0,0.0
+21028,Congo (DRC),2024,Wind and solar,0.161,0.063
+21031,Congo (DRC),2024,Clean,13.571,0.043
+21032,Congo (DRC),2024,Fossil,0.0,0.0
+21033,Congo (DRC),2024,Total generation,13.571,0.043
+21034,Congo (DRC),2024,Demand,15.011,0.043
+21443,Cook Islands (the),2024,Solar,0.008,0.0
+21444,Cook Islands (the),2024,Wind,0.0,0.0
+21453,Cook Islands (the),2024,Wind and solar,0.008,0.0
+21456,Cook Islands (the),2024,Clean,0.008,0.0
+21457,Cook Islands (the),2024,Fossil,0.02,0.0
+21458,Cook Islands (the),2024,Total generation,0.028,0.0
+21459,Cook Islands (the),2024,Demand,0.028,0.0
+21868,Costa Rica,2024,Solar,0.081,0.003
+21869,Costa Rica,2024,Wind,1.24,-0.25
+21878,Costa Rica,2024,Wind and solar,1.321,-0.247
+21881,Costa Rica,2024,Clean,10.981,-0.717
+21882,Costa Rica,2024,Fossil,0.01,0.0
+21883,Costa Rica,2024,Total generation,10.991,-0.717
+21884,Costa Rica,2024,Demand,11.211,-0.847
+21885,Costa Rica,2025,Solar,0.104,0.023
+21886,Costa Rica,2025,Wind,1.55,0.31
+21895,Costa Rica,2025,Wind and solar,1.654,0.333
+21898,Costa Rica,2025,Clean,12.931,1.95
+21899,Costa Rica,2025,Fossil,0.001,-0.009
+21900,Costa Rica,2025,Total generation,12.933,1.942
+21901,Costa Rica,2025,Demand,12.571,1.36
+22310,Cote d'Ivoire,2024,Solar,0.242,0.066
+22311,Cote d'Ivoire,2024,Wind,0.0,0.0
+22320,Cote d'Ivoire,2024,Wind and solar,0.242,0.066
+22323,Cote d'Ivoire,2024,Clean,3.342,-0.124
+22324,Cote d'Ivoire,2024,Fossil,7.67,0.0
+22325,Cote d'Ivoire,2024,Total generation,11.012,-0.124
+22326,Cote d'Ivoire,2024,Demand,10.282,-0.144
+22901,Croatia,2024,Solar,0.82,0.41
+22902,Croatia,2024,Wind,2.672,0.082
+22911,Croatia,2024,Wind and solar,3.492,0.492
+22914,Croatia,2024,Clean,11.222,-1.008
+22915,Croatia,2024,Fossil,4.06,-1.15
+22916,Croatia,2024,Total generation,15.282,-2.158
+22917,Croatia,2024,Demand,19.642,0.622
+22918,Croatia,2025,Solar,1.314,0.494
+22919,Croatia,2025,Wind,3.123,0.451
+22928,Croatia,2025,Wind and solar,4.437,0.945
+22931,Croatia,2025,Clean,11.238,0.016
+22932,Croatia,2025,Fossil,3.486,-0.574
+22933,Croatia,2025,Total generation,14.724,-0.558
+22934,Croatia,2025,Demand,20.044,0.402
+23343,Cuba,2024,Solar,0.577,0.074
+23344,Cuba,2024,Wind,0.07,0.01
+23353,Cuba,2024,Wind and solar,0.647,0.084
+23356,Cuba,2024,Clean,1.117,0.104
+23357,Cuba,2024,Fossil,18.65,-0.37
+23358,Cuba,2024,Total generation,19.767,-0.266
+23359,Cuba,2024,Demand,19.767,-0.266
+23934,Cyprus,2024,Solar,1.11,0.28
+23935,Cyprus,2024,Wind,0.206,-0.004
+23944,Cyprus,2024,Wind and solar,1.316,0.276
+23947,Cyprus,2024,Clean,1.376,0.286
+23948,Cyprus,2024,Fossil,4.4,0.16
+23949,Cyprus,2024,Total generation,5.776,0.446
+23950,Cyprus,2024,Demand,5.776,0.446
+23951,Cyprus,2025,Solar,1.187,0.077
+23952,Cyprus,2025,Wind,0.209,0.003
+23961,Cyprus,2025,Wind and solar,1.395,0.079
+23964,Cyprus,2025,Clean,1.447,0.071
+23965,Cyprus,2025,Fossil,4.327,-0.073
+23966,Cyprus,2025,Total generation,5.774,-0.002
+23967,Cyprus,2025,Demand,5.774,-0.002
+24545,Czechia,2024,Solar,3.59,0.7
+24546,Czechia,2024,Wind,0.688,-0.012
+24555,Czechia,2024,Wind and solar,4.278,0.688
+24558,Czechia,2024,Clean,42.018,0.468
+24559,Czechia,2024,Fossil,30.81,-3.44
+24560,Czechia,2024,Total generation,72.828,-2.972
+24561,Czechia,2024,Demand,66.168,-0.452
+24562,Czechia,2025,Solar,4.392,0.802
+24563,Czechia,2025,Wind,0.599,-0.089
+24572,Czechia,2025,Wind and solar,4.991,0.713
+24575,Czechia,2025,Clean,44.727,2.709
+24576,Czechia,2025,Fossil,30.799,-0.011
+24577,Czechia,2025,Total generation,75.526,2.698
+24578,Czechia,2025,Demand,68.096,1.928
+25157,Denmark,2024,Solar,3.78,0.12
+25158,Denmark,2024,Wind,20.517,1.127
+25167,Denmark,2024,Wind and solar,24.297,1.247
+25170,Denmark,2024,Clean,31.377,2.097
+25171,Denmark,2024,Fossil,3.79,-0.82
+25172,Denmark,2024,Total generation,35.167,1.277
+25173,Denmark,2024,Demand,38.877,1.857
+25174,Denmark,2025,Solar,4.499,0.719
+25175,Denmark,2025,Wind,19.047,-1.47
+25184,Denmark,2025,Wind and solar,23.545,-0.752
+25187,Denmark,2025,Clean,30.439,-0.938
+25188,Denmark,2025,Fossil,2.743,-1.047
+25189,Denmark,2025,Total generation,33.181,-1.986
+25190,Denmark,2025,Demand,40.591,1.714
+25599,Djibouti,2024,Solar,0.259,0.005
+25600,Djibouti,2024,Wind,0.07,0.0
+25609,Djibouti,2024,Wind and solar,0.329,0.005
+25612,Djibouti,2024,Clean,0.329,0.005
+25613,Djibouti,2024,Fossil,0.13,0.0
+25614,Djibouti,2024,Total generation,0.459,0.005
+25615,Djibouti,2024,Demand,1.059,0.095
+26432,Dominican Republic,2024,Solar,2.768,0.967
+26433,Dominican Republic,2024,Wind,1.3,0.1
+26442,Dominican Republic,2024,Wind and solar,4.068,1.067
+26445,Dominican Republic,2024,Clean,5.748,1.067
+26446,Dominican Republic,2024,Fossil,19.5,-0.82
+26447,Dominican Republic,2024,Total generation,25.248,0.247
+26448,Dominican Republic,2024,Demand,25.248,0.247
+26449,Dominican Republic,2025,Solar,4.526,1.758
+26450,Dominican Republic,2025,Wind,1.432,0.132
+26459,Dominican Republic,2025,Wind and solar,5.957,1.889
+26462,Dominican Republic,2025,Clean,7.653,1.905
+26463,Dominican Republic,2025,Fossil,19.272,-0.228
+26464,Dominican Republic,2025,Total generation,26.925,1.677
+26465,Dominican Republic,2025,Demand,26.925,1.677
+27316,Ecuador,2024,Solar,0.14,0.032
+27317,Ecuador,2024,Wind,0.23,0.02
+27326,Ecuador,2024,Wind and solar,0.37,0.052
+27329,Ecuador,2024,Clean,23.76,-2.678
+27330,Ecuador,2024,Fossil,9.0,-0.45
+27331,Ecuador,2024,Total generation,32.76,-3.128
+27332,Ecuador,2024,Demand,33.46,-3.208
+27333,Ecuador,2025,Solar,0.2,0.06
+27334,Ecuador,2025,Wind,0.195,-0.035
+27343,Ecuador,2025,Wind and solar,0.394,0.024
+27346,Ecuador,2025,Clean,29.216,5.456
+27347,Ecuador,2025,Fossil,7.524,-1.476
+27348,Ecuador,2025,Total generation,36.74,3.98
+27349,Ecuador,2025,Demand,36.797,3.337
+27925,Egypt,2024,Solar,6.87,0.617
+27926,Egypt,2024,Wind,6.177,0.238
+27933,Egypt,2024,Wind and solar,13.048,0.856
+27936,Egypt,2024,Clean,28.506,1.262
+27937,Egypt,2024,Fossil,209.119,13.174
+27938,Egypt,2024,Total generation,237.625,14.435
+27939,Egypt,2024,Demand,236.225,14.429
+27940,Egypt,2025,Solar,8.527,1.657
+27941,Egypt,2025,Wind,9.928,3.751
+27948,Egypt,2025,Wind and solar,18.455,5.407
+27951,Egypt,2025,Clean,33.295,4.789
+27952,Egypt,2025,Fossil,208.318,-0.801
+27953,Egypt,2025,Total generation,241.613,3.988
+27954,Egypt,2025,Demand,240.213,3.988
+28271,El Salvador,2024,Solar,1.528,0.186
+28272,El Salvador,2024,Wind,0.148,-0.022
+28278,El Salvador,2024,Wind and solar,1.677,0.165
+28281,El Salvador,2024,Clean,6.197,0.805
+28282,El Salvador,2024,Fossil,0.53,-0.2
+28283,El Salvador,2024,Total generation,6.727,0.605
+28284,El Salvador,2024,Demand,6.397,0.665
+28285,El Salvador,2025,Solar,1.854,0.326
+28286,El Salvador,2025,Wind,0.175,0.027
+28292,El Salvador,2025,Wind and solar,2.029,0.352
+28295,El Salvador,2025,Clean,6.515,0.318
+28296,El Salvador,2025,Fossil,0.443,-0.087
+28297,El Salvador,2025,Total generation,6.958,0.231
+28298,El Salvador,2025,Demand,6.573,0.176
+28707,Equatorial Guinea,2024,Solar,0.005,0.002
+28708,Equatorial Guinea,2024,Wind,0.0,0.0
+28717,Equatorial Guinea,2024,Wind and solar,0.005,0.002
+28720,Equatorial Guinea,2024,Clean,0.405,0.052
+28721,Equatorial Guinea,2024,Fossil,1.09,0.01
+28722,Equatorial Guinea,2024,Total generation,1.495,0.062
+28723,Equatorial Guinea,2024,Demand,1.495,0.062
+29132,Eritrea,2024,Solar,0.076,0.0
+29133,Eritrea,2024,Wind,0.0,0.0
+29142,Eritrea,2024,Wind and solar,0.076,0.0
+29145,Eritrea,2024,Clean,0.076,0.0
+29146,Eritrea,2024,Fossil,0.4,-0.04
+29147,Eritrea,2024,Total generation,0.476,-0.04
+29148,Eritrea,2024,Demand,0.476,-0.04
+29725,Estonia,2024,Solar,1.07,0.35
+29726,Estonia,2024,Wind,1.037,0.357
+29735,Estonia,2024,Wind and solar,2.107,0.707
+29738,Estonia,2024,Clean,3.477,0.677
+29739,Estonia,2024,Fossil,2.77,-0.17
+29740,Estonia,2024,Total generation,6.247,0.507
+29741,Estonia,2024,Demand,9.167,0.127
+29742,Estonia,2025,Solar,1.163,0.093
+29743,Estonia,2025,Wind,1.14,0.103
+29752,Estonia,2025,Wind and solar,2.303,0.196
+29755,Estonia,2025,Clean,3.671,0.194
+29756,Estonia,2025,Fossil,2.467,-0.303
+29757,Estonia,2025,Total generation,6.137,-0.11
+29758,Estonia,2025,Demand,8.847,-0.32
+30167,Eswatini,2024,Solar,0.043,0.013
+30168,Eswatini,2024,Wind,0.0,0.0
+30177,Eswatini,2024,Wind and solar,0.043,0.013
+30180,Eswatini,2024,Clean,0.603,-0.037
+30181,Eswatini,2024,Fossil,0.02,0.0
+30182,Eswatini,2024,Total generation,0.623,-0.037
+30183,Eswatini,2024,Demand,1.663,-0.037
+30592,Ethiopia,2024,Solar,0.078,0.021
+30593,Ethiopia,2024,Wind,0.7,0.14
+30602,Ethiopia,2024,Wind and solar,0.778,0.161
+30605,Ethiopia,2024,Clean,25.238,7.451
+30606,Ethiopia,2024,Fossil,0.0,0.0
+30607,Ethiopia,2024,Total generation,25.238,7.451
+30608,Ethiopia,2024,Demand,23.478,7.471
+30609,Ethiopia,2025,Solar,0.142,0.064
+30610,Ethiopia,2025,Wind,1.1,0.4
+30619,Ethiopia,2025,Wind and solar,1.242,0.464
+30622,Ethiopia,2025,Clean,33.472,8.234
+30623,Ethiopia,2025,Fossil,0.0,0.0
+30624,Ethiopia,2025,Total generation,33.472,8.234
+30625,Ethiopia,2025,Demand,31.122,7.644
+32266,Fiji,2024,Solar,0.033,0.007
+32267,Fiji,2024,Wind,0.0,0.0
+32276,Fiji,2024,Wind and solar,0.033,0.007
+32279,Fiji,2024,Clean,0.753,0.007
+32280,Fiji,2024,Fossil,0.42,0.0
+32281,Fiji,2024,Total generation,1.173,0.007
+32282,Fiji,2024,Demand,1.173,0.007
+32861,Finland,2024,Solar,0.94,0.22
+32862,Finland,2024,Wind,20.416,5.376
+32871,Finland,2024,Wind and solar,21.356,5.596
+32874,Finland,2024,Clean,78.646,2.036
+32875,Finland,2024,Fossil,3.84,-1.07
+32876,Finland,2024,Total generation,82.486,0.966
+32877,Finland,2024,Demand,85.666,2.426
+32878,Finland,2025,Solar,0.978,0.038
+32879,Finland,2025,Wind,22.629,2.213
+32888,Finland,2025,Wind and solar,23.607,2.251
+32891,Finland,2025,Clean,79.346,0.7
+32892,Finland,2025,Fossil,3.137,-0.703
+32893,Finland,2025,Total generation,82.483,-0.003
+32894,Finland,2025,Demand,88.043,2.377
+33473,France,2024,Solar,25.06,2.47
+33474,France,2024,Wind,47.952,-2.528
+33483,France,2024,Wind and solar,73.012,-0.058
+33486,France,2024,Clean,535.832,58.142
+33487,France,2024,Fossil,28.66,-12.4
+33488,France,2024,Total generation,564.492,45.742
+33489,France,2024,Demand,474.512,6.232
+33490,France,2025,Solar,32.013,6.953
+33491,France,2025,Wind,50.735,2.783
+33500,France,2025,Wind and solar,82.747,9.735
+33503,France,2025,Clean,545.039,9.207
+33504,France,2025,Fossil,29.333,0.673
+33505,France,2025,Total generation,574.372,9.88
+33506,France,2025,Demand,480.572,6.06
+34180,French Polynesia,2024,Solar,0.122,0.046
+34181,French Polynesia,2024,Wind,0.0,0.0
+34190,French Polynesia,2024,Wind and solar,0.122,0.046
+34193,French Polynesia,2024,Clean,0.312,0.046
+34194,French Polynesia,2024,Fossil,0.47,0.0
+34195,French Polynesia,2024,Total generation,0.782,0.046
+34196,French Polynesia,2024,Demand,0.782,0.046
+35437,Gabon,2024,Solar,0.008,0.003
+35438,Gabon,2024,Wind,0.0,0.0
+35447,Gabon,2024,Wind and solar,0.008,0.003
+35450,Gabon,2024,Clean,0.928,0.003
+35451,Gabon,2024,Fossil,1.68,0.01
+35452,Gabon,2024,Total generation,2.608,0.013
+35453,Gabon,2024,Demand,3.188,0.013
+35862,Gambia,2024,Solar,0.061,0.023
+35863,Gambia,2024,Wind,0.0,0.0
+35872,Gambia,2024,Wind and solar,0.061,0.023
+35875,Gambia,2024,Clean,0.061,0.023
+35876,Gambia,2024,Fossil,0.51,0.0
+35877,Gambia,2024,Total generation,0.571,0.023
+35878,Gambia,2024,Demand,0.571,0.023
+36287,Georgia,2024,Solar,0.483,0.294
+36288,Georgia,2024,Wind,0.09,0.0
+36297,Georgia,2024,Wind and solar,0.573,0.294
+36300,Georgia,2024,Clean,11.573,0.434
+36301,Georgia,2024,Fossil,2.81,-0.64
+36302,Georgia,2024,Total generation,14.383,-0.206
+36303,Georgia,2024,Demand,14.563,0.654
+36304,Georgia,2025,Solar,0.737,0.254
+36305,Georgia,2025,Wind,0.092,0.002
+36314,Georgia,2025,Wind and solar,0.829,0.256
+36317,Georgia,2025,Clean,11.471,-0.102
+36318,Georgia,2025,Fossil,2.765,-0.045
+36319,Georgia,2025,Total generation,14.236,-0.147
+36320,Georgia,2025,Demand,15.282,0.719
+36919,Germany,2024,Solar,74.13,10.26
+36920,Germany,2024,Wind,137.429,-3.111
+36929,Germany,2024,Wind and solar,211.559,7.149
+36932,Germany,2024,Clean,286.689,2.369
+36933,Germany,2024,Fossil,205.13,-17.27
+36934,Germany,2024,Total generation,491.819,-14.901
+36935,Germany,2024,Demand,518.089,2.149
+36936,Germany,2025,Solar,89.704,15.574
+36937,Germany,2025,Wind,132.272,-5.157
+36946,Germany,2025,Wind and solar,221.976,10.417
+36949,Germany,2025,Clean,290.57,3.881
+36950,Germany,2025,Fossil,206.465,1.335
+36951,Germany,2025,Total generation,497.035,5.216
+36952,Germany,2025,Demand,516.525,-1.564
+37361,Ghana,2024,Solar,0.623,0.145
+37362,Ghana,2024,Wind,0.0,0.0
+37371,Ghana,2024,Wind and solar,0.623,0.145
+37374,Ghana,2024,Clean,9.243,-0.445
+37375,Ghana,2024,Fossil,15.48,0.54
+37376,Ghana,2024,Total generation,24.723,0.095
+37377,Ghana,2024,Demand,22.283,0.105
+37956,Greece,2024,Solar,11.26,2.37
+37957,Greece,2024,Wind,12.551,1.531
+37966,Greece,2024,Wind and solar,23.811,3.901
+37969,Greece,2024,Clean,28.101,3.721
+37970,Greece,2024,Fossil,28.98,4.43
+37971,Greece,2024,Total generation,57.081,8.151
+37972,Greece,2024,Demand,56.771,2.931
+37973,Greece,2025,Solar,11.38,0.12
+37974,Greece,2025,Wind,12.098,-0.453
+37983,Greece,2025,Wind and solar,23.478,-0.333
+37986,Greece,2025,Clean,27.635,-0.466
+37987,Greece,2025,Fossil,30.246,1.266
+37988,Greece,2025,Total generation,57.881,0.8
+37989,Greece,2025,Demand,54.871,-1.9
+38398,Greenland,2024,Solar,0.001,0.0
+38399,Greenland,2024,Wind,0.0,0.0
+38408,Greenland,2024,Wind and solar,0.001,0.0
+38411,Greenland,2024,Clean,0.501,0.0
+38412,Greenland,2024,Fossil,0.1,-0.01
+38413,Greenland,2024,Total generation,0.601,-0.01
+38414,Greenland,2024,Demand,0.601,-0.01
+38823,Grenada,2024,Solar,0.01,0.003
+38824,Grenada,2024,Wind,0.0,0.0
+38833,Grenada,2024,Wind and solar,0.01,0.003
+38836,Grenada,2024,Clean,0.01,0.003
+38837,Grenada,2024,Fossil,0.24,0.0
+38838,Grenada,2024,Total generation,0.25,0.003
+38839,Grenada,2024,Demand,0.25,0.003
+39590,Guam,2024,Solar,0.177,0.001
+39591,Guam,2024,Wind,0.0,0.0
+39600,Guam,2024,Wind and solar,0.177,0.001
+39603,Guam,2024,Clean,0.177,0.001
+39604,Guam,2024,Fossil,1.7,0.04
+39605,Guam,2024,Total generation,1.877,0.041
+39606,Guam,2024,Demand,1.877,0.041
+40015,Guatemala,2024,Solar,0.39,0.075
+40016,Guatemala,2024,Wind,0.37,0.03
+40025,Guatemala,2024,Wind and solar,0.76,0.105
+40028,Guatemala,2024,Clean,10.9,0.795
+40029,Guatemala,2024,Fossil,5.0,0.12
+40030,Guatemala,2024,Total generation,15.9,0.915
+40031,Guatemala,2024,Demand,16.46,0.595
+40440,Guinea,2024,Solar,0.102,0.034
+40441,Guinea,2024,Wind,0.0,0.0
+40450,Guinea,2024,Wind and solar,0.102,0.034
+40453,Guinea,2024,Clean,3.102,0.084
+40454,Guinea,2024,Fossil,1.0,-0.02
+40455,Guinea,2024,Total generation,4.102,0.064
+40456,Guinea,2024,Demand,4.102,0.064
+40865,Guinea-Bissau,2024,Solar,0.006,0.001
+40866,Guinea-Bissau,2024,Wind,0.0,0.0
+40875,Guinea-Bissau,2024,Wind and solar,0.006,0.001
+40878,Guinea-Bissau,2024,Clean,0.006,0.001
+40879,Guinea-Bissau,2024,Fossil,0.08,0.0
+40880,Guinea-Bissau,2024,Total generation,0.086,0.001
+40881,Guinea-Bissau,2024,Demand,0.086,0.001
+41290,Guyana,2024,Solar,0.053,0.02
+41291,Guyana,2024,Wind,0.0,0.0
+41300,Guyana,2024,Wind and solar,0.053,0.02
+41303,Guyana,2024,Clean,0.073,0.02
+41304,Guyana,2024,Fossil,1.34,0.0
+41305,Guyana,2024,Total generation,1.413,0.02
+41306,Guyana,2024,Demand,1.413,0.02
+41715,Haiti,2024,Solar,0.242,0.054
+41716,Haiti,2024,Wind,0.0,0.0
+41725,Haiti,2024,Wind and solar,0.242,0.054
+41728,Haiti,2024,Clean,0.402,0.024
+41729,Haiti,2024,Fossil,0.7,0.04
+41730,Haiti,2024,Total generation,1.102,0.064
+41731,Haiti,2024,Demand,1.102,0.064
+42140,Honduras,2024,Solar,1.172,0.08
+42141,Honduras,2024,Wind,0.75,0.06
+42150,Honduras,2024,Wind and solar,1.922,0.14
+42153,Honduras,2024,Clean,6.912,0.07
+42154,Honduras,2024,Fossil,5.56,-0.14
+42155,Honduras,2024,Total generation,12.472,-0.07
+42156,Honduras,2024,Demand,12.622,-0.06
+42565,Hong Kong (SAR of China),2024,Solar,0.391,0.114
+42566,Hong Kong (SAR of China),2024,Wind,0.0,0.0
+42575,Hong Kong (SAR of China),2024,Wind and solar,0.391,0.114
+42578,Hong Kong (SAR of China),2024,Clean,0.551,0.114
+42579,Hong Kong (SAR of China),2024,Fossil,37.05,-0.34
+42580,Hong Kong (SAR of China),2024,Total generation,37.601,-0.226
+42581,Hong Kong (SAR of China),2024,Demand,48.971,-0.446
+43159,Hungary,2024,Solar,9.2,2.27
+43160,Hungary,2024,Wind,0.663,0.013
+43169,Hungary,2024,Wind and solar,9.863,2.283
+43172,Hungary,2024,Clean,27.953,2.653
+43173,Hungary,2024,Fossil,10.02,-0.22
+43174,Hungary,2024,Total generation,37.973,2.433
+43175,Hungary,2024,Demand,48.703,2.063
+43176,Hungary,2025,Solar,10.883,1.683
+43177,Hungary,2025,Wind,0.595,-0.068
+43186,Hungary,2025,Wind and solar,11.478,1.615
+43189,Hungary,2025,Clean,30.24,2.287
+43190,Hungary,2025,Fossil,9.884,-0.136
+43191,Hungary,2025,Total generation,40.125,2.152
+43192,Hungary,2025,Demand,49.125,0.422
+43601,Iceland,2024,Solar,0.01,0.01
+43602,Iceland,2024,Wind,0.01,0.0
+43611,Iceland,2024,Wind and solar,0.02,0.01
+43614,Iceland,2024,Clean,19.05,-0.76
+43615,Iceland,2024,Fossil,0.0,0.0
+43616,Iceland,2024,Total generation,19.05,-0.76
+43617,Iceland,2024,Demand,19.05,-0.76
+43618,Iceland,2025,Solar,0.01,0.0
+43619,Iceland,2025,Wind,0.008,-0.002
+43628,Iceland,2025,Wind and solar,0.018,-0.002
+43631,Iceland,2025,Clean,18.266,-0.784
+43632,Iceland,2025,Fossil,0.0,0.0
+43633,Iceland,2025,Total generation,18.266,-0.784
+43634,Iceland,2025,Demand,18.266,-0.784
+44244,India,2024,Solar,153.167,27.653
+44245,India,2024,Wind,81.544,-0.562
+44253,India,2024,Wind and solar,234.711,27.091
+44256,India,2024,Clean,469.133,41.671
+44257,India,2024,Fossil,1583.534,75.355
+44258,India,2024,Total generation,2052.667,117.026
+44259,India,2024,Demand,2050.367,116.785
+44260,India,2025,Solar,206.101,52.934
+44261,India,2025,Wind,104.007,22.463
+44269,India,2025,Wind and solar,310.107,75.396
+44272,India,2025,Clean,567.863,98.73
+44273,India,2025,Fossil,1525.023,-58.511
+44274,India,2025,Total generation,2092.886,40.219
+44275,India,2025,Demand,2094.11,43.743
+44660,Indonesia,2024,Solar,1.421,0.638
+44661,Indonesia,2024,Wind,0.467,-0.014
+44669,Indonesia,2024,Wind and solar,1.888,0.624
+44672,Indonesia,2024,Clean,75.181,3.571
+44673,Indonesia,2024,Fossil,432.082,29.305
+44674,Indonesia,2024,Total generation,507.263,32.876
+44675,Indonesia,2024,Demand,508.221,32.941
+44676,Indonesia,2025,Solar,1.592,0.171
+44677,Indonesia,2025,Wind,0.384,-0.083
+44685,Indonesia,2025,Wind and solar,1.976,0.088
+44688,Indonesia,2025,Clean,83.494,8.313
+44689,Indonesia,2025,Fossil,444.713,12.631
+44690,Indonesia,2025,Total generation,528.207,20.944
+44691,Indonesia,2025,Demand,529.171,20.95
+45270,Iran,2024,Solar,1.848,0.267
+45271,Iran,2024,Wind,1.169,0.038
+45279,Iran,2024,Wind and solar,3.018,0.306
+45282,Iran,2024,Clean,28.962,-3.223
+45283,Iran,2024,Fossil,367.703,17.024
+45284,Iran,2024,Total generation,396.665,13.801
+45285,Iran,2024,Demand,394.265,18.128
+45286,Iran,2025,Solar,2.518,0.67
+45287,Iran,2025,Wind,1.172,0.003
+45295,Iran,2025,Wind and solar,3.691,0.673
+45298,Iran,2025,Clean,21.071,-7.891
+45299,Iran,2025,Fossil,377.925,10.222
+45300,Iran,2025,Total generation,398.996,2.331
+45301,Iran,2025,Demand,397.422,3.157
+45710,Iraq,2024,Solar,0.61,0.517
+45711,Iraq,2024,Wind,0.0,0.0
+45720,Iraq,2024,Wind and solar,0.61,0.517
+45723,Iraq,2024,Clean,2.61,1.137
+45724,Iraq,2024,Fossil,147.3,4.05
+45725,Iraq,2024,Total generation,149.91,5.187
+45726,Iraq,2024,Demand,157.01,5.467
+46305,Ireland,2024,Solar,1.09,0.44
+46306,Ireland,2024,Wind,11.591,-0.269
+46315,Ireland,2024,Wind and solar,12.681,0.171
+46318,Ireland,2024,Clean,14.451,0.171
+46319,Ireland,2024,Fossil,16.62,-0.64
+46320,Ireland,2024,Total generation,31.071,-0.469
+46321,Ireland,2024,Demand,36.131,1.321
+46322,Ireland,2025,Solar,1.458,0.368
+46323,Ireland,2025,Wind,11.774,0.183
+46332,Ireland,2025,Wind and solar,13.232,0.551
+46335,Ireland,2025,Clean,14.916,0.465
+46336,Ireland,2025,Fossil,16.264,-0.356
+46337,Ireland,2025,Total generation,31.18,0.109
+46338,Ireland,2025,Demand,37.31,1.179
+46747,Israel,2024,Solar,10.52,1.96
+46748,Israel,2024,Wind,0.46,0.0
+46757,Israel,2024,Wind and solar,10.98,1.96
+46760,Israel,2024,Clean,11.1,1.97
+46761,Israel,2024,Fossil,69.3,1.0
+46762,Israel,2024,Total generation,80.4,2.97
+46763,Israel,2024,Demand,74.0,3.5
+46764,Israel,2025,Solar,13.28,2.76
+46765,Israel,2025,Wind,0.46,0.0
+46774,Israel,2025,Wind and solar,13.74,2.76
+46777,Israel,2025,Clean,13.9,2.8
+46778,Israel,2025,Fossil,68.2,-1.1
+46779,Israel,2025,Total generation,82.1,1.7
+46780,Israel,2025,Demand,75.7,1.7
+47359,Italy,2024,Solar,35.99,5.28
+47360,Italy,2024,Wind,22.224,-1.366
+47369,Italy,2024,Wind and solar,58.214,3.914
+47372,Italy,2024,Clean,134.244,17.724
+47373,Italy,2024,Fossil,133.32,-11.71
+47374,Italy,2024,Total generation,267.564,6.014
+47375,Italy,2024,Demand,318.564,5.764
+47376,Italy,2025,Solar,44.641,8.651
+47377,Italy,2025,Wind,21.469,-0.755
+47386,Italy,2025,Wind and solar,66.11,7.896
+47389,Italy,2025,Clean,129.118,-5.126
+47390,Italy,2025,Fossil,136.081,2.761
+47391,Italy,2025,Total generation,265.199,-2.365
+47392,Italy,2025,Demand,312.089,-6.475
+47801,Jamaica,2024,Solar,0.278,0.038
+47802,Jamaica,2024,Wind,0.29,0.02
+47811,Jamaica,2024,Wind and solar,0.568,0.058
+47814,Jamaica,2024,Clean,0.748,0.058
+47815,Jamaica,2024,Fossil,4.3,0.11
+47816,Jamaica,2024,Total generation,5.048,0.168
+47817,Jamaica,2024,Demand,5.048,0.168
+48427,Japan,2024,Solar,96.789,0.431
+48428,Japan,2024,Wind,11.051,1.094
+48436,Japan,2024,Wind and solar,107.84,1.525
+48439,Japan,2024,Clean,315.829,15.514
+48440,Japan,2024,Fossil,699.145,-7.262
+48441,Japan,2024,Total generation,1014.974,8.252
+48442,Japan,2024,Demand,1014.974,8.252
+48443,Japan,2025,Solar,110.787,13.998
+48444,Japan,2025,Wind,12.837,1.786
+48452,Japan,2025,Wind and solar,123.624,15.784
+48455,Japan,2025,Clean,339.527,23.698
+48456,Japan,2025,Fossil,687.826,-11.319
+48457,Japan,2025,Total generation,1027.353,12.379
+48458,Japan,2025,Demand,1027.353,12.379
+48867,Jordan,2024,Solar,6.057,0.778
+48868,Jordan,2024,Wind,1.75,0.0
+48877,Jordan,2024,Wind and solar,7.807,0.778
+48880,Jordan,2024,Clean,7.827,0.778
+48881,Jordan,2024,Fossil,17.97,-0.58
+48882,Jordan,2024,Total generation,25.797,0.198
+48883,Jordan,2024,Demand,25.857,0.188
+49449,Kazakhstan,2024,Solar,2.076,0.011
+49450,Kazakhstan,2024,Wind,4.45,0.67
+49457,Kazakhstan,2024,Wind and solar,6.526,0.682
+49460,Kazakhstan,2024,Clean,17.812,3.162
+49461,Kazakhstan,2024,Fossil,101.046,1.918
+49462,Kazakhstan,2024,Total generation,118.858,5.08
+49463,Kazakhstan,2024,Demand,121.269,5.421
+49464,Kazakhstan,2025,Solar,2.282,0.206
+49465,Kazakhstan,2025,Wind,5.082,0.632
+49472,Kazakhstan,2025,Wind and solar,7.364,0.838
+49475,Kazakhstan,2025,Clean,17.806,-0.006
+49476,Kazakhstan,2025,Fossil,106.766,5.72
+49477,Kazakhstan,2025,Total generation,124.572,5.714
+49478,Kazakhstan,2025,Demand,126.982,5.713
+49887,Kenya,2024,Solar,1.529,0.195
+49888,Kenya,2024,Wind,2.17,0.16
+49897,Kenya,2024,Wind and solar,3.699,0.355
+49900,Kenya,2024,Clean,12.999,0.755
+49901,Kenya,2024,Fossil,1.13,-0.18
+49902,Kenya,2024,Total generation,14.129,0.575
+49903,Kenya,2024,Demand,15.619,1.175
+49904,Kenya,2025,Solar,1.928,0.399
+49905,Kenya,2025,Wind,2.321,0.151
+49914,Kenya,2025,Wind and solar,4.25,0.551
+49917,Kenya,2025,Clean,13.905,0.906
+49918,Kenya,2025,Fossil,1.398,0.268
+49919,Kenya,2025,Total generation,15.303,1.174
+49920,Kenya,2025,Demand,16.828,1.209
+50329,Kiribati,2024,Solar,0.012,0.002
+50330,Kiribati,2024,Wind,0.0,0.0
+50339,Kiribati,2024,Wind and solar,0.012,0.002
+50342,Kiribati,2024,Clean,0.012,0.002
+50343,Kiribati,2024,Fossil,0.03,0.0
+50344,Kiribati,2024,Total generation,0.042,0.002
+50345,Kiribati,2024,Demand,0.042,0.002
+50742,Kosovo,2024,Solar,0.024,0.002
+50743,Kosovo,2024,Wind,0.361,-0.039
+50752,Kosovo,2024,Wind and solar,0.385,-0.037
+50755,Kosovo,2024,Clean,0.595,-0.217
+50756,Kosovo,2024,Fossil,6.17,0.63
+50757,Kosovo,2024,Total generation,6.765,0.413
+50758,Kosovo,2024,Demand,7.305,-0.057
+50759,Kosovo,2025,Solar,0.024,0.0
+50760,Kosovo,2025,Wind,0.373,0.012
+50769,Kosovo,2025,Wind and solar,0.397,0.012
+50772,Kosovo,2025,Clean,0.632,0.037
+50773,Kosovo,2025,Fossil,5.245,-0.925
+50774,Kosovo,2025,Total generation,5.878,-0.887
+50775,Kosovo,2025,Demand,7.465,0.16
+51184,Kuwait,2024,Solar,0.211,0.055
+51185,Kuwait,2024,Wind,1.86,0.14
+51194,Kuwait,2024,Wind and solar,2.071,0.195
+51197,Kuwait,2024,Clean,2.071,0.195
+51198,Kuwait,2024,Fossil,90.42,2.57
+51199,Kuwait,2024,Total generation,92.491,2.765
+51200,Kuwait,2024,Demand,92.491,2.765
+51201,Kuwait,2025,Solar,0.251,0.04
+51202,Kuwait,2025,Wind,1.86,0.0
+51211,Kuwait,2025,Wind and solar,2.111,0.04
+51214,Kuwait,2025,Clean,2.111,0.04
+51215,Kuwait,2025,Fossil,87.498,-2.922
+51216,Kuwait,2025,Total generation,89.609,-2.882
+51217,Kuwait,2025,Demand,89.609,-2.882
+51626,Kyrgyzstan,2024,Solar,0.033,0.026
+51627,Kyrgyzstan,2024,Wind,0.0,0.0
+51636,Kyrgyzstan,2024,Wind and solar,0.033,0.026
+51639,Kyrgyzstan,2024,Clean,14.033,2.266
+51640,Kyrgyzstan,2024,Fossil,1.77,-0.07
+51641,Kyrgyzstan,2024,Total generation,15.803,2.196
+51642,Kyrgyzstan,2024,Demand,19.283,2.326
+51643,Kyrgyzstan,2025,Solar,0.079,0.046
+51644,Kyrgyzstan,2025,Wind,0.0,0.0
+51653,Kyrgyzstan,2025,Wind and solar,0.079,0.046
+51656,Kyrgyzstan,2025,Clean,12.089,-1.944
+51657,Kyrgyzstan,2025,Fossil,0.839,-0.931
+51658,Kyrgyzstan,2025,Total generation,12.928,-2.875
+51659,Kyrgyzstan,2025,Demand,16.408,-2.875
+52068,Lao PDR,2024,Solar,0.088,0.001
+52069,Lao PDR,2024,Wind,0.0,0.0
+52078,Lao PDR,2024,Wind and solar,0.088,0.001
+52081,Lao PDR,2024,Clean,40.128,0.001
+52082,Lao PDR,2024,Fossil,12.18,0.0
+52083,Lao PDR,2024,Total generation,52.308,0.001
+52084,Lao PDR,2024,Demand,15.608,-1.499
+53079,Latvia,2024,Solar,0.54,0.3
+53080,Latvia,2024,Wind,0.291,0.021
+53089,Latvia,2024,Wind and solar,0.831,0.321
+53092,Latvia,2024,Clean,4.661,-0.299
+53093,Latvia,2024,Fossil,1.68,0.26
+53094,Latvia,2024,Total generation,6.341,-0.039
+53095,Latvia,2024,Demand,7.411,0.231
+53096,Latvia,2025,Solar,0.82,0.28
+53097,Latvia,2025,Wind,0.219,-0.072
+53106,Latvia,2025,Wind and solar,1.039,0.208
+53109,Latvia,2025,Clean,4.577,-0.084
+53110,Latvia,2025,Fossil,1.65,-0.03
+53111,Latvia,2025,Total generation,6.227,-0.114
+53112,Latvia,2025,Demand,7.627,0.216
+53521,Lebanon,2024,Solar,1.554,0.154
+53522,Lebanon,2024,Wind,0.01,0.0
+53531,Lebanon,2024,Wind and solar,1.564,0.154
+53534,Lebanon,2024,Clean,2.294,0.154
+53535,Lebanon,2024,Fossil,3.0,-1.14
+53536,Lebanon,2024,Total generation,5.294,-0.986
+53537,Lebanon,2024,Demand,5.294,-0.986
+53946,Lesotho,2024,Solar,0.056,0.027
+53947,Lesotho,2024,Wind,0.0,0.0
+53956,Lesotho,2024,Wind and solar,0.056,0.027
+53959,Lesotho,2024,Clean,0.056,0.027
+53960,Lesotho,2024,Fossil,0.0,0.0
+53961,Lesotho,2024,Total generation,0.056,0.027
+53962,Lesotho,2024,Demand,0.636,0.157
+54371,Liberia,2024,Solar,0.03,0.011
+54372,Liberia,2024,Wind,0.0,0.0
+54381,Liberia,2024,Wind and solar,0.03,0.011
+54384,Liberia,2024,Clean,0.33,-0.039
+54385,Liberia,2024,Fossil,0.26,0.0
+54386,Liberia,2024,Total generation,0.59,-0.039
+54387,Liberia,2024,Demand,0.59,-0.039
+54796,Libya,2024,Solar,0.944,0.472
+54797,Libya,2024,Wind,0.0,0.0
+54806,Libya,2024,Wind and solar,0.944,0.472
+54809,Libya,2024,Clean,0.944,0.472
+54810,Libya,2024,Fossil,34.58,0.84
+54811,Libya,2024,Total generation,35.524,1.312
+54812,Libya,2024,Demand,35.524,1.312
+55387,Lithuania,2024,Solar,1.4,0.71
+55388,Lithuania,2024,Wind,3.421,0.881
+55397,Lithuania,2024,Wind and solar,4.821,1.591
+55400,Lithuania,2024,Clean,6.241,1.801
+55401,Lithuania,2024,Fossil,1.16,0.3
+55402,Lithuania,2024,Total generation,7.401,2.101
+55403,Lithuania,2024,Demand,12.801,0.571
+55404,Lithuania,2025,Solar,1.65,0.25
+55405,Lithuania,2025,Wind,3.977,0.556
+55414,Lithuania,2025,Wind and solar,5.626,0.805
+55417,Lithuania,2025,Clean,6.874,0.633
+55418,Lithuania,2025,Fossil,1.972,0.812
+55419,Lithuania,2025,Total generation,8.846,1.445
+55420,Lithuania,2025,Demand,12.446,-0.355
+55999,Luxembourg,2024,Solar,0.408,0.085
+56000,Luxembourg,2024,Wind,0.478,-0.022
+56009,Luxembourg,2024,Wind and solar,0.887,0.064
+56012,Luxembourg,2024,Clean,1.437,0.144
+56013,Luxembourg,2024,Fossil,0.14,-0.01
+56014,Luxembourg,2024,Total generation,1.577,0.134
+56015,Luxembourg,2024,Demand,6.827,0.184
+56016,Luxembourg,2025,Solar,0.659,0.251
+56017,Luxembourg,2025,Wind,0.478,0.0
+56026,Luxembourg,2025,Wind and solar,1.137,0.25
+56029,Luxembourg,2025,Clean,1.627,0.19
+56030,Luxembourg,2025,Fossil,0.136,-0.004
+56031,Luxembourg,2025,Total generation,1.763,0.186
+56032,Luxembourg,2025,Demand,6.693,-0.134
+56857,Macao (SAR of China),2024,Solar,0.009,0.001
+56858,Macao (SAR of China),2024,Wind,0.0,0.0
+56867,Macao (SAR of China),2024,Wind and solar,0.009,0.001
+56870,Macao (SAR of China),2024,Clean,0.249,0.021
+56871,Macao (SAR of China),2024,Fossil,0.54,0.1
+56872,Macao (SAR of China),2024,Total generation,0.789,0.121
+56873,Macao (SAR of China),2024,Demand,6.289,0.291
+57282,Madagascar,2024,Solar,0.38,0.096
+57283,Madagascar,2024,Wind,0.0,0.0
+57292,Madagascar,2024,Wind and solar,0.38,0.096
+57295,Madagascar,2024,Clean,1.31,0.016
+57296,Madagascar,2024,Fossil,1.4,0.01
+57297,Madagascar,2024,Total generation,2.71,0.026
+57298,Madagascar,2024,Demand,2.71,0.026
+57707,Malawi,2024,Solar,0.237,0.004
+57708,Malawi,2024,Wind,0.0,0.0
+57717,Malawi,2024,Wind and solar,0.237,0.004
+57720,Malawi,2024,Clean,1.977,0.004
+57721,Malawi,2024,Fossil,0.08,0.0
+57722,Malawi,2024,Total generation,2.057,0.004
+57723,Malawi,2024,Demand,2.037,0.004
+58309,Malaysia,2024,Solar,6.369,1.966
+58310,Malaysia,2024,Wind,0.0,0.0
+58317,Malaysia,2024,Wind and solar,6.369,1.966
+58320,Malaysia,2024,Clean,41.772,3.704
+58321,Malaysia,2024,Fossil,169.395,4.709
+58322,Malaysia,2024,Total generation,211.167,8.413
+58323,Malaysia,2024,Demand,210.087,8.436
+58324,Malaysia,2025,Solar,8.251,1.882
+58325,Malaysia,2025,Wind,0.0,0.0
+58332,Malaysia,2025,Wind and solar,8.251,1.882
+58335,Malaysia,2025,Clean,44.551,2.779
+58336,Malaysia,2025,Fossil,167.43,-1.965
+58337,Malaysia,2025,Total generation,211.981,0.814
+58338,Malaysia,2025,Demand,210.803,0.716
+58747,Maldives,2024,Solar,0.1,0.024
+58748,Maldives,2024,Wind,0.0,0.0
+58757,Maldives,2024,Wind and solar,0.1,0.024
+58760,Maldives,2024,Clean,0.1,0.024
+58761,Maldives,2024,Fossil,0.79,0.0
+58762,Maldives,2024,Total generation,0.89,0.024
+58763,Maldives,2024,Demand,0.89,0.024
+59172,Mali,2024,Solar,0.218,0.035
+59173,Mali,2024,Wind,0.0,0.0
+59182,Mali,2024,Wind and solar,0.218,0.035
+59185,Mali,2024,Clean,1.208,-0.015
+59186,Mali,2024,Fossil,4.8,-0.02
+59187,Mali,2024,Total generation,6.008,-0.035
+59188,Mali,2024,Demand,5.508,0.185
+59755,Malta,2024,Solar,0.33,0.02
+59756,Malta,2024,Wind,0.0,0.0
+59765,Malta,2024,Wind and solar,0.33,0.02
+59768,Malta,2024,Clean,0.34,0.02
+59769,Malta,2024,Fossil,1.85,-0.18
+59770,Malta,2024,Total generation,2.19,-0.16
+59771,Malta,2024,Demand,3.16,0.19
+59772,Malta,2025,Solar,0.355,0.025
+59773,Malta,2025,Wind,0.0,0.0
+59782,Malta,2025,Wind and solar,0.355,0.025
+59785,Malta,2025,Clean,0.367,0.027
+59786,Malta,2025,Fossil,1.86,0.01
+59787,Malta,2025,Total generation,2.228,0.038
+59788,Malta,2025,Demand,3.258,0.098
+60464,Mauritania,2024,Solar,0.241,0.058
+60465,Mauritania,2024,Wind,0.1,0.0
+60474,Mauritania,2024,Wind and solar,0.341,0.058
+60477,Mauritania,2024,Clean,0.551,0.058
+60478,Mauritania,2024,Fossil,1.6,-0.04
+60479,Mauritania,2024,Total generation,2.151,0.018
+60480,Mauritania,2024,Demand,2.451,0.058
+60889,Mauritius,2024,Solar,0.242,0.042
+60890,Mauritius,2024,Wind,0.01,0.0
+60899,Mauritius,2024,Wind and solar,0.252,0.042
+60902,Mauritius,2024,Clean,0.682,0.062
+60903,Mauritius,2024,Fossil,2.8,0.1
+60904,Mauritius,2024,Total generation,3.482,0.162
+60905,Mauritius,2024,Demand,3.482,0.162
+61515,Mexico,2024,Solar,26.299,2.961
+61516,Mexico,2024,Wind,20.183,-0.73
+61524,Mexico,2024,Wind and solar,46.482,2.231
+61527,Mexico,2024,Clean,88.834,4.838
+61528,Mexico,2024,Fossil,299.233,-1.871
+61529,Mexico,2024,Total generation,388.067,2.967
+61530,Mexico,2024,Demand,387.759,3.696
+61531,Mexico,2025,Solar,27.143,0.844
+61532,Mexico,2025,Wind,21.84,1.657
+61540,Mexico,2025,Wind and solar,48.983,2.501
+61543,Mexico,2025,Clean,94.226,5.392
+61544,Mexico,2025,Fossil,295.505,-3.728
+61545,Mexico,2025,Total generation,389.731,1.664
+61546,Mexico,2025,Demand,389.423,1.664
+62371,Moldova,2024,Solar,0.362,0.201
+62372,Moldova,2024,Wind,0.21,0.02
+62381,Moldova,2024,Wind and solar,0.572,0.221
+62384,Moldova,2024,Clean,0.912,0.231
+62385,Moldova,2024,Fossil,5.42,-0.32
+62386,Moldova,2024,Total generation,6.332,-0.089
+62387,Moldova,2024,Demand,6.322,-0.179
+62388,Moldova,2025,Solar,0.646,0.284
+62389,Moldova,2025,Wind,0.238,0.028
+62398,Moldova,2025,Wind and solar,0.885,0.313
+62401,Moldova,2025,Clean,1.248,0.336
+62402,Moldova,2025,Fossil,2.087,-3.333
+62403,Moldova,2025,Total generation,3.335,-2.997
+62404,Moldova,2025,Demand,5.943,-0.379
+62813,Mongolia,2024,Solar,0.417,0.079
+62814,Mongolia,2024,Wind,0.51,0.0
+62823,Mongolia,2024,Wind and solar,0.927,0.079
+62826,Mongolia,2024,Clean,0.987,0.079
+62827,Mongolia,2024,Fossil,8.04,0.51
+62828,Mongolia,2024,Total generation,9.027,0.589
+62829,Mongolia,2024,Demand,11.747,0.919
+62830,Mongolia,2025,Solar,0.45,0.033
+62831,Mongolia,2025,Wind,0.551,0.041
+62840,Mongolia,2025,Wind and solar,1.001,0.074
+62843,Mongolia,2025,Clean,1.062,0.075
+62844,Mongolia,2025,Fossil,9.23,1.19
+62845,Mongolia,2025,Total generation,10.292,1.265
+62846,Mongolia,2025,Demand,13.012,1.265
+63158,Montenegro,2024,Solar,0.06,0.04
+63159,Montenegro,2024,Wind,0.292,-0.018
+63168,Montenegro,2024,Wind and solar,0.352,0.022
+63171,Montenegro,2024,Clean,2.122,-0.428
+63172,Montenegro,2024,Fossil,1.43,-0.21
+63173,Montenegro,2024,Total generation,3.552,-0.638
+63174,Montenegro,2024,Demand,3.392,0.072
+63175,Montenegro,2025,Solar,0.076,0.016
+63176,Montenegro,2025,Wind,0.298,0.006
+63185,Montenegro,2025,Wind and solar,0.374,0.022
+63188,Montenegro,2025,Clean,1.812,-0.31
+63189,Montenegro,2025,Fossil,0.618,-0.812
+63190,Montenegro,2025,Total generation,2.43,-1.122
+63191,Montenegro,2025,Demand,3.46,0.068
+63600,Montserrat,2024,Solar,0.002,0.0
+63601,Montserrat,2024,Wind,0.0,0.0
+63610,Montserrat,2024,Wind and solar,0.002,0.0
+63613,Montserrat,2024,Clean,0.002,0.0
+63614,Montserrat,2024,Fossil,0.01,0.0
+63615,Montserrat,2024,Total generation,0.012,0.0
+63616,Montserrat,2024,Demand,0.012,0.0
+64025,Morocco,2024,Solar,3.609,0.104
+64026,Morocco,2024,Wind,7.09,0.54
+64035,Morocco,2024,Wind and solar,10.699,0.644
+64038,Morocco,2024,Clean,11.549,0.934
+64039,Morocco,2024,Fossil,32.05,-1.19
+64040,Morocco,2024,Total generation,43.599,-0.256
+64041,Morocco,2024,Demand,46.139,0.434
+64042,Morocco,2025,Solar,4.74,1.131
+64043,Morocco,2025,Wind,6.717,-0.373
+64052,Morocco,2025,Wind and solar,11.457,0.758
+64055,Morocco,2025,Clean,12.419,0.87
+64056,Morocco,2025,Fossil,33.902,1.852
+64057,Morocco,2025,Total generation,46.32,2.721
+64058,Morocco,2025,Demand,50.071,3.932
+64467,Mozambique,2024,Solar,0.424,0.123
+64468,Mozambique,2024,Wind,0.0,0.0
+64477,Mozambique,2024,Wind and solar,0.424,0.123
+64480,Mozambique,2024,Clean,16.854,-0.057
+64481,Mozambique,2024,Fossil,3.28,0.0
+64482,Mozambique,2024,Total generation,20.134,-0.057
+64483,Mozambique,2024,Demand,16.834,0.103
+64892,Myanmar,2024,Solar,1.25,0.581
+64893,Myanmar,2024,Wind,0.0,0.0
+64902,Myanmar,2024,Wind and solar,1.25,0.581
+64905,Myanmar,2024,Clean,11.52,1.151
+64906,Myanmar,2024,Fossil,11.32,0.03
+64907,Myanmar,2024,Total generation,22.84,1.181
+64908,Myanmar,2024,Demand,23.05,0.801
+65317,Namibia,2024,Solar,0.918,0.408
+65318,Namibia,2024,Wind,0.02,0.0
+65327,Namibia,2024,Wind and solar,0.938,0.408
+65330,Namibia,2024,Clean,1.938,0.088
+65331,Namibia,2024,Fossil,0.04,0.0
+65332,Namibia,2024,Total generation,1.978,0.088
+65333,Namibia,2024,Demand,4.378,0.198
+65742,Nauru,2024,Solar,0.013,0.0
+65743,Nauru,2024,Wind,0.0,0.0
+65752,Nauru,2024,Wind and solar,0.013,0.0
+65755,Nauru,2024,Clean,0.013,0.0
+65756,Nauru,2024,Fossil,0.04,0.0
+65757,Nauru,2024,Total generation,0.053,0.0
+65758,Nauru,2024,Demand,0.053,0.0
+66167,Nepal,2024,Solar,0.323,0.001
+66168,Nepal,2024,Wind,0.01,0.0
+66177,Nepal,2024,Wind and solar,0.333,0.001
+66180,Nepal,2024,Clean,11.333,0.411
+66181,Nepal,2024,Fossil,0.0,0.0
+66182,Nepal,2024,Total generation,11.333,0.411
+66183,Nepal,2024,Demand,11.233,0.361
+66762,Netherlands,2024,Solar,21.82,2.21
+66763,Netherlands,2024,Wind,33.494,3.974
+66772,Netherlands,2024,Wind and solar,55.314,6.184
+66775,Netherlands,2024,Clean,65.654,4.824
+66776,Netherlands,2024,Fossil,56.69,-2.44
+66777,Netherlands,2024,Total generation,122.344,2.384
+66778,Netherlands,2024,Demand,118.124,3.824
+66779,Netherlands,2025,Solar,28.507,6.687
+66780,Netherlands,2025,Wind,33.705,0.211
+66789,Netherlands,2025,Wind and solar,62.212,6.898
+66792,Netherlands,2025,Clean,73.139,7.485
+66793,Netherlands,2025,Fossil,61.909,5.219
+66794,Netherlands,2025,Total generation,135.047,12.703
+66795,Netherlands,2025,Demand,120.997,2.873
+67204,New Caledonia,2024,Solar,0.304,0.004
+67205,New Caledonia,2024,Wind,0.04,0.0
+67214,New Caledonia,2024,Wind and solar,0.344,0.004
+67217,New Caledonia,2024,Clean,0.884,0.004
+67218,New Caledonia,2024,Fossil,2.28,0.0
+67219,New Caledonia,2024,Total generation,3.164,0.004
+67220,New Caledonia,2024,Demand,3.164,0.004
+67629,New Zealand,2024,Solar,0.518,0.186
+67630,New Zealand,2024,Wind,4.31,0.8
+67639,New Zealand,2024,Wind and solar,4.828,0.986
+67642,New Zealand,2024,Clean,37.988,-0.414
+67643,New Zealand,2024,Fossil,6.17,1.72
+67644,New Zealand,2024,Total generation,44.158,1.306
+67645,New Zealand,2024,Demand,44.158,1.306
+67646,New Zealand,2025,Solar,0.796,0.278
+67647,New Zealand,2025,Wind,4.205,-0.105
+67656,New Zealand,2025,Wind and solar,5.001,0.173
+67659,New Zealand,2025,Clean,39.088,1.1
+67660,New Zealand,2025,Fossil,5.205,-0.965
+67661,New Zealand,2025,Total generation,44.293,0.135
+67662,New Zealand,2025,Demand,44.293,0.135
+68071,Nicaragua,2024,Solar,0.127,0.052
+68072,Nicaragua,2024,Wind,0.56,0.0
+68081,Nicaragua,2024,Wind and solar,0.687,0.052
+68084,Nicaragua,2024,Clean,2.917,0.052
+68085,Nicaragua,2024,Fossil,1.7,0.0
+68086,Nicaragua,2024,Total generation,4.617,0.052
+68087,Nicaragua,2024,Demand,5.517,0.132
+68496,Niger,2024,Solar,0.145,0.03
+68497,Niger,2024,Wind,0.0,0.0
+68506,Niger,2024,Wind and solar,0.145,0.03
+68509,Niger,2024,Clean,0.145,0.03
+68510,Niger,2024,Fossil,0.92,-0.03
+68511,Niger,2024,Total generation,1.065,0.0
+68512,Niger,2024,Demand,2.265,-0.04
+68921,Nigeria,2024,Solar,1.876,0.777
+68922,Nigeria,2024,Wind,0.0,0.0
+68931,Nigeria,2024,Wind and solar,1.876,0.777
+68934,Nigeria,2024,Clean,11.136,0.867
+68935,Nigeria,2024,Fossil,28.17,-3.47
+68936,Nigeria,2024,Total generation,39.306,-2.603
+68937,Nigeria,2024,Demand,37.006,-2.583
+68938,Nigeria,2025,Solar,3.184,1.308
+68939,Nigeria,2025,Wind,0.0,0.0
+68948,Nigeria,2025,Wind and solar,3.184,1.308
+68951,Nigeria,2025,Clean,16.639,5.503
+68952,Nigeria,2025,Fossil,28.922,0.752
+68953,Nigeria,2025,Total generation,45.561,6.255
+68954,Nigeria,2025,Demand,43.261,6.255
+69779,North Korea,2024,Solar,0.171,0.018
+69780,North Korea,2024,Wind,0.0,0.0
+69789,North Korea,2024,Wind and solar,0.171,0.018
+69792,North Korea,2024,Clean,17.171,0.418
+69793,North Korea,2024,Fossil,9.93,-0.04
+69794,North Korea,2024,Total generation,27.101,0.378
+69795,North Korea,2024,Demand,27.101,0.378
+70360,North Macedonia,2024,Solar,1.0,0.52
+70361,North Macedonia,2024,Wind,0.168,0.008
+70370,North Macedonia,2024,Wind and solar,1.168,0.528
+70373,North Macedonia,2024,Clean,2.598,0.268
+70374,North Macedonia,2024,Fossil,3.82,-0.86
+70375,North Macedonia,2024,Total generation,6.418,-0.592
+70376,North Macedonia,2024,Demand,7.128,-0.032
+70377,North Macedonia,2025,Solar,1.307,0.307
+70378,North Macedonia,2025,Wind,0.278,0.11
+70387,North Macedonia,2025,Wind and solar,1.584,0.416
+70390,North Macedonia,2025,Clean,2.911,0.313
+70391,North Macedonia,2025,Fossil,3.502,-0.318
+70392,North Macedonia,2025,Total generation,6.413,-0.005
+70393,North Macedonia,2025,Demand,7.333,0.205
+70972,Norway,2024,Solar,0.594,0.198
+70973,Norway,2024,Wind,14.593,0.633
+70982,Norway,2024,Wind and solar,15.187,0.831
+70985,Norway,2024,Clean,154.977,3.661
+70986,Norway,2024,Fossil,2.19,-0.16
+70987,Norway,2024,Total generation,157.167,3.501
+70988,Norway,2024,Demand,138.727,2.801
+70989,Norway,2025,Solar,0.731,0.137
+70990,Norway,2025,Wind,13.555,-1.038
+70999,Norway,2025,Wind and solar,14.286,-0.901
+71002,Norway,2025,Clean,159.432,4.455
+71003,Norway,2025,Fossil,1.616,-0.574
+71004,Norway,2025,Total generation,161.047,3.88
+71005,Norway,2025,Demand,138.247,-0.48
+72245,Oman,2024,Solar,3.805,0.894
+72246,Oman,2024,Wind,0.1,0.0
+72255,Oman,2024,Wind and solar,3.905,0.894
+72258,Oman,2024,Clean,3.905,0.894
+72259,Oman,2024,Fossil,46.7,3.9
+72260,Oman,2024,Total generation,50.605,4.794
+72261,Oman,2024,Demand,50.605,4.794
+72262,Oman,2025,Solar,6.508,2.703
+72263,Oman,2025,Wind,0.1,0.0
+72272,Oman,2025,Wind and solar,6.608,2.703
+72275,Oman,2025,Clean,6.608,2.703
+72276,Oman,2025,Fossil,48.813,2.113
+72277,Oman,2025,Total generation,55.422,4.817
+72278,Oman,2025,Demand,55.422,4.817
+72663,Pakistan,2024,Solar,20.171,8.689
+72664,Pakistan,2024,Wind,3.145,-0.905
+72672,Pakistan,2024,Wind and solar,23.316,7.785
+72675,Pakistan,2024,Clean,85.523,8.592
+72676,Pakistan,2024,Fossil,65.748,-5.5
+72677,Pakistan,2024,Total generation,151.271,3.092
+72678,Pakistan,2024,Demand,151.63,3.193
+72679,Pakistan,2025,Solar,36.222,16.051
+72680,Pakistan,2025,Wind,3.743,0.598
+72688,Pakistan,2025,Wind and solar,39.965,16.649
+72691,Pakistan,2025,Clean,103.957,18.434
+72692,Pakistan,2025,Fossil,66.7,0.952
+72693,Pakistan,2025,Total generation,170.657,19.386
+72694,Pakistan,2025,Demand,170.97,19.34
+73103,Palestine (State of),2024,Solar,0.452,0.088
+73104,Palestine (State of),2024,Wind,0.0,0.0
+73113,Palestine (State of),2024,Wind and solar,0.452,0.088
+73116,Palestine (State of),2024,Clean,0.452,0.088
+73117,Palestine (State of),2024,Fossil,0.6,0.09
+73118,Palestine (State of),2024,Total generation,1.052,0.178
+73119,Palestine (State of),2024,Demand,8.052,0.108
+73528,Panama,2024,Solar,1.294,0.424
+73529,Panama,2024,Wind,0.96,0.07
+73538,Panama,2024,Wind and solar,2.254,0.494
+73541,Panama,2024,Clean,9.434,1.484
+73542,Panama,2024,Fossil,4.3,-0.86
+73543,Panama,2024,Total generation,13.734,0.624
+73544,Panama,2024,Demand,13.594,0.624
+73952,Papua New Guinea,2024,Solar,0.047,0.011
+73953,Papua New Guinea,2024,Wind,0.0,0.0
+73962,Papua New Guinea,2024,Wind and solar,0.047,0.011
+73965,Papua New Guinea,2024,Clean,1.157,0.011
+73966,Papua New Guinea,2024,Fossil,3.61,0.0
+73967,Papua New Guinea,2024,Total generation,4.767,0.011
+73968,Papua New Guinea,2024,Demand,4.767,0.011
+74377,Paraguay,2024,Solar,0.031,0.01
+74378,Paraguay,2024,Wind,0.0,0.0
+74387,Paraguay,2024,Wind and solar,0.031,0.01
+74390,Paraguay,2024,Clean,42.441,-10.62
+74391,Paraguay,2024,Fossil,0.0,0.0
+74392,Paraguay,2024,Total generation,42.441,-10.62
+74393,Paraguay,2024,Demand,26.441,3.77
+74394,Paraguay,2025,Solar,0.049,0.018
+74395,Paraguay,2025,Wind,0.0,0.0
+74404,Paraguay,2025,Wind and solar,0.049,0.018
+74407,Paraguay,2025,Clean,45.399,2.958
+74408,Paraguay,2025,Fossil,0.0,0.0
+74409,Paraguay,2025,Total generation,45.399,2.958
+74410,Paraguay,2025,Demand,29.699,3.258
+74819,Peru,2024,Solar,1.776,0.323
+74820,Peru,2024,Wind,2.09,0.16
+74829,Peru,2024,Wind and solar,3.866,0.483
+74832,Peru,2024,Clean,36.466,2.753
+74833,Peru,2024,Fossil,23.65,-4.12
+74834,Peru,2024,Total generation,60.116,-1.367
+74835,Peru,2024,Demand,60.146,-1.367
+74836,Peru,2025,Solar,2.679,0.903
+74837,Peru,2025,Wind,2.133,0.043
+74846,Peru,2025,Wind and solar,4.812,0.946
+74849,Peru,2025,Clean,39.335,2.869
+74850,Peru,2025,Fossil,21.985,-1.665
+74851,Peru,2025,Total generation,61.32,1.204
+74852,Peru,2025,Demand,61.35,1.204
+75431,Poland,2024,Solar,17.66,6.55
+75432,Poland,2024,Wind,25.864,1.684
+75441,Poland,2024,Wind and solar,43.524,8.234
+75444,Poland,2024,Clean,53.584,7.724
+75445,Poland,2024,Fossil,118.51,-1.15
+75446,Poland,2024,Total generation,172.094,6.574
+75447,Poland,2024,Demand,174.064,4.804
+75448,Poland,2025,Solar,19.543,1.883
+75449,Poland,2025,Wind,23.958,-1.906
+75458,Poland,2025,Wind and solar,43.501,-0.023
+75461,Poland,2025,Clean,53.936,0.352
+75462,Poland,2025,Fossil,118.812,0.302
+75463,Poland,2025,Total generation,172.748,0.654
+75464,Poland,2025,Demand,173.698,-0.366
+76043,Portugal,2024,Solar,7.09,1.93
+76044,Portugal,2024,Wind,14.367,1.217
+76053,Portugal,2024,Wind and solar,21.457,3.147
+76056,Portugal,2024,Clean,40.297,5.937
+76057,Portugal,2024,Fossil,7.0,-4.78
+76058,Portugal,2024,Total generation,47.297,1.157
+76059,Portugal,2024,Demand,57.767,1.397
+76060,Portugal,2025,Solar,8.854,1.764
+76061,Portugal,2025,Wind,13.704,-0.663
+76070,Portugal,2025,Wind and solar,22.558,1.101
+76073,Portugal,2025,Clean,41.346,1.049
+76074,Portugal,2025,Fossil,9.773,2.773
+76075,Portugal,2025,Total generation,51.119,3.822
+76076,Portugal,2025,Demand,60.409,2.642
+76484,Puerto Rico,2024,Solar,1.136,0.199
+76485,Puerto Rico,2024,Wind,0.18,0.02
+76494,Puerto Rico,2024,Wind and solar,1.316,0.219
+76497,Puerto Rico,2024,Clean,1.376,0.219
+76498,Puerto Rico,2024,Fossil,18.8,-0.03
+76499,Puerto Rico,2024,Total generation,20.176,0.189
+76500,Puerto Rico,2024,Demand,20.176,0.189
+76501,Puerto Rico,2025,Solar,1.384,0.248
+76502,Puerto Rico,2025,Wind,0.223,0.043
+76511,Puerto Rico,2025,Wind and solar,1.606,0.29
+76514,Puerto Rico,2025,Clean,1.619,0.243
+76515,Puerto Rico,2025,Fossil,18.398,-0.402
+76516,Puerto Rico,2025,Total generation,20.017,-0.159
+76517,Puerto Rico,2025,Demand,20.017,-0.159
+76925,Qatar,2024,Solar,2.15,0.27
+76926,Qatar,2024,Wind,0.0,0.0
+76935,Qatar,2024,Wind and solar,2.15,0.27
+76938,Qatar,2024,Clean,2.28,0.27
+76939,Qatar,2024,Fossil,54.4,0.03
+76940,Qatar,2024,Total generation,56.68,0.3
+76941,Qatar,2024,Demand,56.68,0.3
+77826,Romania,2024,Solar,3.42,1.19
+77827,Romania,2024,Wind,6.433,-1.117
+77836,Romania,2024,Wind and solar,9.853,0.073
+77839,Romania,2024,Clean,35.433,-4.117
+77840,Romania,2024,Fossil,17.29,-0.11
+77841,Romania,2024,Total generation,52.723,-4.227
+77842,Romania,2024,Demand,55.683,1.753
+77843,Romania,2025,Solar,4.96,1.54
+77844,Romania,2025,Wind,5.974,-0.459
+77853,Romania,2025,Wind and solar,10.934,1.081
+77856,Romania,2025,Clean,33.703,-1.73
+77857,Romania,2025,Fossil,16.185,-1.105
+77858,Romania,2025,Total generation,49.888,-2.835
+77859,Romania,2025,Demand,53.628,-2.055
+78449,Russia,2024,Solar,3.034,0.302
+78450,Russia,2024,Wind,4.567,-0.18
+78458,Russia,2024,Wind and solar,7.601,0.122
+78461,Russia,2024,Clean,434.68,8.104
+78462,Russia,2024,Fossil,774.75,22.98
+78463,Russia,2024,Total generation,1209.431,31.085
+78464,Russia,2024,Demand,1193.031,31.216
+78465,Russia,2025,Solar,2.94,-0.094
+78466,Russia,2025,Wind,3.888,-0.679
+78474,Russia,2025,Wind and solar,6.828,-0.773
+78477,Russia,2025,Clean,426.287,-8.393
+78478,Russia,2025,Fossil,768.232,-6.518
+78479,Russia,2025,Total generation,1194.519,-14.912
+78480,Russia,2025,Demand,1177.824,-15.207
+78889,Rwanda,2024,Solar,0.04,0.004
+78890,Rwanda,2024,Wind,0.0,0.0
+78899,Rwanda,2024,Wind and solar,0.04,0.004
+78902,Rwanda,2024,Clean,0.56,0.024
+78903,Rwanda,2024,Fossil,0.57,0.01
+78904,Rwanda,2024,Total generation,1.13,0.034
+78905,Rwanda,2024,Demand,1.22,0.024
+79313,Saint Kitts and Nevis,2024,Solar,0.006,0.002
+79314,Saint Kitts and Nevis,2024,Wind,0.01,0.0
+79323,Saint Kitts and Nevis,2024,Wind and solar,0.016,0.002
+79326,Saint Kitts and Nevis,2024,Clean,0.016,0.002
+79327,Saint Kitts and Nevis,2024,Fossil,0.21,0.0
+79328,Saint Kitts and Nevis,2024,Total generation,0.226,0.002
+79329,Saint Kitts and Nevis,2024,Demand,0.226,0.002
+79737,Saint Lucia,2024,Solar,0.008,0.001
+79738,Saint Lucia,2024,Wind,0.0,0.0
+79747,Saint Lucia,2024,Wind and solar,0.008,0.001
+79750,Saint Lucia,2024,Clean,0.008,0.001
+79751,Saint Lucia,2024,Fossil,0.39,0.0
+79752,Saint Lucia,2024,Total generation,0.398,0.001
+79753,Saint Lucia,2024,Demand,0.398,0.001
+80569,Saint Vincent and the Grenadines,2024,Solar,0.012,0.003
+80570,Saint Vincent and the Grenadines,2024,Wind,0.0,0.0
+80579,Saint Vincent and the Grenadines,2024,Wind and solar,0.012,0.003
+80582,Saint Vincent and the Grenadines,2024,Clean,0.032,0.003
+80583,Saint Vincent and the Grenadines,2024,Fossil,0.13,0.0
+80584,Saint Vincent and the Grenadines,2024,Total generation,0.162,0.003
+80585,Saint Vincent and the Grenadines,2024,Demand,0.162,0.003
+80993,Samoa,2024,Solar,0.03,0.001
+80994,Samoa,2024,Wind,0.0,0.0
+81003,Samoa,2024,Wind and solar,0.03,0.001
+81006,Samoa,2024,Clean,0.07,0.001
+81007,Samoa,2024,Fossil,0.09,0.0
+81008,Samoa,2024,Total generation,0.16,0.001
+81009,Samoa,2024,Demand,0.16,0.001
+81979,Saudi Arabia,2024,Solar,10.213,6.836
+81980,Saudi Arabia,2024,Wind,1.592,0.004
+81986,Saudi Arabia,2024,Wind and solar,11.806,6.841
+81989,Saudi Arabia,2024,Clean,11.806,6.841
+81990,Saudi Arabia,2024,Fossil,447.347,18.822
+81991,Saudi Arabia,2024,Total generation,459.152,25.662
+81992,Saudi Arabia,2024,Demand,459.1,25.654
+81993,Saudi Arabia,2025,Solar,21.38,11.167
+81994,Saudi Arabia,2025,Wind,1.588,-0.004
+82000,Saudi Arabia,2025,Wind and solar,22.968,11.162
+82003,Saudi Arabia,2025,Clean,22.968,11.162
+82004,Saudi Arabia,2025,Fossil,451.657,4.31
+82005,Saudi Arabia,2025,Total generation,474.626,15.474
+82006,Saudi Arabia,2025,Demand,474.574,15.474
+82415,Senegal,2024,Solar,1.231,0.291
+82416,Senegal,2024,Wind,0.41,0.03
+82425,Senegal,2024,Wind and solar,1.641,0.321
+82428,Senegal,2024,Clean,2.061,0.321
+82429,Senegal,2024,Fossil,6.12,-0.69
+82430,Senegal,2024,Total generation,8.181,-0.369
+82431,Senegal,2024,Demand,8.681,-0.409
+82998,Serbia,2024,Solar,0.315,0.119
+82999,Serbia,2024,Wind,1.23,0.16
+83008,Serbia,2024,Wind and solar,1.545,0.279
+83011,Serbia,2024,Clean,11.985,-1.911
+83012,Serbia,2024,Fossil,25.11,-0.47
+83013,Serbia,2024,Total generation,37.095,-2.381
+83014,Serbia,2024,Demand,37.615,0.329
+83015,Serbia,2025,Solar,0.478,0.163
+83016,Serbia,2025,Wind,1.483,0.253
+83025,Serbia,2025,Wind and solar,1.961,0.416
+83028,Serbia,2025,Clean,10.375,-1.61
+83029,Serbia,2025,Fossil,25.984,0.874
+83030,Serbia,2025,Total generation,36.359,-0.736
+83031,Serbia,2025,Demand,38.389,0.774
+83440,Seychelles,2024,Solar,0.028,0.001
+83441,Seychelles,2024,Wind,0.01,0.0
+83450,Seychelles,2024,Wind and solar,0.038,0.001
+83453,Seychelles,2024,Clean,0.038,0.001
+83454,Seychelles,2024,Fossil,0.53,0.0
+83455,Seychelles,2024,Total generation,0.568,0.001
+83456,Seychelles,2024,Demand,0.568,0.001
+83865,Sierra Leone,2024,Solar,0.103,0.041
+83866,Sierra Leone,2024,Wind,0.0,0.0
+83875,Sierra Leone,2024,Wind and solar,0.103,0.041
+83878,Sierra Leone,2024,Clean,0.283,0.041
+83879,Sierra Leone,2024,Fossil,0.01,0.0
+83880,Sierra Leone,2024,Total generation,0.293,0.041
+83881,Sierra Leone,2024,Demand,0.293,0.041
+84194,Singapore,2024,Solar,1.278,0.343
+84200,Singapore,2024,Wind and solar,1.278,0.343
+84203,Singapore,2024,Clean,2.961,0.365
+84204,Singapore,2024,Fossil,56.646,1.949
+84205,Singapore,2024,Total generation,59.607,2.315
+84206,Singapore,2024,Demand,59.627,2.255
+84207,Singapore,2025,Solar,1.637,0.359
+84213,Singapore,2025,Wind and solar,1.637,0.359
+84216,Singapore,2025,Clean,3.317,0.356
+84217,Singapore,2025,Fossil,56.816,0.17
+84218,Singapore,2025,Total generation,60.133,0.526
+84219,Singapore,2025,Demand,60.423,0.796
+84795,Slovakia,2024,Solar,0.69,0.08
+84796,Slovakia,2024,Wind,0.001,0.001
+84805,Slovakia,2024,Wind and solar,0.691,0.081
+84808,Slovakia,2024,Clean,25.331,0.291
+84809,Slovakia,2024,Fossil,4.19,-0.3
+84810,Slovakia,2024,Total generation,29.521,-0.009
+84811,Slovakia,2024,Demand,26.571,0.461
+84812,Slovakia,2025,Solar,0.716,0.026
+84813,Slovakia,2025,Wind,0.0,-0.001
+84822,Slovakia,2025,Wind and solar,0.716,0.025
+84825,Slovakia,2025,Clean,24.751,-0.58
+84826,Slovakia,2025,Fossil,4.332,0.142
+84827,Slovakia,2025,Total generation,29.084,-0.437
+84828,Slovakia,2025,Demand,26.734,0.163
+85394,Slovenia,2024,Solar,1.27,0.29
+85395,Slovenia,2024,Wind,0.012,0.002
+85404,Slovenia,2024,Wind and solar,1.282,0.292
+85407,Slovenia,2024,Clean,12.712,0.812
+85408,Slovenia,2024,Fossil,4.0,0.35
+85409,Slovenia,2024,Total generation,16.712,1.162
+85410,Slovenia,2024,Demand,14.302,0.262
+85411,Slovenia,2025,Solar,1.505,0.235
+85412,Slovenia,2025,Wind,0.012,0.0
+85421,Slovenia,2025,Wind and solar,1.518,0.236
+85424,Slovenia,2025,Clean,11.715,-0.997
+85425,Slovenia,2025,Fossil,3.137,-0.863
+85426,Slovenia,2025,Total generation,14.852,-1.86
+85427,Slovenia,2025,Demand,14.362,0.06
+85836,Solomon Islands,2024,Solar,0.015,0.003
+85837,Solomon Islands,2024,Wind,0.0,0.0
+85846,Solomon Islands,2024,Wind and solar,0.015,0.003
+85849,Solomon Islands,2024,Clean,0.015,0.003
+85850,Solomon Islands,2024,Fossil,0.1,0.0
+85851,Solomon Islands,2024,Total generation,0.115,0.003
+85852,Solomon Islands,2024,Demand,0.115,0.003
+86261,Somalia,2024,Solar,0.213,0.072
+86262,Somalia,2024,Wind,0.01,0.0
+86271,Somalia,2024,Wind and solar,0.223,0.072
+86274,Somalia,2024,Clean,0.223,0.072
+86275,Somalia,2024,Fossil,0.34,0.0
+86276,Somalia,2024,Total generation,0.563,0.072
+86277,Somalia,2024,Demand,0.563,0.072
+86662,South Africa,2024,Solar,18.394,3.651
+86663,South Africa,2024,Wind,11.1,-0.5
+86671,South Africa,2024,Wind and solar,29.494,3.151
+86674,South Africa,2024,Clean,38.864,1.951
+86675,South Africa,2024,Fossil,208.75,12.78
+86676,South Africa,2024,Total generation,247.614,14.731
+86677,South Africa,2024,Demand,246.314,13.981
+86678,South Africa,2025,Solar,19.537,1.143
+86679,South Africa,2025,Wind,11.31,0.21
+86687,South Africa,2025,Wind and solar,30.847,1.353
+86690,South Africa,2025,Clean,43.348,4.484
+86691,South Africa,2025,Fossil,199.483,-9.267
+86692,South Africa,2025,Total generation,242.831,-4.783
+86693,South Africa,2025,Demand,236.896,-9.418
+87303,South Korea,2024,Solar,37.45,4.214
+87304,South Korea,2024,Wind,3.737,0.345
+87312,South Korea,2024,Wind and solar,41.186,4.557
+87315,South Korea,2024,Clean,254.466,14.911
+87316,South Korea,2024,Fossil,373.318,-8.081
+87317,South Korea,2024,Total generation,627.784,6.83
+87318,South Korea,2024,Demand,627.784,6.83
+87319,South Korea,2025,Solar,37.861,0.411
+87320,South Korea,2025,Wind,3.666,-0.071
+87328,South Korea,2025,Wind and solar,41.527,0.341
+87331,South Korea,2025,Clean,250.327,-4.139
+87332,South Korea,2025,Fossil,377.509,4.191
+87333,South Korea,2025,Total generation,627.835,0.051
+87334,South Korea,2025,Demand,627.835,0.051
+87539,South Sudan,2024,Solar,0.045,0.012
+87540,South Sudan,2024,Wind,0.0,0.0
+87549,South Sudan,2024,Wind and solar,0.045,0.012
+87552,South Sudan,2024,Clean,0.045,0.012
+87553,South Sudan,2024,Fossil,0.55,0.0
+87554,South Sudan,2024,Total generation,0.595,0.012
+87555,South Sudan,2024,Demand,0.595,0.012
+88134,Spain,2024,Solar,58.29,9.7
+88135,Spain,2024,Wind,62.182,-2.098
+88144,Spain,2024,Wind and solar,120.472,7.602
+88147,Spain,2024,Clean,215.592,14.942
+88148,Spain,2024,Fossil,65.33,-13.13
+88149,Spain,2024,Total generation,280.922,1.812
+88150,Spain,2024,Demand,270.692,5.542
+88151,Spain,2025,Solar,63.032,4.742
+88152,Spain,2025,Wind,58.779,-3.403
+88161,Spain,2025,Wind and solar,121.812,1.34
+88164,Spain,2025,Clean,215.116,-0.476
+88165,Spain,2025,Fossil,73.199,7.869
+88166,Spain,2025,Total generation,288.315,7.393
+88167,Spain,2025,Demand,275.525,4.833
+88495,Sri Lanka,2024,Solar,1.403,0.403
+88496,Sri Lanka,2024,Wind,0.626,-0.194
+88503,Sri Lanka,2024,Wind and solar,2.029,0.209
+88506,Sri Lanka,2024,Clean,9.073,1.113
+88507,Sri Lanka,2024,Fossil,8.469,0.039
+88508,Sri Lanka,2024,Total generation,17.542,1.152
+88509,Sri Lanka,2024,Demand,17.542,1.152
+88510,Sri Lanka,2025,Solar,2.459,1.056
+88511,Sri Lanka,2025,Wind,0.448,-0.178
+88518,Sri Lanka,2025,Wind and solar,2.907,0.878
+88521,Sri Lanka,2025,Clean,10.836,1.763
+88522,Sri Lanka,2025,Fossil,7.735,-0.734
+88523,Sri Lanka,2025,Total generation,18.57,1.028
+88524,Sri Lanka,2025,Demand,18.57,1.028
+88933,Sudan,2024,Solar,0.423,0.074
+88934,Sudan,2024,Wind,0.0,0.0
+88943,Sudan,2024,Wind and solar,0.423,0.074
+88946,Sudan,2024,Clean,12.033,0.074
+88947,Sudan,2024,Fossil,3.0,0.24
+88948,Sudan,2024,Total generation,15.033,0.314
+88949,Sudan,2024,Demand,15.833,0.464
+89358,Suriname,2024,Solar,0.021,0.005
+89359,Suriname,2024,Wind,0.0,0.0
+89368,Suriname,2024,Wind and solar,0.021,0.005
+89371,Suriname,2024,Clean,0.931,0.005
+89372,Suriname,2024,Fossil,0.82,0.01
+89373,Suriname,2024,Total generation,1.751,0.015
+89374,Suriname,2024,Demand,1.751,0.015
+89953,Sweden,2024,Solar,4.16,1.05
+89954,Sweden,2024,Wind,40.422,6.172
+89963,Sweden,2024,Wind and solar,44.582,7.222
+89966,Sweden,2024,Clean,170.042,6.322
+89967,Sweden,2024,Fossil,2.08,-0.25
+89968,Sweden,2024,Total generation,172.122,6.072
+89969,Sweden,2024,Demand,138.682,1.122
+89970,Sweden,2025,Solar,4.444,0.284
+89971,Sweden,2025,Wind,38.89,-1.532
+89980,Sweden,2025,Wind and solar,43.334,-1.248
+89983,Sweden,2025,Clean,168.155,-1.887
+89984,Sweden,2025,Fossil,2.143,0.063
+89985,Sweden,2025,Total generation,170.298,-1.824
+89986,Sweden,2025,Demand,136.598,-2.084
+90371,Switzerland,2024,Solar,5.668,1.048
+90372,Switzerland,2024,Wind,0.172,0.002
+90380,Switzerland,2024,Wind and solar,5.839,1.049
+90383,Switzerland,2024,Clean,76.897,8.257
+90384,Switzerland,2024,Fossil,1.483,0.053
+90385,Switzerland,2024,Total generation,78.379,8.309
+90386,Switzerland,2024,Demand,63.979,0.299
+90387,Switzerland,2025,Solar,7.883,2.215
+90388,Switzerland,2025,Wind,0.152,-0.02
+90396,Switzerland,2025,Wind and solar,8.035,2.196
+90399,Switzerland,2025,Clean,63.522,-13.375
+90400,Switzerland,2025,Fossil,1.499,0.016
+90401,Switzerland,2025,Total generation,65.021,-13.358
+90402,Switzerland,2025,Demand,65.172,1.193
+90811,Syria,2024,Solar,2.107,1.026
+90812,Syria,2024,Wind,0.0,0.0
+90821,Syria,2024,Wind and solar,2.107,1.026
+90824,Syria,2024,Clean,2.887,1.026
+90825,Syria,2024,Fossil,24.0,-0.14
+90826,Syria,2024,Total generation,26.887,0.886
+90827,Syria,2024,Demand,26.287,0.926
+91437,Taiwan (China),2024,Solar,15.223,1.921
+91438,Taiwan (China),2024,Wind,10.51,4.272
+91446,Taiwan (China),2024,Wind and solar,25.732,6.192
+91449,Taiwan (China),2024,Clean,44.204,0.823
+91450,Taiwan (China),2024,Fossil,244.901,5.462
+91451,Taiwan (China),2024,Total generation,289.106,6.286
+91452,Taiwan (China),2024,Demand,289.106,6.286
+91453,Taiwan (China),2025,Solar,15.975,0.752
+91454,Taiwan (China),2025,Wind,12.202,1.692
+91462,Taiwan (China),2025,Wind and solar,28.178,2.446
+91465,Taiwan (China),2025,Clean,39.13,-5.074
+91466,Taiwan (China),2025,Fossil,249.801,4.9
+91467,Taiwan (China),2025,Total generation,288.931,-0.175
+91468,Taiwan (China),2025,Demand,288.931,-0.175
+91877,Tajikistan,2024,Solar,0.004,0.002
+91878,Tajikistan,2024,Wind,0.0,0.0
+91887,Tajikistan,2024,Wind and solar,0.004,0.002
+91890,Tajikistan,2024,Clean,21.004,1.002
+91891,Tajikistan,2024,Fossil,1.2,-0.03
+91892,Tajikistan,2024,Total generation,22.204,0.972
+91893,Tajikistan,2024,Demand,19.604,0.892
+91894,Tajikistan,2025,Solar,0.025,0.021
+91895,Tajikistan,2025,Wind,0.0,0.0
+91904,Tajikistan,2025,Wind and solar,0.025,0.021
+91907,Tajikistan,2025,Clean,22.698,1.694
+91908,Tajikistan,2025,Fossil,1.349,0.149
+91909,Tajikistan,2025,Total generation,24.047,1.843
+91910,Tajikistan,2025,Demand,18.867,-0.737
+92319,Tanzania (the United Republic of),2024,Solar,0.597,0.176
+92320,Tanzania (the United Republic of),2024,Wind,0.0,0.0
+92329,Tanzania (the United Republic of),2024,Wind and solar,0.597,0.176
+92332,Tanzania (the United Republic of),2024,Clean,3.467,0.276
+92333,Tanzania (the United Republic of),2024,Fossil,5.93,-1.84
+92334,Tanzania (the United Republic of),2024,Total generation,9.397,-1.564
+92335,Tanzania (the United Republic of),2024,Demand,9.587,-1.564
+92921,Thailand,2024,Solar,9.105,3.669
+92922,Thailand,2024,Wind,3.503,-0.016
+92929,Thailand,2024,Wind and solar,12.608,3.653
+92932,Thailand,2024,Clean,47.402,2.886
+92933,Thailand,2024,Fossil,169.909,9.186
+92934,Thailand,2024,Total generation,217.311,12.072
+92935,Thailand,2024,Demand,249.719,13.931
+92936,Thailand,2025,Solar,9.99,0.885
+92937,Thailand,2025,Wind,3.562,0.059
+92944,Thailand,2025,Wind and solar,13.552,0.944
+92947,Thailand,2025,Clean,43.451,-3.951
+92948,Thailand,2025,Fossil,157.046,-12.863
+92949,Thailand,2025,Total generation,200.497,-16.814
+92950,Thailand,2025,Demand,237.386,-12.333
+93358,The Philippines,2024,Solar,7.037,2.354
+93359,The Philippines,2024,Wind,1.5,0.15
+93368,The Philippines,2024,Wind and solar,8.537,2.504
+93371,The Philippines,2024,Clean,30.377,2.504
+93372,The Philippines,2024,Fossil,98.75,7.03
+93373,The Philippines,2024,Total generation,129.127,9.534
+93374,The Philippines,2024,Demand,129.127,9.534
+93375,The Philippines,2025,Solar,9.193,2.156
+93376,The Philippines,2025,Wind,1.464,-0.036
+93385,The Philippines,2025,Wind and solar,10.657,2.12
+93388,The Philippines,2025,Clean,34.91,4.533
+93389,The Philippines,2025,Fossil,94.448,-4.302
+93390,The Philippines,2025,Total generation,129.358,0.231
+93391,The Philippines,2025,Demand,129.358,0.231
+93800,Togo,2024,Solar,0.292,0.08
+93801,Togo,2024,Wind,0.0,0.0
+93810,Togo,2024,Wind and solar,0.292,0.08
+93813,Togo,2024,Clean,0.372,0.08
+93814,Togo,2024,Fossil,0.5,-0.02
+93815,Togo,2024,Total generation,0.872,0.06
+93816,Togo,2024,Demand,2.372,0.02
+94225,Tonga,2024,Solar,0.022,0.0
+94226,Tonga,2024,Wind,0.0,0.0
+94235,Tonga,2024,Wind and solar,0.022,0.0
+94238,Tonga,2024,Clean,0.022,0.0
+94239,Tonga,2024,Fossil,0.06,0.0
+94240,Tonga,2024,Total generation,0.082,0.0
+94241,Tonga,2024,Demand,0.082,0.0
+94650,Trinidad and Tobago,2024,Solar,0.04,0.038
+94651,Trinidad and Tobago,2024,Wind,0.0,0.0
+94660,Trinidad and Tobago,2024,Wind and solar,0.04,0.038
+94663,Trinidad and Tobago,2024,Clean,0.04,0.038
+94664,Trinidad and Tobago,2024,Fossil,9.54,0.03
+94665,Trinidad and Tobago,2024,Total generation,9.58,0.068
+94666,Trinidad and Tobago,2024,Demand,9.58,0.068
+95075,Tunisia,2024,Solar,0.99,0.438
+95076,Tunisia,2024,Wind,0.37,0.03
+95085,Tunisia,2024,Wind and solar,1.36,0.468
+95088,Tunisia,2024,Clean,1.37,0.468
+95089,Tunisia,2024,Fossil,20.43,-0.01
+95090,Tunisia,2024,Total generation,21.8,0.458
+95091,Tunisia,2024,Demand,24.39,0.548
+95092,Tunisia,2025,Solar,1.305,0.315
+95093,Tunisia,2025,Wind,0.292,-0.078
+95102,Tunisia,2025,Wind and solar,1.597,0.237
+95105,Tunisia,2025,Clean,1.604,0.234
+95106,Tunisia,2025,Fossil,21.423,0.993
+95107,Tunisia,2025,Total generation,23.028,1.228
+95108,Tunisia,2025,Demand,25.618,1.228
+95517,Turkmenistan,2024,Solar,0.014,0.008
+95518,Turkmenistan,2024,Wind,0.0,0.0
+95527,Turkmenistan,2024,Wind and solar,0.014,0.008
+95530,Turkmenistan,2024,Clean,0.024,0.008
+95531,Turkmenistan,2024,Fossil,33.0,0.41
+95532,Turkmenistan,2024,Total generation,33.024,0.418
+95533,Turkmenistan,2024,Demand,24.024,0.418
+95942,Turks and Caicos Islands,2024,Solar,0.006,0.001
+95943,Turks and Caicos Islands,2024,Wind,0.0,0.0
+95952,Turks and Caicos Islands,2024,Wind and solar,0.006,0.001
+95955,Turks and Caicos Islands,2024,Clean,0.006,0.001
+95956,Turks and Caicos Islands,2024,Fossil,0.26,0.0
+95957,Turks and Caicos Islands,2024,Total generation,0.266,0.001
+95958,Turks and Caicos Islands,2024,Demand,0.266,0.001
+96537,Türkiye,2024,Solar,25.67,7.27
+96538,Türkiye,2024,Wind,36.53,2.65
+96547,Türkiye,2024,Wind and solar,62.2,9.92
+96550,Türkiye,2024,Clean,155.65,21.31
+96551,Türkiye,2024,Fossil,185.58,0.13
+96552,Türkiye,2024,Total generation,341.23,21.44
+96553,Türkiye,2024,Demand,340.24,16.43
+96554,Türkiye,2025,Solar,37.25,11.58
+96555,Türkiye,2025,Wind,39.42,2.89
+96564,Türkiye,2025,Wind and solar,76.67,14.47
+96567,Türkiye,2025,Clean,153.07,-2.58
+96568,Türkiye,2025,Fossil,200.79,15.21
+96569,Türkiye,2025,Total generation,353.86,12.63
+96570,Türkiye,2025,Demand,351.8,11.56
+96979,Uganda,2024,Solar,0.393,0.11
+96980,Uganda,2024,Wind,0.0,0.0
+96989,Uganda,2024,Wind and solar,0.393,0.11
+96992,Uganda,2024,Clean,5.863,0.13
+96993,Uganda,2024,Fossil,0.17,0.0
+96994,Uganda,2024,Total generation,6.033,0.13
+96995,Uganda,2024,Demand,5.593,0.13
+98183,United Arab Emirates,2024,Solar,14.433,0.029
+98184,United Arab Emirates,2024,Wind,0.222,0.11
+98191,United Arab Emirates,2024,Wind and solar,14.655,0.139
+98194,United Arab Emirates,2024,Clean,54.335,6.642
+98195,United Arab Emirates,2024,Fossil,124.923,5.083
+98196,United Arab Emirates,2024,Total generation,179.258,11.725
+98197,United Arab Emirates,2024,Demand,179.018,11.589
+98198,United Arab Emirates,2025,Solar,18.204,3.771
+98199,United Arab Emirates,2025,Wind,0.221,-0.001
+98206,United Arab Emirates,2025,Wind and solar,18.426,3.771
+98209,United Arab Emirates,2025,Clean,58.232,3.897
+98210,United Arab Emirates,2025,Fossil,126.179,1.256
+98211,United Arab Emirates,2025,Total generation,184.411,5.153
+98212,United Arab Emirates,2025,Demand,184.171,5.153
+98857,United Kingdom,2024,Solar,14.79,0.91
+98858,United Kingdom,2024,Wind,83.61,0.85
+98866,United Kingdom,2024,Wind and solar,98.4,1.76
+98869,United Kingdom,2024,Clean,184.84,7.96
+98870,United Kingdom,2024,Fossil,99.65,-16.61
+98871,United Kingdom,2024,Total generation,284.49,-8.65
+98872,United Kingdom,2024,Demand,306.776,-2.131
+98873,United Kingdom,2025,Solar,19.399,4.609
+98874,United Kingdom,2025,Wind,86.44,2.83
+98882,United Kingdom,2025,Wind and solar,105.839,7.439
+98885,United Kingdom,2025,Clean,188.564,3.724
+98886,United Kingdom,2025,Fossil,105.094,5.444
+98887,United Kingdom,2025,Total generation,293.659,9.169
+98888,United Kingdom,2025,Demand,311.584,4.808
+99297,United States,2024,Solar,303.75,64.81
+99298,United States,2024,Wind,451.9,30.76
+99307,United States,2024,Wind and solar,755.65,95.57
+99310,United States,2024,Clean,1838.49,98.88
+99311,United States,2024,Fossil,2552.53,38.23
+99312,United States,2024,Total generation,4391.02,137.11
+99313,United States,2024,Demand,4404.83,132.02
+99314,United States,2025,Solar,388.82,85.07
+99315,United States,2025,Wind,464.39,12.49
+99324,United States,2025,Wind and solar,853.21,97.56
+99327,United States,2025,Clean,1943.58,105.09
+99328,United States,2025,Fossil,2576.21,23.68
+99329,United States,2025,Total generation,4519.79,128.77
+99330,United States,2025,Demand,4532.142,127.312
+99739,Uruguay,2024,Solar,0.56,0.07
+99740,Uruguay,2024,Wind,5.16,0.4
+99749,Uruguay,2024,Wind and solar,5.72,0.47
+99752,Uruguay,2024,Clean,13.22,1.37
+99753,Uruguay,2024,Fossil,0.15,-0.82
+99754,Uruguay,2024,Total generation,13.37,0.55
+99755,Uruguay,2024,Demand,14.52,0.55
+99756,Uruguay,2025,Solar,0.624,0.064
+99757,Uruguay,2025,Wind,4.868,-0.292
+99766,Uruguay,2025,Wind and solar,5.491,-0.229
+99769,Uruguay,2025,Clean,11.745,-1.475
+99770,Uruguay,2025,Fossil,0.259,0.109
+99771,Uruguay,2025,Total generation,12.003,-1.367
+99772,Uruguay,2025,Demand,14.783,0.263
+100181,Uzbekistan,2024,Solar,3.044,2.243
+100182,Uzbekistan,2024,Wind,1.9,1.35
+100191,Uzbekistan,2024,Wind and solar,4.944,3.593
+100194,Uzbekistan,2024,Clean,13.144,5.193
+100195,Uzbekistan,2024,Fossil,68.5,-0.7
+100196,Uzbekistan,2024,Total generation,81.644,4.493
+100197,Uzbekistan,2024,Demand,84.574,4.493
+100198,Uzbekistan,2025,Solar,6.814,3.77
+100199,Uzbekistan,2025,Wind,4.0,2.1
+100208,Uzbekistan,2025,Wind and solar,10.814,5.87
+100211,Uzbekistan,2025,Clean,17.114,3.97
+100212,Uzbekistan,2025,Fossil,69.9,1.4
+100213,Uzbekistan,2025,Total generation,87.014,5.37
+100214,Uzbekistan,2025,Demand,89.944,5.37
+101031,Venezuela,2024,Solar,0.012,0.0
+101032,Venezuela,2024,Wind,0.02,0.0
+101041,Venezuela,2024,Wind and solar,0.032,0.0
+101044,Venezuela,2024,Clean,73.032,8.02
+101045,Venezuela,2024,Fossil,7.1,0.15
+101046,Venezuela,2024,Total generation,80.132,8.17
+101047,Venezuela,2024,Demand,80.132,8.17
+101632,Viet Nam,2024,Solar,32.908,1.811
+101633,Viet Nam,2024,Wind,12.747,1.161
+101641,Viet Nam,2024,Wind and solar,45.655,2.972
+101644,Viet Nam,2024,Clean,135.41,11.238
+101645,Viet Nam,2024,Fossil,175.223,17.395
+101646,Viet Nam,2024,Total generation,310.633,28.633
+101647,Viet Nam,2024,Demand,314.233,28.75
+101648,Viet Nam,2025,Solar,33.848,0.94
+101649,Viet Nam,2025,Wind,14.654,1.907
+101657,Viet Nam,2025,Wind and solar,48.502,2.847
+101660,Viet Nam,2025,Clean,151.512,16.102
+101661,Viet Nam,2025,Fossil,177.531,2.308
+101662,Viet Nam,2025,Total generation,329.044,18.411
+101663,Viet Nam,2025,Demand,337.16,22.927
+102480,World,2000,Solar,1.079,
+102481,World,2000,Wind,31.161,
+102489,World,2000,Wind and solar,32.24,
+102492,World,2000,Clean,5407.95,
+102493,World,2000,Fossil,9917.331,
+102494,World,2000,Total generation,15325.281,
+102495,World,2000,Demand,15325.281,
+102496,World,2001,Solar,1.431,0.352
+102497,World,2001,Wind,38.195,7.034
+102505,World,2001,Wind and solar,39.626,7.386
+102508,World,2001,Clean,5418.153,10.203
+102509,World,2001,Fossil,10129.445,212.114
+102510,World,2001,Total generation,15547.598,222.317
+102511,World,2001,Demand,15547.598,222.317
+102512,World,2002,Solar,1.793,0.362
+102513,World,2002,Wind,52.219,14.024
+102521,World,2002,Wind and solar,54.012,14.386
+102524,World,2002,Clean,5537.08,118.927
+102525,World,2002,Fossil,10560.979,431.534
+102526,World,2002,Total generation,16098.059,550.461
+102527,World,2002,Demand,16098.059,550.461
+102528,World,2003,Solar,2.187,0.394
+102529,World,2003,Wind,63.206,10.987
+102537,World,2003,Wind and solar,65.394,11.382
+102540,World,2003,Clean,5509.528,-27.552
+102541,World,2003,Fossil,11166.734,605.755
+102542,World,2003,Total generation,16676.262,578.203
+102543,World,2003,Demand,16676.262,578.203
+102544,World,2004,Solar,2.854,0.667
+102545,World,2004,Wind,85.467,22.261
+102553,World,2004,Wind and solar,88.32,22.926
+102556,World,2004,Clean,5859.986,350.458
+102557,World,2004,Fossil,11604.02,437.286
+102558,World,2004,Total generation,17464.006,787.744
+102559,World,2004,Demand,17464.006,787.744
+102560,World,2005,Solar,4.029,1.175
+102561,World,2005,Wind,104.396,18.929
+102569,World,2005,Wind and solar,108.425,20.105
+102572,World,2005,Clean,6017.754,157.768
+102573,World,2005,Fossil,12165.789,561.769
+102574,World,2005,Total generation,18183.543,719.537
+102575,World,2005,Demand,18183.543,719.537
+102576,World,2006,Solar,5.486,1.457
+102577,World,2006,Wind,133.182,28.786
+102585,World,2006,Wind and solar,138.668,30.243
+102588,World,2006,Clean,6205.11,187.356
+102589,World,2006,Fossil,12684.539,518.75
+102590,World,2006,Total generation,18889.648,706.105
+102591,World,2006,Demand,18889.648,706.105
+102592,World,2007,Solar,7.368,1.882
+102593,World,2007,Wind,171.149,37.967
+102601,World,2007,Wind and solar,178.517,39.849
+102604,World,2007,Clean,6256.171,51.061
+102605,World,2007,Fossil,13510.754,826.215
+102606,World,2007,Total generation,19766.925,877.277
+102607,World,2007,Demand,19766.925,877.277
+102608,World,2008,Solar,11.932,4.564
+102609,World,2008,Wind,220.848,49.699
+102617,World,2008,Wind and solar,232.78,54.263
+102620,World,2008,Clean,6505.224,249.053
+102621,World,2008,Fossil,13651.766,141.012
+102622,World,2008,Total generation,20156.99,390.065
+102623,World,2008,Demand,20156.99,390.065
+102624,World,2009,Solar,19.875,7.943
+102625,World,2009,Wind,276.249,55.401
+102633,World,2009,Wind and solar,296.124,63.344
+102636,World,2009,Clean,6548.999,43.775
+102637,World,2009,Fossil,13448.805,-202.961
+102638,World,2009,Total generation,19997.804,-159.186
+102639,World,2009,Demand,19997.804,-159.186
+102640,World,2010,Solar,32.278,12.403
+102641,World,2010,Wind,346.048,69.799
+102649,World,2010,Wind and solar,378.326,82.202
+102652,World,2010,Clean,6928.234,379.235
+102653,World,2010,Fossil,14399.031,950.226
+102654,World,2010,Total generation,21327.265,1329.461
+102655,World,2010,Demand,21327.265,1329.461
+102656,World,2011,Solar,63.643,31.365
+102657,World,2011,Wind,440.044,93.996
+102665,World,2011,Wind and solar,503.687,125.361
+102668,World,2011,Clean,7016.159,87.925
+102669,World,2011,Fossil,15020.877,621.846
+102670,World,2011,Total generation,22037.036,709.771
+102671,World,2011,Demand,22037.036,709.771
+102672,World,2012,Solar,96.997,33.354
+102673,World,2012,Wind,529.309,89.265
+102681,World,2012,Wind and solar,626.306,122.619
+102684,World,2012,Clean,7163.416,147.257
+102685,World,2012,Fossil,15421.465,400.588
+102686,World,2012,Total generation,22584.881,547.845
+102687,World,2012,Demand,22584.881,547.845
+102688,World,2013,Solar,131.792,34.795
+102689,World,2013,Wind,634.25,104.941
+102697,World,2013,Wind and solar,766.042,139.736
+102700,World,2013,Clean,7481.949,318.533
+102701,World,2013,Fossil,15754.466,333.001
+102702,World,2013,Total generation,23236.415,651.534
+102703,World,2013,Demand,23236.415,651.534
+102704,World,2014,Solar,197.777,65.985
+102705,World,2014,Wind,706.248,71.998
+102713,World,2014,Wind and solar,904.025,137.983
+102716,World,2014,Clean,7787.364,305.415
+102717,World,2014,Fossil,16017.093,262.627
+102718,World,2014,Total generation,23804.457,568.042
+102719,World,2014,Demand,23804.457,568.042
+102720,World,2015,Solar,256.095,58.318
+102721,World,2015,Wind,829.843,123.595
+102729,World,2015,Wind and solar,1085.938,181.913
+102732,World,2015,Clean,8052.958,265.594
+102733,World,2015,Fossil,16010.536,-6.557
+102734,World,2015,Total generation,24063.494,259.037
+102735,World,2015,Demand,24063.494,259.037
+102736,World,2016,Solar,327.496,71.401
+102737,World,2016,Wind,960.592,130.749
+102745,World,2016,Wind and solar,1288.088,202.15
+102748,World,2016,Clean,8440.785,387.827
+102749,World,2016,Fossil,16298.426,287.89
+102750,World,2016,Total generation,24739.211,675.717
+102751,World,2016,Demand,24739.211,675.717
+102752,World,2017,Solar,444.232,116.736
+102753,World,2017,Wind,1139.391,178.799
+102761,World,2017,Wind and solar,1583.623,295.535
+102764,World,2017,Clean,8819.544,378.759
+102765,World,2017,Fossil,16666.636,368.21
+102766,World,2017,Total generation,25486.18,746.969
+102767,World,2017,Demand,25486.18,746.969
+102768,World,2018,Solar,576.397,132.165
+102769,World,2018,Wind,1268.261,128.87
+102777,World,2018,Wind and solar,1844.658,261.035
+102780,World,2018,Clean,9296.027,476.483
+102781,World,2018,Fossil,17212.592,545.956
+102782,World,2018,Total generation,26508.619,1022.439
+102783,World,2018,Demand,26508.619,1022.439
+102784,World,2019,Solar,713.546,137.149
+102785,World,2019,Wind,1421.122,152.861
+102793,World,2019,Wind and solar,2134.668,290.01
+102796,World,2019,Clean,9756.244,460.217
+102797,World,2019,Fossil,17161.537,-51.055
+102798,World,2019,Total generation,26917.782,409.163
+102799,World,2019,Demand,26917.782,409.163
+102800,World,2020,Solar,871.142,157.596
+102801,World,2020,Wind,1591.661,170.539
+102809,World,2020,Wind and solar,2462.803,328.135
+102812,World,2020,Clean,10124.319,368.075
+102813,World,2020,Fossil,16697.42,-464.117
+102814,World,2020,Total generation,26821.738,-96.044
+102815,World,2020,Demand,26821.738,-96.044
+102816,World,2021,Solar,1073.691,202.549
+102817,World,2021,Wind,1856.324,264.663
+102825,World,2021,Wind and solar,2930.016,467.213
+102828,World,2021,Clean,10681.892,557.573
+102829,World,2021,Fossil,17683.36,985.94
+102830,World,2021,Total generation,28365.252,1543.514
+102831,World,2021,Demand,28365.252,1543.514
+102832,World,2022,Solar,1355.037,281.346
+102833,World,2022,Wind,2105.702,249.378
+102841,World,2022,Wind and solar,3460.739,530.723
+102844,World,2022,Clean,11132.617,450.725
+102845,World,2022,Fossil,17888.984,205.624
+102846,World,2022,Total generation,29021.601,656.349
+102847,World,2022,Demand,29021.601,656.349
+102848,World,2023,Solar,1701.752,346.715
+102849,World,2023,Wind,2317.965,212.263
+102857,World,2023,Wind and solar,4019.717,558.978
+102860,World,2023,Clean,11673.067,540.45
+102861,World,2023,Fossil,18154.954,265.97
+102862,World,2023,Total generation,29828.022,806.421
+102863,World,2023,Demand,29828.022,806.421
+102864,World,2024,Solar,2205.079,503.327
+102865,World,2024,Wind,2506.231,188.266
+102873,World,2024,Wind and solar,4711.31,691.593
+102876,World,2024,Clean,12674.536,1001.469
+102877,World,2024,Fossil,18446.243,291.289
+102878,World,2024,Total generation,31120.779,1292.757
+102879,World,2024,Demand,31120.779,1292.757
+102880,World,2025,Solar,2874.746,669.667
+102881,World,2025,Wind,2702.786,196.555
+102889,World,2025,Wind and solar,5577.532,866.222
+102892,World,2025,Clean,13586.505,911.969
+102893,World,2025,Fossil,18398.033,-48.21
+102894,World,2025,Total generation,31984.537,863.758
+102895,World,2025,Demand,31984.537,863.758
+103304,Yemen,2024,Solar,1.009,0.479
+103305,Yemen,2024,Wind,0.0,0.0
+103314,Yemen,2024,Wind and solar,1.009,0.479
+103317,Yemen,2024,Clean,1.009,0.479
+103318,Yemen,2024,Fossil,4.66,0.06
+103319,Yemen,2024,Total generation,5.669,0.539
+103320,Yemen,2024,Demand,5.669,0.539
+103729,Zambia,2024,Solar,0.293,0.09
+103730,Zambia,2024,Wind,0.0,0.0
+103739,Zambia,2024,Wind and solar,0.293,0.09
+103742,Zambia,2024,Clean,17.373,0.0
+103743,Zambia,2024,Fossil,2.47,0.33
+103744,Zambia,2024,Total generation,19.843,0.33
+103745,Zambia,2024,Demand,16.723,0.58
+104154,Zimbabwe,2024,Solar,0.447,0.254
+104155,Zimbabwe,2024,Wind,0.0,0.0
+104164,Zimbabwe,2024,Wind and solar,0.447,0.254
+104167,Zimbabwe,2024,Clean,6.267,0.494
+104168,Zimbabwe,2024,Fossil,4.4,0.02
+104169,Zimbabwe,2024,Total generation,10.667,0.514
+104170,Zimbabwe,2024,Demand,12.507,0.354

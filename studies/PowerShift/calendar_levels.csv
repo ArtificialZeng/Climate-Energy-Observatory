@@ -1,0 +1,211 @@
+release,row,period,series,unit,value
+April,261095,2024,Demand,TWh,30930.23
+April,261100,2024,Fossil,TWh,18275.51
+April,261106,2024,Wind and solar,TWh,4652.15
+April,261126,2024,Clean emissions,MtCO2e,407.51
+April,261127,2024,Fossil emissions,MtCO2e,14162.97
+April,261141,2025,Demand,TWh,31779.37
+April,261146,2025,Fossil,TWh,18237.71
+April,261152,2025,Wind and solar,TWh,5492.68
+April,261172,2025,Clean emissions,MtCO2e,442.26
+April,261173,2025,Fossil emissions,MtCO2e,14122.24
+December,102489,2000,Wind and solar,TWh,32.24
+December,102493,2000,Fossil,TWh,9917.331
+December,102494,2000,Power emissions,MtCO2e,8089.78
+December,102495,2000,Demand,TWh,15325.281
+December,102505,2001,Wind and solar,TWh,39.626
+December,102509,2001,Fossil,TWh,10129.445
+December,102510,2001,Power emissions,MtCO2e,8237.874
+December,102511,2001,Demand,TWh,15547.598
+December,102521,2002,Wind and solar,TWh,54.012
+December,102525,2002,Fossil,TWh,10560.979
+December,102526,2002,Power emissions,MtCO2e,8578.519
+December,102527,2002,Demand,TWh,16098.059
+December,102537,2003,Wind and solar,TWh,65.394
+December,102541,2003,Fossil,TWh,11166.734
+December,102542,2003,Power emissions,MtCO2e,9090.002
+December,102543,2003,Demand,TWh,16676.262
+December,102553,2004,Wind and solar,TWh,88.32
+December,102557,2004,Fossil,TWh,11604.02
+December,102558,2004,Power emissions,MtCO2e,9429.5
+December,102559,2004,Demand,TWh,17464.006
+December,102569,2005,Wind and solar,TWh,108.425
+December,102573,2005,Fossil,TWh,12165.789
+December,102574,2005,Power emissions,MtCO2e,9889.257
+December,102575,2005,Demand,TWh,18183.543
+December,102585,2006,Wind and solar,TWh,138.668
+December,102589,2006,Fossil,TWh,12684.539
+December,102590,2006,Power emissions,MtCO2e,10330.218
+December,102591,2006,Demand,TWh,18889.648
+December,102601,2007,Wind and solar,TWh,178.517
+December,102605,2007,Fossil,TWh,13510.754
+December,102606,2007,Power emissions,MtCO2e,10973.172
+December,102607,2007,Demand,TWh,19766.925
+December,102617,2008,Wind and solar,TWh,232.78
+December,102621,2008,Fossil,TWh,13651.766
+December,102622,2008,Power emissions,MtCO2e,11050.041
+December,102623,2008,Demand,TWh,20156.99
+December,102633,2009,Wind and solar,TWh,296.124
+December,102637,2009,Fossil,TWh,13448.805
+December,102638,2009,Power emissions,MtCO2e,10878.721
+December,102639,2009,Demand,TWh,19997.804
+December,102649,2010,Wind and solar,TWh,378.326
+December,102653,2010,Fossil,TWh,14399.031
+December,102654,2010,Power emissions,MtCO2e,11612.4
+December,102655,2010,Demand,TWh,21327.265
+December,102665,2011,Wind and solar,TWh,503.687
+December,102669,2011,Fossil,TWh,15020.877
+December,102670,2011,Power emissions,MtCO2e,12141.626
+December,102671,2011,Demand,TWh,22037.036
+December,102681,2012,Wind and solar,TWh,626.306
+December,102685,2012,Fossil,TWh,15421.465
+December,102686,2012,Power emissions,MtCO2e,12397.544
+December,102687,2012,Demand,TWh,22584.881
+December,102697,2013,Wind and solar,TWh,766.042
+December,102701,2013,Fossil,TWh,15754.466
+December,102702,2013,Power emissions,MtCO2e,12764.669
+December,102703,2013,Demand,TWh,23236.415
+December,102713,2014,Wind and solar,TWh,904.025
+December,102717,2014,Fossil,TWh,16017.093
+December,102718,2014,Power emissions,MtCO2e,12985.219
+December,102719,2014,Demand,TWh,23804.457
+December,102729,2015,Wind and solar,TWh,1085.938
+December,102733,2015,Fossil,TWh,16010.536
+December,102734,2015,Power emissions,MtCO2e,12850.991
+December,102735,2015,Demand,TWh,24063.494
+December,102745,2016,Wind and solar,TWh,1288.088
+December,102749,2016,Fossil,TWh,16298.426
+December,102750,2016,Power emissions,MtCO2e,13009.221
+December,102751,2016,Demand,TWh,24739.211
+December,102761,2017,Wind and solar,TWh,1583.623
+December,102765,2017,Fossil,TWh,16666.636
+December,102766,2017,Power emissions,MtCO2e,13325.017
+December,102767,2017,Demand,TWh,25486.18
+December,102777,2018,Wind and solar,TWh,1844.658
+December,102781,2018,Fossil,TWh,17212.592
+December,102782,2018,Power emissions,MtCO2e,13768.749
+December,102783,2018,Demand,TWh,26508.619
+December,102793,2019,Wind and solar,TWh,2134.668
+December,102797,2019,Fossil,TWh,17161.537
+December,102798,2019,Power emissions,MtCO2e,13635.666
+December,102799,2019,Demand,TWh,26917.782
+December,102809,2020,Wind and solar,TWh,2462.803
+December,102813,2020,Fossil,TWh,16697.42
+December,102814,2020,Power emissions,MtCO2e,13229.037
+December,102815,2020,Demand,TWh,26821.738
+December,102825,2021,Wind and solar,TWh,2930.016
+December,102829,2021,Fossil,TWh,17683.36
+December,102830,2021,Power emissions,MtCO2e,14078.416
+December,102831,2021,Demand,TWh,28365.252
+December,102841,2022,Wind and solar,TWh,3460.739
+December,102845,2022,Fossil,TWh,17888.984
+December,102846,2022,Power emissions,MtCO2e,14261.627
+December,102847,2022,Demand,TWh,29021.601
+December,102857,2023,Wind and solar,TWh,4019.717
+December,102861,2023,Fossil,TWh,18154.954
+December,102862,2023,Power emissions,MtCO2e,14473.04
+December,102863,2023,Demand,TWh,29828.022
+December,102873,2024,Wind and solar,TWh,4711.31
+December,102877,2024,Fossil,TWh,18446.243
+December,102878,2024,Power emissions,MtCO2e,14701.77
+December,102879,2024,Demand,TWh,31120.779
+December,102889,2025,Wind and solar,TWh,5577.532
+December,102893,2025,Fossil,TWh,18398.033
+December,102894,2025,Power emissions,MtCO2e,14679.525
+December,102895,2025,Demand,TWh,31984.537
+Monthly,187573,2024-01,Wind and solar,TWh,339.191
+Monthly,187577,2024-01,Fossil,TWh,1577.156
+Monthly,187578,2024-01,Power emissions,MtCO2e,1302.591
+Monthly,187579,2024-01,Demand,TWh,2551.755
+Monthly,187589,2024-02,Wind and solar,TWh,356.51
+Monthly,187593,2024-02,Fossil,TWh,1406.478
+Monthly,187594,2024-02,Power emissions,MtCO2e,1169.754
+Monthly,187595,2024-02,Demand,TWh,2351.925
+Monthly,187605,2024-03,Wind and solar,TWh,402.448
+Monthly,187609,2024-03,Fossil,TWh,1425.54
+Monthly,187610,2024-03,Power emissions,MtCO2e,1186.201
+Monthly,187611,2024-03,Demand,TWh,2440.461
+Monthly,187621,2024-04,Wind and solar,TWh,408.003
+Monthly,187625,2024-04,Fossil,TWh,1295.51
+Monthly,187626,2024-04,Power emissions,MtCO2e,1080.565
+Monthly,187627,2024-04,Demand,TWh,2302.697
+Monthly,187637,2024-05,Wind and solar,TWh,412.403
+Monthly,187641,2024-05,Fossil,TWh,1366.177
+Monthly,187642,2024-05,Power emissions,MtCO2e,1132.803
+Monthly,187643,2024-05,Demand,TWh,2440.228
+Monthly,187653,2024-06,Wind and solar,TWh,401.893
+Monthly,187657,2024-06,Fossil,TWh,1457.474
+Monthly,187658,2024-06,Power emissions,MtCO2e,1203.025
+Monthly,187659,2024-06,Demand,TWh,2546.007
+Monthly,187669,2024-07,Wind and solar,TWh,402.696
+Monthly,187673,2024-07,Fossil,TWh,1656.674
+Monthly,187674,2024-07,Power emissions,MtCO2e,1357.67
+Monthly,187675,2024-07,Demand,TWh,2800.951
+Monthly,187685,2024-08,Wind and solar,TWh,392.412
+Monthly,187689,2024-08,Fossil,TWh,1690.575
+Monthly,187690,2024-08,Power emissions,MtCO2e,1388.809
+Monthly,187691,2024-08,Demand,TWh,2803.454
+Monthly,187701,2024-09,Wind and solar,TWh,385.187
+Monthly,187705,2024-09,Fossil,TWh,1517.371
+Monthly,187706,2024-09,Power emissions,MtCO2e,1250.109
+Monthly,187707,2024-09,Demand,TWh,2538.515
+Monthly,187717,2024-10,Wind and solar,TWh,395.685
+Monthly,187721,2024-10,Fossil,TWh,1410.611
+Monthly,187722,2024-10,Power emissions,MtCO2e,1164.696
+Monthly,187723,2024-10,Demand,TWh,2428.366
+Monthly,187733,2024-11,Wind and solar,TWh,373.098
+Monthly,187737,2024-11,Fossil,TWh,1431.921
+Monthly,187738,2024-11,Power emissions,MtCO2e,1183.339
+Monthly,187739,2024-11,Demand,TWh,2398.363
+Monthly,187749,2024-12,Wind and solar,TWh,401.13
+Monthly,187753,2024-12,Fossil,TWh,1573.932
+Monthly,187754,2024-12,Power emissions,MtCO2e,1308.867
+Monthly,187755,2024-12,Demand,TWh,2614.546
+Monthly,187765,2025-01,Wind and solar,TWh,404.114
+Monthly,187769,2025-01,Fossil,TWh,1583.883
+Monthly,187770,2025-01,Power emissions,MtCO2e,1308.441
+Monthly,187771,2025-01,Demand,TWh,2634.186
+Monthly,187781,2025-02,Wind and solar,TWh,399.359
+Monthly,187785,2025-02,Fossil,TWh,1382.081
+Monthly,187786,2025-02,Power emissions,MtCO2e,1139.825
+Monthly,187787,2025-02,Demand,TWh,2375.785
+Monthly,187797,2025-03,Wind and solar,TWh,480.112
+Monthly,187801,2025-03,Fossil,TWh,1416.815
+Monthly,187802,2025-03,Power emissions,MtCO2e,1182.87
+Monthly,187803,2025-03,Demand,TWh,2520.6
+Monthly,187813,2025-04,Wind and solar,TWh,482.431
+Monthly,187817,2025-04,Fossil,TWh,1300.324
+Monthly,187818,2025-04,Power emissions,MtCO2e,1084.101
+Monthly,187819,2025-04,Demand,TWh,2380.277
+Monthly,187829,2025-05,Wind and solar,TWh,494.605
+Monthly,187833,2025-05,Fossil,TWh,1352.73
+Monthly,187834,2025-05,Power emissions,MtCO2e,1123.232
+Monthly,187835,2025-05,Demand,TWh,2484.11
+Monthly,187845,2025-06,Wind and solar,TWh,493.911
+Monthly,187849,2025-06,Fossil,TWh,1442.185
+Monthly,187850,2025-06,Power emissions,MtCO2e,1194.039
+Monthly,187851,2025-06,Demand,TWh,2613.714
+Monthly,187861,2025-07,Wind and solar,TWh,505.093
+Monthly,187865,2025-07,Fossil,TWh,1688.805
+Monthly,187866,2025-07,Power emissions,MtCO2e,1391.894
+Monthly,187867,2025-07,Demand,TWh,2911.561
+Monthly,187877,2025-08,Wind and solar,TWh,475.853
+Monthly,187881,2025-08,Fossil,TWh,1690.779
+Monthly,187882,2025-08,Power emissions,MtCO2e,1395.396
+Monthly,187883,2025-08,Demand,TWh,2864.251
+Monthly,187893,2025-09,Wind and solar,TWh,444.693
+Monthly,187897,2025-09,Fossil,TWh,1482.917
+Monthly,187898,2025-09,Power emissions,MtCO2e,1222.441
+Monthly,187899,2025-09,Demand,TWh,2606.545
+Monthly,187909,2025-10,Wind and solar,TWh,439.405
+Monthly,187913,2025-10,Fossil,TWh,1436.319
+Monthly,187914,2025-10,Power emissions,MtCO2e,1186.466
+Monthly,187915,2025-10,Demand,TWh,2526.713
+Monthly,187925,2025-11,Wind and solar,TWh,457.239
+Monthly,187929,2025-11,Fossil,TWh,1390.132
+Monthly,187930,2025-11,Power emissions,MtCO2e,1151.338
+Monthly,187931,2025-11,Demand,TWh,2467.318
+Monthly,187941,2025-12,Wind and solar,TWh,461.565
+Monthly,187945,2025-12,Fossil,TWh,1577.182
+Monthly,187946,2025-12,Power emissions,MtCO2e,1307.69
+Monthly,187947,2025-12,Demand,TWh,2697.115
