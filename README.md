@@ -37,6 +37,8 @@ Compare revised electricity data, repeated satellite detections and two temperat
 
 * [Does a three-year improvement hold every year?](studies/PowerShift/README.md)　Only comparing endpoints gives 22 of 51. Requiring all three annual steps gives zero through October 2026.
 
+* [What if every missing day favored the opposite result?](studies/HeatCheck/README.md) · [CSV](studies/HeatCheck/missing_days.csv)
+
 ## Reproduce offline
 
 Download the [complete repository](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.
@@ -46,7 +48,7 @@ Download the [complete repository](https://github.com/ArtificialZeng/Climate-Ene
 (cd studies/PowerShift && python3 check.py && python3 revisions.py && python3 calendar_check.py && python3 windows.py && python3 total_change.py && python3 endpoints.py)
 (cd studies/MethaneReturn && python3 recount.py && python3 standardize.py && python3 thresholds.py)
 (cd studies/IceWindows && python3 check.py && python3 omit_month.py)
-(cd studies/HeatCheck && python3 verify.py)
+(cd studies/HeatCheck && python3 verify.py && python3 missing_days.py)
 ~~~
 
 Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
