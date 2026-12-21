@@ -37,6 +37,8 @@
 
 * [首尾改善，意味着每年都改善吗？](studies/PowerShift/README.zh-CN.md)　截至 2026 年 10 月，首尾对比有 51 个中的 22 个增发电且降排放，三次同比都做到的为零。
 
+* [如果每个缺测日都不利于观察到增加呢？](studies/HeatCheck/README.zh-CN.md) · [CSV](studies/HeatCheck/missing_days.csv)
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
@@ -46,7 +48,7 @@
 (cd studies/PowerShift && python3 check.py && python3 revisions.py && python3 calendar_check.py && python3 windows.py && python3 total_change.py && python3 endpoints.py)
 (cd studies/MethaneReturn && python3 recount.py && python3 standardize.py && python3 thresholds.py)
 (cd studies/IceWindows && python3 check.py && python3 omit_month.py)
-(cd studies/HeatCheck && python3 verify.py)
+(cd studies/HeatCheck && python3 verify.py && python3 missing_days.py)
 ~~~
 
 独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
