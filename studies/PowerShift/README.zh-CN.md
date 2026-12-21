@@ -9,6 +9,14 @@
 
 [数据](bridge.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/PowerShift/PowerShift.html) · [SHA256SUMS](SHA256SUMS)
 
+## 电源比较与地区覆盖
+
+2019 年 1 月至 2026 年 10 月共 94 个月，太阳能发电有 21 个月超过风电、14 个月超过核电，未超过水电、气电或煤电。总可再生能源在最近 14 个滚动年度高于煤电。两者同时扣除中国后，83 个滚动年度都高于煤电。把水电替换成各月此前三年的同月均值，全球连续领先期变为 13 个窗口。
+
+固定 51 个经济体，从 2022 年 7 月到 2026 年 10 月有完整资料。按发电量加权，40 次年度同比中强度全部下降。按经济体等权为 30 次，扣除中国后按发电量加权为 32 次。
+
+[panel.csv](panel.csv) · `python3 crossings.py && python3 breadth.py`
+
 ## 复算
 
 在本目录使用 Python 3.10 或以上版本运行，保留断言。英文页提供方法和来源。

@@ -11,6 +11,12 @@ The comparison covers 1981–2000 versus 2006–2025. The other 584 stations can
 
 [Protocol](protocol.md) · [Yearly observations](annual.csv)
 
+## Seven consecutive days above the threshold
+
+Among 92 eligible stations with no baseline seven-day run of daily minimum temperature at or above 25°C, seven had such a run in at least one recent year. None reached five years. Pairing calendar days across periods gives 6 of 86. Matching the source flag as well gives 1 of 37. The sample changes with the rule. Runs use a 365-day calendar omitting February 29 and do not cross January 1. For a source rebuild, run sequence.py --scan against the matching station files in raw/.
+
+[streaks.csv](streaks.csv) · `python3 sequence.py`
+
 ## Check the result
 
 Run from this folder with Python 3.10 or later and assertions enabled.

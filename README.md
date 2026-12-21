@@ -24,6 +24,12 @@ Compare revised electricity data, repeated satellite detections and two temperat
 * **IceWindows**　There were 47 complete extent windows and 46 area windows for November. A sensor transition and the choice of dates matter. The data do not establish a calendar-year or ice-volume record.
 * **HeatCheck**　The comparison covers 1981–2000 versus 2006–2025. The other 584 stations cannot be classified. This negative result is specific to the sampled stations and the chosen threshold.
 
+## Additional checks
+
+* [Energy sources and geographic coverage](studies/PowerShift/README.md) · [CSV](studies/PowerShift/panel.csv)
+* [What could a fixed list of 50 sources cover?](studies/MethaneReturn/README.md) · [CSV](studies/MethaneReturn/budget_inputs.csv)
+* [Seven consecutive days above the threshold](studies/HeatCheck/README.md) · [CSV](studies/HeatCheck/streaks.csv)
+
 ## Reproduce offline
 
 Download the [complete repository](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.

@@ -13,6 +13,12 @@ Among all previously flagged sources the rate fell from 184/523 to 280/975 acros
 
 [Methods, sources and terms](REPRODUCE.md)
 
+## What could a fixed list of 50 sources cover?
+
+Select sources by the number of distinct flagged observation days already recorded by the end of 2025. The 50 selected sources accounted for 637 flagged source-days in January–October 2026. The same budget allocated by recency yields an expected 564.9 and uniform random selection 61.5. Ties are weighted uniformly. This is a retrospective comparison of observations. It cannot predict emissions or the effect of an intervention. Run budget_source.py with the matching data.zip in the same folder to recompute from the original UNEP IMEO archive. Only aggregate tie counts and totals are shared here under the [source terms](REPRODUCE.md).
+
+[budget_inputs.csv](budget_inputs.csv) · `python3 budget.py`
+
 ## Check the result
 
 Run from this folder with Python 3.10 or later and assertions enabled.

@@ -24,6 +24,12 @@
 * **IceWindows**　11 月截止时范围有 47 期，面积有 46 期。每日核查中，2026 年两极同时落入历史最低五位的日期有 85 天，少于 2025 年的 151 天。注意传感器变化及月份选择。
 * **HeatCheck**　比较 1981 至 2000 年和 2006 至 2025 年。其余 584 站无法据此判定。保留这一零结果，以便复查站点筛选与温度门槛。
 
+## 延伸复核
+
+* [电源比较与地区覆盖](studies/PowerShift/README.zh-CN.md) · [CSV](studies/PowerShift/panel.csv)
+* [固定复看 50 个来源的回测](studies/MethaneReturn/README.zh-CN.md) · [CSV](studies/MethaneReturn/budget_inputs.csv)
+* [连续七个日最低温达标日](studies/HeatCheck/README.zh-CN.md) · [CSV](studies/HeatCheck/streaks.csv)
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。

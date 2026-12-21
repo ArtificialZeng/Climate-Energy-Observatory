@@ -1,0 +1,7 @@
+baseline,criterion,above,unfilled,tie_pool,above_days,tied_days,min_days,max_days
+2024,frequency,49,1,7,765,76,765,809
+2024,recency,49,1,2,617,0,617,617
+2024,random,0,50,486,0,1200,0,994
+2025,frequency,49,1,2,637,0,637,637
+2025,recency,41,9,10,537,31,558,568
+2025,random,0,50,1287,0,1583,0,1035
