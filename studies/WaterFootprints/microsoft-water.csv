@@ -1,0 +1,30 @@
+location,country_or_region,withdrawal_ML,replenishment_ML,flag_zh
+Auckland,New Zealand,–,,空白
+Busan,South Korea,7,,空白
+Jakarta,Indonesia,84,*,星号
+Kuala Lumpur,Malaysia,23,,空白
+Melbourne,Australia,9,*,星号
+Singapore,Singapore,423,,空白
+Sydney,Australia,8,*,星号
+Taipei,Taiwan,4,,空白
+Copenhagen,Denmark,3,,空白
+Dublin,Ireland,18,*,星号
+Gävle – Sandviken,Sweden,14,,空白
+Hollands Kroon,Netherlands,46,*,星号
+Madrid,Spain,15,515,数值
+Malmo,Sweden,1,,空白
+Milan,Italy,6,,空白
+Vienna,Austria,4,,空白
+Warsaw,Poland,2,,空白
+Ashburn (VA),United States of America,239,*,星号
+Atlanta (GA),United States of America,19,*,星号
+Boydton (VA),United States of America,362,*,星号
+Cheyenne (WY),United States of America,188,61,数值
+Chicago (IL),United States of America,204,*,星号
+Des Moines (IA),United States of America,264,122,数值
+East Wenatchee (WA),United States of America,51,*,星号
+Manassas (VA),United States of America,11,*,星号
+Phoenix (AZ),United States of America,981,2675,数值
+Queretaro,Mexico,19,1119,数值
+Quincy (WA),United States of America,1292,833,数值
+San Antonio (TX),United States of America,420,922,数值

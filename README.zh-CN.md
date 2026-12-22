@@ -2,9 +2,26 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 气温纪录与企业披露
+
+**22 个专题** · 范围二地区对照延伸自原有核算专题。以下八个入口均可查阅资料来源与对照表。
+
+| 专题 | 代表性发现 | 记录 |
+| --- | --- | --- |
+| [当近十年最凉的一年超过早年最高纪录](studies/TemperatureThreshold/README.zh-CN.md) | Gemini 汇总的 194 个国家和地区中，有 71 个在 2016 至 2025 年最凉一年的年均温，仍高于 1961 至 1990 年最热的一年。沙特阿拉伯的差距约为 0.97 °C。 | [9](studies/TemperatureThreshold/README.zh-CN.md#r052) |
+| [Google 一年新增的用电量有多大？](studies/ElectricityScale/README.zh-CN.md) | Google 在 2025 年全球新增用电 11,872.7 GWh，超过马耳他与塞浦路斯两国同年全国终端用电合计的 8,664.912 GWh。 | [6](studies/ElectricityScale/README.zh-CN.md#r055) |
+| [数据中心披露的取水、耗水与补水](studies/WaterFootprints/README.zh-CN.md) | 2025 年耗水量最大的五个具名地点均在美国，合计 47.13 亿加仑，占全球数据中心耗水量的 44.79%。公司公布的 78% 补水率以全球淡水消耗量为分母。 | [6](studies/WaterFootprints/README.zh-CN.md#r085) |
+| [康瑟尔布拉夫斯的 Google 取水与住宅用水](studies/CouncilBluffs/README.zh-CN.md) | Google 在 Council Bluffs 的取水量连续四年超过当地水司住宅计量用水。2022 至 2025 年分别为 1.21、1.22、1.36、1.67 倍。四年累计差额约 15.27 亿美制加仑。 | [3](studies/CouncilBluffs/README.zh-CN.md#r091) |
+| [两种核算方法下的购入电力排放](studies/ScopeCompare/README.zh-CN.md) | 按市场法，亚洲占微软全球范围二排放净增量的 74.17%。按地点法，北美占全球净增量的 54.87%。同一财年两套算法指向不同地区。 | [2](studies/ScopeCompare/README.zh-CN.md#r094) |
+| [Meta 各园区的用电、取水与排放](studies/MetaSites/README.zh-CN.md) | 2025 年 18 个可比具名地点的用电均上升。仅爱尔兰 Clonee 和丹麦 Odense 同时减少取水和地点法范围二排放。7 个美国地点三项均增加。 | [3](studies/MetaSites/README.zh-CN.md#r095) |
+| [Meta 重列数据后，排放趋势怎样变化？](studies/MetaRevisions/README.zh-CN.md) | Gemini 对照两版年报。Meta 2023 至 2024 年的市场法范围二排放，原报由 1,658 降至 1,358 吨，重列后由 5,912 升至 7,876 吨。原报下降 18.09%，重列后上升 33.22%。 | [2](studies/MetaRevisions/README.zh-CN.md#r099) |
+| [五版 Google 年报如何改写排放历史](studies/GoogleRevisions/README.zh-CN.md) | Gemini 汇集五版年报。按 2023 年版表内的 2019 和 2022 年总量直接比较，表面下降 18.71%。旧表跨年方法不同。2024 年版追溯调整后，同期变为增长 30.46%。 | [2](studies/GoogleRevisions/README.zh-CN.md#r101) |
+
+[按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
+
 ## 数据中心用电与企业排放
 
-**本仓库共 15 个专题** · 小时匹配率描述数据中心用电，范围二排放披露覆盖整个公司。
+小时匹配率描述数据中心用电，范围二排放披露覆盖整个公司。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |
@@ -17,7 +34,7 @@
 
 ![气候与能源](overview.zh-CN.svg)
 
-**15 个专题** · 可按主题阅读。多项碳核算研究使用同一份工作簿，结果相互关联。
+可按主题阅读。多项碳核算研究使用同一份工作簿，结果相互关联。
 
 ### 碳核算
 

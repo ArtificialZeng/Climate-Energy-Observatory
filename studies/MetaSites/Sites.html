@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>用电都在涨，哪些地方的取水和排放却在降？</title>
+<style>
+:root {
+  --paper: #f6f1e7;
+  --paper-elev: #fbf8f2;
+  --paper-sel: #efe8d8;
+  --ink: #1e1c19;
+  --ink-muted: #5c564d;
+  --rule: #d6cdbd;
+  --rule-strong: #2b2823;
+  --teal-ink: #0a5c54;
+  --teal-bg: #dff0ed;
+  --teal-bd: #86c0b8;
+  --teal-bar: #0f766e;
+  --orange-ink: #8f2d0c;
+  --orange-bg: #fbe7d6;
+  --orange-bd: #e3a57b;
+  --orange-bar: #c2410c;
+  --na-ink: #575249;
+  --na-bg: #eae3d5;
+  --na-bd: #c6bcaa;
+  --bar-24: #8d8476;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 14px 36px;
+}
+header {
+  border-top: 3px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 0 16px;
+  margin-bottom: 16px;
+}
+.kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.03em;
+  margin-bottom: 8px;
+}
+h1 {
+  margin: 0 0 12px;
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+  font-size: clamp(1.38rem, 4vw, 2rem);
+  line-height: 1.28;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.pill.down { color: var(--teal-ink); background: var(--teal-bg); border-color: var(--teal-bd); }
+.pill.up { color: var(--orange-ink); background: var(--orange-bg); border-color: var(--orange-bd); }
+.pill.na { color: var(--na-ink); background: var(--na-bg); border-color: var(--na-bd); }
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  background: var(--paper-elev);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+@media (min-width: 680px) {
+  .controls { grid-template-columns: 1.3fr 1.1fr 1.1fr; }
+  .ctrl-bar { grid-column: 1 / -1; }
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.field label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+input[type="search"], select, .btn {
+  min-height: 44px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid #b9ae9c;
+  border-radius: 4px;
+  touch-action: manipulation;
+}
+input[type="search"]:focus-visible, select:focus-visible, .btn:focus-visible, .th-btn:focus-visible, .loc-btn:focus-visible, .chk input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.ctrl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--rule);
+}
+.chk {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  user-select: none;
+}
+.chk input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ink);
+}
+.meta-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.status {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+.btn {
+  cursor: pointer;
+  background: var(--paper-elev);
+  font-weight: 600;
+  padding: 8px 14px;
+}
+.btn:hover { background: var(--paper-sel); }
+
+.table-wrap {
+  border-top: 2px solid var(--rule-strong);
+  border-bottom: 2px solid var(--rule-strong);
+  background: var(--paper-elev);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+col.c-loc { width: 42%; }
+col.c-ind { width: 19.33%; }
+@media (min-width: 640px) {
+  col.c-loc { width: 46%; }
+  col.c-ind { width: 18%; }
+}
+thead th {
+  border-bottom: 1px solid var(--rule-strong);
+  background: #efe9dc;
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+thead th:first-child { text-align: left; }
+.th-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 6px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  touch-action: manipulation;
+}
+thead th:first-child .th-btn {
+  align-items: flex-start;
+  padding-left: 10px;
+}
+.th-btn:hover { background: rgba(30, 28, 25, 0.05); }
+.th-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  line-height: 1.2;
+}
+.th-unit {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+.sort-mark {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+th[aria-sort="ascending"] .sort-mark,
+th[aria-sort="descending"] .sort-mark {
+  color: var(--ink);
+}
+
+tr.sum-row {
+  border-bottom: 1px solid var(--rule);
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+tr.sum-row:hover { background: #f3ede0; }
+tr.sum-row.is-sel {
+  background: var(--paper-sel);
+  border-bottom-color: transparent;
+}
+tr.sum-row td {
+  padding: 8px 4px;
+  vertical-align: middle;
+  text-align: center;
+}
+tr.sum-row td:first-child {
+  text-align: left;
+  padding: 0;
+}
+.loc-btn {
+  width: 100%;
+  min-height: 52px;
+  padding: 8px 6px 8px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  touch-action: manipulation;
+}
+.chev {
+  flex: 0 0 14px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+tr.sum-row.is-sel .chev { color: var(--ink); font-weight: 700; }
+.loc-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.loc-name {
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.3;
+  word-break: break-word;
+}
+.loc-sub {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+  line-height: 1.3;
+}
+.audit-flag {
+  display: inline-block;
+  margin-top: 1px;
+  font-size: 0.72rem;
+  color: var(--orange-ink);
+}
+
+tr.detail-row {
+  background: var(--paper-sel);
+  border-bottom: 1px solid var(--rule-strong);
+}
+tr.detail-row td {
+  padding: 2px 10px 14px;
+}
+.detail-box {
+  background: var(--paper-elev);
+  border: 1px solid #c9bfa9;
+  border-left: 3px solid var(--rule-strong);
+  border-radius: 4px;
+  padding: 12px;
+}
+.detail-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 14px;
+  padding-bottom: 9px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.82rem;
+}
+.detail-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  color: var(--ink-muted);
+}
+.detail-meta strong { color: var(--ink); }
+.metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 640px) {
+  .metrics { grid-template-columns: repeat(3, 1fr); }
+}
+.m-card {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 10px;
+}
+.m-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.m-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+.m-unit {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+.yr-row {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 0.82rem;
+}
+.yr-tag {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.yr-val-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.yr-num {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.yr-num .u {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-left: 4px;
+}
+.track {
+  height: 6px;
+  background: #e3dccd;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.track.missing {
+  background: repeating-linear-gradient(90deg, #dcd4c3 0 4px, transparent 4px 8px);
+}
+.bar {
+  height: 100%;
+  border-radius: 3px;
+}
+.bar.y24 { background: var(--bar-24); }
+.bar.up { background: var(--orange-bar); }
+.bar.down { background: var(--teal-bar); }
+.bar.na { background: var(--ink-muted); }
+
+.empty {
+  padding: 28px 14px;
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+}
+footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div class="kicker">
+      <span>Meta 数据中心　/　2024 至 2025 年</span>
+      <span>点选任一行查看两年度数值与单位</span>
+    </div>
+    <h1>用电都在涨，哪些地方的取水和排放却在降？</h1><p style="max-width:48em;line-height:1.6">18 处可比园区的用电量都增加了。只有爱尔兰的 Clonee 和丹麦的 Odense 同时降低了取水量和按所在地电网核算的范围二排放。</p>
+    <div class="legend" aria-label="方向图例">
+      <span>与上一年相比</span>
+      <span class="pill down">↓ 下降</span>
+      <span class="pill up">↑ 上升</span>
+      <span class="pill na">– 缺上年数据</span>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="搜索、筛选与排序">
+    <div class="field">
+      <label for="q">搜索地点、核对备注或趋势</label>
+      <input type="search" id="q" placeholder="如 Clonee、Ireland、TX、水降、Forth…" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="trendFilter">按趋势筛选</label>
+      <select id="trendFilter">
+        <option value="all">全部记录（20 处）</option>
+        <option value="both-down">电增 · 碳降 · 水降（2 处）</option>
+        <option value="carb-down">电增 · 碳降 · 水增（1 处）</option>
+        <option value="wat-down">电增 · 碳增 · 水降（8 处）</option>
+        <option value="all-up">三项全涨（7 处）</option>
+        <option value="na">2024 无数据不可算（2 处）</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="sortBy">排序方式</label>
+      <select id="sortBy">
+        <option value="loc-asc">地点名称（A → Z）</option>
+        <option value="loc-desc">地点名称（Z → A）</option>
+        <option value="carb-dir">地点法范围二（下降优先）</option>
+        <option value="wat-dir">取水（下降优先）</option>
+        <option value="elec-dir">用电（方向与 2025 规模）</option>
+        <option value="elec25-desc">2025 用电 MWh（高 → 低）</option>
+        <option value="elec24-desc">2024 用电 MWh（高 → 低）</option>
+        <option value="carb25-desc">2025 地点法 tCO2e（高 → 低）</option>
+        <option value="carb24-desc">2024 地点法 tCO2e（高 → 低）</option>
+        <option value="wat25-desc">2025 取水 百万加仑（高 → 低）</option>
+        <option value="wat24-desc">2024 取水 百万加仑（高 → 低）</option>
+      </select>
+    </div>
+    <div class="ctrl-bar">
+      <label class="chk">
+        <input type="checkbox" id="expandAll">
+        <span>展开所有结果</span>
+      </label>
+      <div class="meta-actions">
+        <span class="status" id="statusTxt" aria-live="polite"></span>
+        <button type="button" class="btn" id="resetBtn">重置（默认 Clonee）</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="table-wrap">
+    <table>
+      <colgroup>
+        <col class="c-loc">
+        <col class="c-ind">
+        <col class="c-ind">
+        <col class="c-ind">
+      </colgroup>
+      <thead>
+        <tr>
+          <th id="th-loc" aria-sort="ascending">
+            <button type="button" class="th-btn" data-col="loc">
+              <span class="th-top">地点 <span class="sort-mark" aria-hidden="true">↑</span></span>
+              <span class="th-unit">点选展开明细</span>
+            </button>
+          </th>
+          <th id="th-elec" aria-sort="none">
+            <button type="button" class="th-btn" data-col="elec">
+              <span class="th-top">用电 <span class="sort-mark" aria-hidden="true">↕</span></span>
+              <span class="th-unit">MWh</span>
+            </button>
+          </th>
+          <th id="th-carb" aria-sort="none">
+            <button type="button" class="th-btn" data-col="carb">
+              <span class="th-top">地点法范围二 <span class="sort-mark" aria-hidden="true">↕</span></span>
+              <span class="th-unit">tCO2e</span>
+            </button>
+          </th>
+          <th id="th-wat" aria-sort="none">
+            <button type="button" class="th-btn" data-col="wat">
+              <span class="th-top">取水 <span class="sort-mark" aria-hidden="true">↕</span></span>
+              <span class="th-unit">百万加仑</span>
+            </button>
+          </th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p style="margin:0">资料来自 Meta 2026 可持续发展报告第 72、74、75 页。18 处可比，Fort Worth 拼写已对齐，另两处缺上年数字。地点法按当地电网平均值核算，取水未扣除排水，均不能直接归因于 AI。数字由 Gemini 提交，未独立复算。</p>
+  </footer>
+</main>
+
+<script>
+(function () {
+  var RAW = [
+    ["Altoona (IA)","一致","1,585,392","2,124,570","666,434","837,244","64","54","电增 碳增 水降"],
+    ["Clonee (Ireland)","一致","1,076,961","1,182,516","312,427","286,642","151","144","电增 碳降 水降"],
+    ["DeKalb (IL)","一致","372,339","591,002","154,732","239,732","28","16","电增 碳增 水降"],
+    ["Eagle Mountain (UT)","一致","1,115,619","1,303,626","321,585","344,391","35","43","三项全涨"],
+    ["Forest City (NC)","一致","535,555","623,445","144,104","181,161","4","5","三项全涨"],
+    ["Fort Worth (TX)","p.72 作 Forth Worth (TX)","1,109,004","1,214,517","372,728","387,499","82","61","电增 碳增 水降（需对齐笔误）"],
+    ["Gallatin (TN)","一致","359,730","552,308","147,025","236,964","54","47","电增 碳增 水降"],
+    ["Henrico (VA)","一致","948,859","1,222,949","255,314","355,364","24","27","三项全涨"],
+    ["Huntsville (AL)","一致","865,803","1,147,715","353,862","492,419","55","93","三项全涨"],
+    ["Kansas City (MO)","一致","22,963","166,464","12,993","87,507","11","12","三项全涨"],
+    ["Kuna (ID)","一致（2024 为 –）","–","33,181","–","8,766","–","1","2024 无数据不可算"],
+    ["Los Lunas (NM)","一致","1,143,067","1,402,163","385,582","424,949","67","83","三项全涨"],
+    ["Luleå (Sweden)","一致","468,809","528,979","5,298","5,290","8","9","电增 碳降 水增"],
+    ["Mesa (AZ)","一致","24,657","304,213","8,317","92,197","15","81","三项全涨"],
+    ["New Albany (OH)","一致","521,217","626,717","216,600","254,220","23","13","电增 碳增 水降"],
+    ["Odense (Denmark)","一致","569,374","623,551","56,596","38,910","77","76","电增 碳降 水降"],
+    ["Prineville (OR)","一致","1,728,291","2,220,881","498,192","586,710","87","61","电增 碳增 水降"],
+    ["Sarpy (NE)","一致","1,258,239","1,674,620","528,913","659,929","38","36","电增 碳增 水降"],
+    ["Stanton Springs (GA)","一致","1,184,380","1,513,186","453,803","549,412","39","33","电增 碳增 水降"],
+    ["Temple (TX)","一致（2024 为 –）","–","20,982","–","6,694","–","0","2024 无数据不可算"]
+  ];
+
+  function num(s) {
+    return s === "–" ? null : Number(s.replace(/,/g, ""));
+  }
+  function dirOf(a, b) {
+    if (a === null || b === null) return "na";
+    return b < a ? "down" : "up";
+  }
+  function groupOf(t) {
+    if (t.indexOf("碳降 水降") > -1) return "both-down";
+    if (t.indexOf("碳降 水增") > -1) return "carb-down";
+    if (t.indexOf("碳增 水降") > -1) return "wat-down";
+    if (t.indexOf("三项全涨") > -1) return "all-up";
+    return "na";
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  var DATA = RAW.map(function (r, idx) {
+    var e24 = num(r[2]), e25 = num(r[3]);
+    var c24 = num(r[4]), c25 = num(r[5]);
+    var w24 = num(r[6]), w25 = num(r[7]);
+    return {
+      idx: idx,
+      loc: r[0],
+      audit: r[1],
+      e24s: r[2], e25s: r[3], e24: e24, e25: e25, eDir: dirOf(e24, e25),
+      c24s: r[4], c25s: r[5], c24: c24, c25: c25, cDir: dirOf(c24, c25),
+      w24s: r[6], w25s: r[7], w24: w24, w25: w25, wDir: dirOf(w24, w25),
+      trend: r[8],
+      grp: groupOf(r[8]),
+      hay: (r[0] + " " + r[1] + " " + r[8]).toLowerCase()
+    };
+  });
+
+  var DEFAULT_LOC = "Clonee (Ireland)";
+  var state = {
+    q: "",
+    filter: "all",
+    sort: "loc-asc",
+    selected: DEFAULT_LOC,
+    expandAll: false
+  };
+
+  var qEl = document.getElementById("q");
+  var filterEl = document.getElementById("trendFilter");
+  var sortEl = document.getElementById("sortBy");
+  var expandEl = document.getElementById("expandAll");
+  var resetBtn = document.getElementById("resetBtn");
+  var statusEl = document.getElementById("statusTxt");
+  var tbody = document.getElementById("tbody");
+
+  var DIR_RANK = { down: 0, up: 1, na: 2 };
+  var SHORT_WORD = { down: "↓ 降", up: "↑ 增", na: "– 缺" };
+  var LONG_WORD = { down: "↓ 下降", up: "↑ 上升", na: "– 缺上年" };
+
+  function cmpNumDesc(a, b) {
+    if (a === null && b === null) return 0;
+    if (a === null) return 1;
+    if (b === null) return -1;
+    return b - a;
+  }
+
+  function sortRows(list) {
+    var s = state.sort;
+    return list.slice().sort(function (a, b) {
+      if (s === "loc-asc") return a.loc.localeCompare(b.loc, "en");
+      if (s === "loc-desc") return b.loc.localeCompare(a.loc, "en");
+      if (s === "carb-dir") return (DIR_RANK[a.cDir] - DIR_RANK[b.cDir]) || cmpNumDesc(a.c25, b.c25) || (a.idx - b.idx);
+      if (s === "wat-dir") return (DIR_RANK[a.wDir] - DIR_RANK[b.wDir]) || cmpNumDesc(a.w25, b.w25) || (a.idx - b.idx);
+      if (s === "elec-dir") return (DIR_RANK[a.eDir] - DIR_RANK[b.eDir]) || cmpNumDesc(a.e25, b.e25) || (a.idx - b.idx);
+      if (s === "elec25-desc") return cmpNumDesc(a.e25, b.e25) || (a.idx - b.idx);
+      if (s === "elec24-desc") return cmpNumDesc(a.e24, b.e24) || (a.idx - b.idx);
+      if (s === "carb25-desc") return cmpNumDesc(a.c25, b.c25) || (a.idx - b.idx);
+      if (s === "carb24-desc") return cmpNumDesc(a.c24, b.c24) || (a.idx - b.idx);
+      if (s === "wat25-desc") return cmpNumDesc(a.w25, b.w25) || (a.idx - b.idx);
+      if (s === "wat24-desc") return cmpNumDesc(a.w24, b.w24) || (a.idx - b.idx);
+      return a.idx - b.idx;
+    });
+  }
+
+  function updateHeaders() {
+    var map = {
+      loc: document.getElementById("th-loc"),
+      elec: document.getElementById("th-elec"),
+      carb: document.getElementById("th-carb"),
+      wat: document.getElementById("th-wat")
+    };
+    Object.keys(map).forEach(function (k) {
+      map[k].setAttribute("aria-sort", "none");
+      map[k].querySelector(".sort-mark").textContent = "↕";
+    });
+    var s = state.sort;
+    if (s === "loc-asc") { map.loc.setAttribute("aria-sort", "ascending"); map.loc.querySelector(".sort-mark").textContent = "↑"; }
+    else if (s === "loc-desc") { map.loc.setAttribute("aria-sort", "descending"); map.loc.querySelector(".sort-mark").textContent = "↓"; }
+    else if (s.indexOf("elec") === 0) { map.elec.setAttribute("aria-sort", "descending"); map.elec.querySelector(".sort-mark").textContent = "↓"; }
+    else if (s.indexOf("carb") === 0) { map.carb.setAttribute("aria-sort", s === "carb-dir" ? "ascending" : "descending"); map.carb.querySelector(".sort-mark").textContent = s === "carb-dir" ? "↑" : "↓"; }
+    else if (s.indexOf("wat") === 0) { map.wat.setAttribute("aria-sort", s === "wat-dir" ? "ascending" : "descending"); map.wat.querySelector(".sort-mark").textContent = s === "wat-dir" ? "↑" : "↓"; }
+  }
+
+  function metricCard(title, unit, s24, s25, n24, n25, dir) {
+    var maxV = Math.max(n24 === null ? 0 : n24, n25 === null ? 0 : n25);
+    var w24 = (n24 === null || maxV === 0) ? 0 : Math.round((n24 / maxV) * 1000) / 10;
+    var w25 = (n25 === null || maxV === 0) ? 0 : Math.round((n25 / maxV) * 1000) / 10;
+    return (
+      '<div class="m-card">' +
+        '<div class="m-top">' +
+          '<div class="m-label">' + esc(title) + '<span class="m-unit">单位：' + esc(unit) + '</span></div>' +
+          '<span class="pill ' + dir + '">' + LONG_WORD[dir] + '</span>' +
+        '</div>' +
+        '<div class="yr-row">' +
+          '<span class="yr-tag">2024</span>' +
+          '<div class="yr-val-wrap">' +
+            '<div class="yr-num">' + esc(s24) + (s24 === "–" ? "" : '<span class="u">' + esc(unit) + '</span>') + '</div>' +
+            '<div class="track' + (n24 === null ? ' missing' : '') + '" aria-hidden="true">' +
+              (n24 === null ? '' : '<div class="bar y24" style="width:' + w24 + '%"></div>') +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="yr-row">' +
+          '<span class="yr-tag">2025</span>' +
+          '<div class="yr-val-wrap">' +
+            '<div class="yr-num">' + esc(s25) + '<span class="u">' + esc(unit) + '</span></div>' +
+            '<div class="track" aria-hidden="true">' +
+              '<div class="bar ' + dir + '" style="width:' + w25 + '%"></div>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function render() {
+    var kw = state.q.trim().toLowerCase();
+    var filtered = DATA.filter(function (d) {
+      if (state.filter !== "all" && d.grp !== state.filter) return false;
+      if (kw && d.hay.indexOf(kw) === -1) return false;
+      return true;
+    });
+    var rows = sortRows(filtered);
+    statusEl.textContent = "显示 " + rows.length + " / " + DATA.length + " 处";
+    updateHeaders();
+
+    if (!rows.length) {
+      tbody.innerHTML = '<tr><td colspan="4" class="empty">未找到匹配的园区记录，请调整搜索词或筛选条件。</td></tr>';
+      return;
+    }
+
+    var html = [];
+    rows.forEach(function (d) {
+      var open = state.expandAll || state.selected === d.loc;
+      var hasFlag = d.audit.indexOf("Forth") > -1;
+      html.push(
+        '<tr class="sum-row' + (open ? ' is-sel' : '') + '" data-loc="' + esc(d.loc) + '">' +
+          '<td>' +
+            '<button type="button" class="loc-btn" aria-expanded="' + (open ? 'true' : 'false') + '" data-loc="' + esc(d.loc) + '">' +
+              '<span class="chev" aria-hidden="true">' + (open ? '▾' : '▸') + '</span>' +
+              '<span class="loc-main">' +
+                '<span class="loc-name">' + esc(d.loc) + '</span>' +
+                '<span class="loc-sub">' + esc(d.trend) + '</span>' +
+                (hasFlag ? '<span class="audit-flag">跨表核对：' + esc(d.audit) + '</span>' : '') +
+              '</span>' +
+            '</button>' +
+          '</td>' +
+          '<td><span class="pill ' + d.eDir + '" title="用电：' + LONG_WORD[d.eDir] + '">' + SHORT_WORD[d.eDir] + '</span></td>' +
+          '<td><span class="pill ' + d.cDir + '" title="地点法范围二：' + LONG_WORD[d.cDir] + '">' + SHORT_WORD[d.cDir] + '</span></td>' +
+          '<td><span class="pill ' + d.wDir + '" title="取水：' + LONG_WORD[d.wDir] + '">' + SHORT_WORD[d.wDir] + '</span></td>' +
+        '</tr>'
+      );
+      if (open) {
+        html.push(
+          '<tr class="detail-row">' +
+            '<td colspan="4">' +
+              '<div class="detail-box">' +
+                '<div class="detail-head">' +
+                  '<span class="detail-title">' + esc(d.loc) + ' 两年度记录</span>' +
+                  '<div class="detail-meta">' +
+                    '<span>趋势　<strong>' + esc(d.trend) + '</strong></span>' +
+                    '<span>地点匹配　<strong>' + esc(d.audit) + '</strong></span>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="metrics">' +
+                  metricCard("用电", "MWh", d.e24s, d.e25s, d.e24, d.e25, d.eDir) +
+                  metricCard("地点法范围二", "tCO2e", d.c24s, d.c25s, d.c24, d.c25, d.cDir) +
+                  metricCard("取水", "百万加仑", d.w24s, d.w25s, d.w24, d.w25, d.wDir) +
+                '</div>' +
+              '</div>' +
+            '</td>' +
+          '</tr>'
+        );
+      }
+    });
+    tbody.innerHTML = html.join("");
+  }
+
+  tbody.addEventListener("click", function (e) {
+    var tr = e.target.closest("tr.sum-row");
+    if (!tr) return;
+    var loc = tr.getAttribute("data-loc");
+    if (state.expandAll) {
+      state.expandAll = false;
+      expandEl.checked = false;
+      state.selected = loc;
+    } else {
+      state.selected = state.selected === loc ? "" : loc;
+    }
+    render();
+  });
+
+  document.querySelector("thead").addEventListener("click", function (e) {
+    var btn = e.target.closest(".th-btn");
+    if (!btn) return;
+    var col = btn.getAttribute("data-col");
+    if (col === "loc") state.sort = state.sort === "loc-asc" ? "loc-desc" : "loc-asc";
+    else if (col === "elec") state.sort = state.sort === "elec25-desc" ? "elec-dir" : "elec25-desc";
+    else if (col === "carb") state.sort = state.sort === "carb-dir" ? "carb25-desc" : "carb-dir";
+    else if (col === "wat") state.sort = state.sort === "wat-dir" ? "wat25-desc" : "wat-dir";
+    sortEl.value = state.sort;
+    render();
+  });
+
+  qEl.addEventListener("input", function () { state.q = qEl.value; render(); });
+  filterEl.addEventListener("change", function () { state.filter = filterEl.value; render(); });
+  sortEl.addEventListener("change", function () { state.sort = sortEl.value; render(); });
+  expandEl.addEventListener("change", function () { state.expandAll = expandEl.checked; render(); });
+  resetBtn.addEventListener("click", function () {
+    state.q = "";
+    state.filter = "all";
+    state.sort = "loc-asc";
+    state.selected = DEFAULT_LOC;
+    state.expandAll = false;
+    qEl.value = "";
+    filterEl.value = "all";
+    sortEl.value = "loc-asc";
+    expandEl.checked = false;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

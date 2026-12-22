@@ -1,0 +1,5 @@
+year,source_pdf_page,unit_volume,pumpage_total,metered_total,commercial_industrial,residential,metered_share_of_pumpage_pct,ci_share_of_pumpage_pct,res_share_of_pumpage_pct,ci_share_of_metered_pct,res_share_of_metered_pct,sales_total_usd,sales_ci_usd,sales_res_usd,sales_ci_share_pct,sales_res_share_pct,peak_month_pumpage,peak_month_ci,peak_month_res
+2022,2022_AR_p19,1000_gallons,4625952,3921238,2898401,1022837,84.8,62.7,22.1,73.92,26.08,13980349,8188117,5792232,58.6,41.4,2022-08,2022-08,2022-08
+2023,2023_AR_p19,1000_gallons,4759636,4115456,3025591,1089865,86.5,63.6,22.9,73.52,26.48,15453249,9279391,6173858,60.0,40.0,2023-06,2023-06,2023-08
+2024,2024_AR_p19,1000_gallons,4694481,4112533,3074954,1037579,87.6,65.5,22.1,74.77,25.23,16309879,10069608,6240271,61.7,38.3,2024-07,2024-08,2024-10
+2025,2025_AR_p19,1000_gallons,5058019,4468370,3420649,1047721,88.3,67.6,20.7,76.55,23.45,18554453,11898428,6656025,64.1,35.9,2025-07,2025-10,2025-07
