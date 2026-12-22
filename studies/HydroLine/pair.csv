@@ -1,0 +1,157 @@
+release,market,july2024_hydro,feb2026_combined,difference
+old,Argentina,3361,2054,-1307
+old,Armenia,139,51,-88
+old,Australia,1264,8225,6961
+old,Austria,4671,1237,-3434
+old,Azerbaijan,282,100,-182
+old,Bangladesh,139,252,113
+old,Belarus,20,27,7
+old,Belgium,31,1875,1844
+old,Bolivia,211,41,-170
+old,Bosnia Herzegovina,271,48,-223
+old,Brazil,31610,14151,-17459
+old,Bulgaria,286,429,143
+old,Canada,28767,4819,-23948
+old,Chile,2540,2980,440
+old,China,167794,188939,21145
+old,Colombia,5477,546,-4931
+old,Costa Rica,802,202,-600
+old,Croatia,386,302,-84
+old,Czechia,101,221,120
+old,Denmark,2,2342,2340
+old,Dominican Republic,135,435,300
+old,Ecuador,2190,30,-2160
+old,Egypt,1736,1106,-630
+old,Estonia,0,143,143
+old,Finland,1221,1279,58
+old,France,5168,7717,2549
+old,Georgia,1514,58,-1456
+old,Germany,2234,18570,16336
+old,Greece,361,1772,1411
+old,Hungary,23,515,492
+old,Iceland,1115,1,-1114
+old,India,18886,26876,7990
+old,Iran,4251,299,-3952
+old,Ireland,10,1282,1272
+old,Italy,6172,5362,-810
+old,Japan,8488,8156,-332
+old,Kazakhstan,1075,720,-355
+old,Kenya,358,314,-44
+old,Kosovo,10,37,27
+old,Kyrgyzstan,1580,8,-1572
+old,Latvia,104,45,-59
+old,Lithuania,20,477,457
+old,Luxembourg,7,83,76
+old,Malaysia,2562,790,-1772
+old,Malta,0,23,23
+old,Mexico,2065,4104,2039
+old,Moldova,15,49,34
+old,Montenegro,72,32,-40
+old,Morocco,70,1117,1047
+old,New Zealand,1891,351,-1540
+old,Nigeria,598,360,-238
+old,North Macedonia,142,99,-43
+old,Norway,9977,1221,-8756
+old,Pakistan,5341,3815,-1526
+old,Peru,1960,430,-1530
+old,Poland,119,2532,2413
+old,Portugal,533,1972,1439
+old,Puerto Rico,3,132,129
+old,Romania,1102,850,-252
+old,Russia,17664,529,-17135
+old,Serbia,760,245,-515
+old,Slovakia,384,20,-364
+old,Slovenia,427,63,-364
+old,South Africa,67,2596,2529
+old,South Korea,637,3403,2766
+old,Spain,1836,8575,6739
+old,Sweden,4408,3188,-1220
+old,Switzerland,5950,391,-5559
+old,Taiwan (China),470,2311,1841
+old,Tajikistan,2251,3,-2248
+old,Thailand,411,1123,712
+old,The Philippines,758,1110,352
+old,Tunisia,2,107,105
+old,Türkiye,6277,6015,-262
+old,United Kingdom,288,10050,9762
+old,United States,20745,67446,46701
+old,Uruguay,748,347,-401
+old,Viet Nam,12267,3970,-8297
+new,Argentina,3361,2054,-1307
+new,Armenia,139,51,-88
+new,Australia,1264,8225,6961
+new,Austria,4671,1237,-3434
+new,Azerbaijan,282,100,-182
+new,Bangladesh,139,252,113
+new,Belarus,20,27,7
+new,Belgium,31,1875,1844
+new,Bolivia,211,41,-170
+new,Bosnia Herzegovina,271,48,-223
+new,Brazil,31610,14151,-17459
+new,Bulgaria,286,429,143
+new,Canada,28767,4819,-23948
+new,Chile,2539,2961,422
+new,China,167794,188808,21014
+new,Colombia,5477,546,-4931
+new,Costa Rica,802,202,-600
+new,Croatia,386,302,-84
+new,Czechia,101,221,120
+new,Denmark,2,2342,2340
+new,Dominican Republic,135,435,300
+new,Ecuador,2190,30,-2160
+new,Egypt,1736,1106,-630
+new,Estonia,0,143,143
+new,Finland,1221,1279,58
+new,France,5168,7717,2549
+new,Georgia,1514,58,-1456
+new,Germany,2234,18570,16336
+new,Greece,361,1772,1411
+new,Hungary,23,515,492
+new,Iceland,1115,1,-1114
+new,India,18886,26876,7990
+new,Iran,4251,299,-3952
+new,Ireland,10,1282,1272
+new,Italy,6172,5362,-810
+new,Japan,8488,8156,-332
+new,Kazakhstan,1075,720,-355
+new,Kenya,358,314,-44
+new,Kosovo,10,37,27
+new,Kyrgyzstan,1580,8,-1572
+new,Latvia,104,45,-59
+new,Lithuania,20,477,457
+new,Luxembourg,7,83,76
+new,Malaysia,2562,790,-1772
+new,Malta,0,23,23
+new,Mexico,2065,4104,2039
+new,Moldova,15,49,34
+new,Montenegro,72,32,-40
+new,Morocco,70,1117,1047
+new,New Zealand,1891,351,-1540
+new,Nigeria,598,360,-238
+new,North Macedonia,142,99,-43
+new,Norway,9977,1221,-8756
+new,Pakistan,5341,3815,-1526
+new,Peru,1960,430,-1530
+new,Poland,119,2532,2413
+new,Portugal,533,1972,1439
+new,Puerto Rico,3,132,129
+new,Romania,1102,850,-252
+new,Russia,17664,529,-17135
+new,Serbia,760,245,-515
+new,Slovakia,384,20,-364
+new,Slovenia,427,63,-364
+new,South Africa,67,2596,2529
+new,South Korea,637,3403,2766
+new,Spain,2174,9378,7204
+new,Sweden,4408,3188,-1220
+new,Switzerland,5950,391,-5559
+new,Taiwan (China),470,2311,1841
+new,Tajikistan,2251,3,-2248
+new,Thailand,411,1123,712
+new,The Philippines,758,1110,352
+new,Tunisia,2,107,105
+new,Türkiye,6277,6015,-262
+new,United Kingdom,288,10050,9762
+new,United States,20745,67446,46701
+new,Uruguay,748,347,-401
+new,Viet Nam,12267,3970,-8297

@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Following the carbon discrepancy · AI4Science</title>
+<style>
+:root{--ink:#182f3d;--light:#455b63;--sea:#006757;--rust:#a33c19;--tint:#e2f1ec;--line:#c7d2ce;--paper:#f7f6f1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}nav,main{width:min(1090px,92%);margin:auto}nav,.flex,.tools,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}nav{border-bottom:1px solid var(--line);padding:21px 0;font-weight:700;font-size:14px}a{color:var(--sea);text-underline-offset:4px}button,select{font:inherit;max-width:100%;background:#fff;color:var(--ink);padding:8px 13px;border:1px solid #aabcbd;border-radius:6px;cursor:pointer;font-size:15px}button:hover,button.on{background:#193949;color:white}button:focus-visible,select:focus-visible{outline:3px solid #dd681f;outline-offset:2px}header{padding:48px 0 10px}h1,h2,h3,p{margin:0}h1,h2{font:500 clamp(42px,6.6vw,76px)/1.05 Georgia,serif;letter-spacing:-.035em;max-width:960px;text-wrap:balance;margin:13px 0 24px}h2{font-size:clamp(31px,4.4vw,47px)}h3{font-size:23px;line-height:1.34}p{max-width:870px;margin:13px 0}header p{font-size:clamp(18px,2vw,22px)}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:750;color:var(--sea)}.intro{padding-bottom:12px}.sm,.caption{font-size:14px;color:var(--light)}.caption{line-height:1.5;max-width:910px}section{border-top:1px solid var(--line);padding:36px 0}.card{border:1px solid var(--line);background:#fffefa;border-radius:14px;padding:25px;margin:16px 0 22px}.line,.metrics,td,th,.num{font-variant-numeric:tabular-nums}.tools{justify-content:start;gap:8px}.tools label{display:grid;gap:4px;font-size:13px;color:var(--light);font-weight:600}.tools select{font-weight:500}#grid{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;margin:21px 0 14px}#grid button{padding:9px 0;font-size:14px;border-radius:4px;font-weight:650;letter-spacing:.015em}#grid .ok{background:var(--tint);color:#075c50;border-color:#c2e1d4}#grid .miss{background:#ffebde;color:var(--rust);border-color:#eed3bf}#grid button:hover,#grid button.chosen{outline:2px solid var(--ink);outline-offset:1px}#grid .chosen{background:#173843;color:#fff}.large{font-size:clamp(34px,5vw,57px);font-weight:650;line-height:1.2;letter-spacing:-.04em}.sea{color:var(--sea)}.rust{color:var(--rust)}.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin:22px 0}.metrics>div{padding:11px 0;border-top:1px solid #9cafad}.metrics b{display:block;font-size:clamp(18px,2.5vw,30px);line-height:1.3;margin:7px 0}.wide{max-width:100%}.scroll{overflow:auto;margin:15px 0}table{border-collapse:collapse;min-width:100%;white-space:nowrap;font-size:15px;text-align:right}td,th{border-bottom:1px solid #dce4e0;padding:10px}th{color:#455b63;font-size:13px}td:first-child,th:first-child{text-align:left;padding-left:2px}td:first-child{font-weight:600}.rowChart{display:grid;grid-template-columns:240px 1fr 60px;gap:19px;align-items:center;margin:14px 0;font-size:15px}.rowChart b{text-align:right}.rail{height:17px;background:#e2e8e5;border-left:1px solid #9db0ad}.rail div{height:100%;background:#077562}.note{background:#183c49;color:#fff;max-width:none;padding:24px 26px;border-radius:12px}.note p{margin:7px 0;max-width:950px}.note .eyebrow{color:#a6edda}.sep{height:1px;background:var(--line);margin:21px 0}.tip{margin:9px 0 0;padding:9px 0;border-bottom:1px solid var(--line)}footer{padding:0 0 65px;font-size:14px}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:14px}details{margin:16px 0}summary{cursor:pointer;font-weight:650}html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}html[lang=zh] h1,html[lang=zh] h2{line-height:1.25;letter-spacing:0;font-family:Georgia,"Songti SC",serif}html[lang=zh] p{line-height:1.8}
+@media(max-width:800px){#grid{grid-template-columns:repeat(9,1fr)}.rowChart{grid-template-columns:165px 1fr 45px;gap:12px}.card{padding:18px}.metrics{gap:11px}.metrics b{font-size:18px}}@media(max-width:600px){header{padding:27px 0 3px}nav{font-size:12px;padding:14px 0}section{padding:26px 0}#grid{grid-template-columns:repeat(7,1fr);gap:4px}#grid button{font-size:12px;padding:7px 0}.card{padding:14px}.tools label{width:100%}.metrics{display:block;margin:15px 0}.metrics>div{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:5px 0}.metrics b{font-size:19px}.rowChart{grid-template-columns:120px 1fr 43px;gap:7px;font-size:14px}.note{padding:16px}.caption,.sm{font-size:13px}td,th{padding:7px 6px}h3{font-size:21px}.tools button{font-size:14px;padding:6px 9px}}
+</style></head>
+<body><nav><div>AI4SCIENCE　/　<span lang="en">Carbon accounts</span><span lang="zh">碳排放核算</span></div><button id="lang">中文</button></nav>
+<main><header><div class="eyebrow">Global Carbon Budget　×　Energy Institute　 ·　 22 Dec 2026</div>
+<h1 lang="en">Tracing a carbon accounting gap through fuel use</h1><h1 lang="zh">用能源数据重算<br>碳账本里的差额</h1>
+<p lang="en">In 2023, two ways to calculate carbon trade differed by more than 2,000 tonnes of CO₂ in 67 economies. A reconstruction using fuel growth rates matches the next year’s discrepancy within 10 tonnes in 58 of them.</p>
+<p lang="zh">在 67 个经济体中，按两种方法计算的 2023 年隐含碳贸易净额相差超过 2,000 吨 CO₂。用燃料增长率重算次年差额，其中 58 个与原表相差不超过 10 吨。</p></header>
+<div class="card">
+<div class="flex"><div><div id="count" class="large num sea"></div><div class="sm" id="status"></div></div>
+<div class="tools"><label><span lang="en">Error tolerance in tonnes</span><span lang="zh">误差门槛（吨）</span><select id="tol"><option value="1">1</option><option value="10" selected>10</option><option value="100">100</option><option value="2000">2,000</option><option value="100000">100,000</option></select></label><label><span lang="en">Growth data</span><span lang="zh">增长率来源</span><select id="scope"></select></label></div></div>
+<div id="grid"></div>
+<div class="legend"><b class="sea" id="ok"></b><b class="rust" id="bad"></b><span class="sm" lang="en">Select a code to inspect its calculation.</span><span class="sm" lang="zh">选择代码，可查看下方的计算过程。</span></div>
+<div class="sep"></div><div class="flex"><h3 id="place"></h3><select id="country" aria-label="Economy / 经济体"></select></div>
+<div id="details" aria-live="polite"></div>
+<p class="caption" lang="en">The last column multiplies each 2023 term by its Energy Institute growth factor. Add the products to reconstruct the 2024 gap. The displayed terms are rounded. “Error” is absolute and expressed in tonnes. A close fit measures numerical agreement only. Some input values are rounded to the nearest tonne.</p>
+<p class="caption" lang="zh">把 2023 年各项差额乘以能源学会对应的年度增长倍数，再把结果相加，得到 2024 年重算值。中间值为展示而取整，误差为绝对值。接近程度只反映计算关系，不能代表真实排放测量的精度。部分输入值本身只保留到吨。</p>
+</div>
+<section><div class="eyebrow" lang="en">01 / What changes the result?</div><div class="eyebrow" lang="zh">01 / 哪些选择会改变结果</div>
+<h2 lang="en">Change the year and the close matches disappear.</h2><h2 lang="zh">替换增长率的年份，吻合数随之改变。</h2>
+<p lang="en">The chart keeps the selected fuel terms and swaps the annual growth factors, or simply carries forward the 2023 gap. At ten tonnes, all three controls produce zero matches. Change the tolerance or coverage above to test the result.</p>
+<p lang="zh">图中保留选好的燃料分项，替换增长倍数所属的年份，或直接沿用 2023 年差额。以 10 吨为门槛，三种对照都没有命中。可在上方调整门槛和样本。</p>
+<div class="card" id="controls"></div>
+<div class="note"><div class="eyebrow" lang="en">Important counterexample</div><div class="eyebrow" lang="zh">最重要的反例</div>
+<p lang="en">Bahrain misses by 3.02 million tonnes. Large positive and negative terms nearly cancel in 2023. Each changes at a different rate, making their sum unstable. This is one reason to show every failure.</p>
+<p lang="zh">巴林偏差达 302 万吨。2023 年拟合出的两个大数一正一负，相互抵消。次年它们按不同倍数增长，合计就产生了很大偏差。</p></div>
+<div id="misses" class="tools" style="margin-top:14px"></div>
+</section>
+<section>
+<div class="eyebrow" lang="en">02 / How to read the result</div><div class="eyebrow" lang="zh">02 / 怎样理解这个结果</div>
+<h2 lang="en">How many decimal places matter?</h2><h2 lang="zh">增长倍数保留几位小数？</h2>
+<p lang="en">Rounding only the annual energy multipliers changes the result. At six decimal places, 58 of 67 cases come within ten tonnes. At four places, 32 do. At two places, only four do. At full precision, 12 of 14 two-fuel cases with the same sign match, compared with 9 of 16 with opposite signs. The groups differ in other ways, so this comparison cannot establish a cause.</p><p lang="zh">只对年度能源增长倍数取整，结果就会变化。倍数保留六位小数时，67 个经济体中有 58 个在十吨内吻合。保留四位降至 32 个，两位只剩 4 个。按完整精度，双项同号组有 12/14 吻合，异号组有 9/16 吻合。两组还有其他差异，不能据此确定原因。</p>
+<h2 lang="en">A numerical link to energy growth, with limits.</h2><h2 lang="zh">数字可以复算，成因仍待确认。</h2>
+<p lang="en">In the Global Carbon Budget 2026 national fossil workbook, define net imports as consumption minus territorial emissions. The opposite of the transfer entry gives a second estimate. Their difference is the gap studied here. In 2024, Argentina, Jamaica, Malaysia and Oman have opposite signs under those two estimates.</p>
+<p lang="zh">在全球碳预算 2026 版国家化石排放工作簿中，以净进口为正值。先用消费排放减属地排放，再用转移量取负，两种估计相减就是这里的差额。2024 年阿根廷、牙买加、马来西亚和阿曼的两个估计方向相反。</p>
+<p lang="en">All four discrepancies match within ten tonnes. But the simple carry-forward also identifies the four sign conflicts when combined with 2024 consumption and territorial values. The improvement is in the size of the gap. This audit cannot tell which value is right or establish a compiler error.</p>
+<p lang="zh">四个案例的差额都能在 10 吨内重现。但只要已有 2024 年消费和属地值，直接沿用 2023 年差额也能定位四个方向冲突。改进体现在差额大小上。仅凭这些计算无法裁定哪种数值正确，也不能确定编制方出错。</p>
+<div class="tip"><b lang="en">Selection and replay</b><b lang="zh">选择和复算</b></div>
+<p lang="en">We used coal, oil and gas emissions from the 2026v11 fossil dataset and energy ratios from the 2026 Statistical Review of World Energy. We first assigned the whole 2022 gap to one fuel and checked whether rolling that component forward matched 2023 within ten tonnes. This worked for 37 economies.</p>
+<p lang="zh">输入来自 2026v11 化石排放数据中的煤、油、气分项，以及《世界能源统计年鉴》2026 版的能源增长倍数。先把 2022 年差额赋给一种燃料，依次尝试三种。对 37 个经济体，按单一燃料增长率推算的 2023 年差额已在 10 吨以内。</p>
+<p lang="en">For the remaining 30 economies we fitted two fuel terms to the 2022 and 2023 gaps, selecting the pair with the smallest total absolute adjustment in 2022. By construction, those two terms can reproduce the training values. The meaningful comparison is the following year. Of these 30, 21 match in 2024.</p>
+<p lang="zh">对其余 30 个经济体，使用两个燃料项拟合 2022、2023 年差额，在可行的组合中选 2022 年调整量绝对值之和最小的一组。两年拟合值天然可以吻合，真正拿来比较的是 2024 年。这 30 个里有 21 个达标。</p>
+<details><summary lang="en">Formula and example</summary><summary lang="zh">公式与例子</summary>
+<p lang="en">Let x be the 2022 offset allocated to a fuel. The 2023 term equals (2022 reported fuel emissions + x) × the 2023/2022 energy ratio − 2023 reported fuel emissions. For a pair, the two x values must sum to the 2022 gap and the two resulting terms to the 2023 gap. The 2024 calculation multiplies each 2023 term by that fuel’s 2024/2023 energy ratio.</p>
+<p lang="zh">设分给某燃料的 2022 年调整量为 x。2023 年分项差额等于（2022 年该燃料排放量 + x）乘能源年鉴该燃料 2023 与 2022 年的比值，再减去 2023 年该燃料排放量。双项时令两个 x 相加等于 2022 年总差额，两个分项差额相加等于 2023 年总差额。将各分项再乘 2024 与 2023 年之比，合计即 2024 年重算值。</p>
+<p lang="en">Malaysia’s gas term is approximately −12.57131 MtCO₂. Multiplying by 1.062564 gives about −13.35782 MtCO₂. With unrounded inputs, the difference from the workbook is 0.37 tonnes.</p><p lang="zh">例如马来西亚的天然气项约为 −12.57131 百万吨 CO₂，乘 1.062564 后约为 −13.35782 百万吨 CO₂。按未取整值计算，与工作簿差约 0.37 吨。</p></details>
+<details><summary lang="en">What was held fixed?</summary><summary lang="zh">如何防止提前使用答案</summary>
+<p lang="en">We inspected examples before defining the procedure. This is an exploratory reconstruction. The selection file stays byte-for-byte identical when the program runs without 2024 values. A second implementation reading the original Excel files selects the same fuel sets and the same 58 matches. Both use the same mapping. The annual energy series share upstream inputs with the carbon estimates.</p>
+<p lang="zh">制定规则前已经查看过若干案例，属于事后探索。把所有 2024 年数值移除后再选分项，得到的文件逐字节相同。另一套程序直接读取原始 Excel，分项组合和 58 个命中名单相同。两套程序共用地区映射，能源和碳排放数据也有共同上游来源。</p></details>
+<details><summary lang="en">Could a different economy give the same answer?</summary><summary lang="zh">换成其他经济体也能命中吗？</summary>
+<p lang="en">Yes. We replaced each economy’s growth factors with those assigned to each other economy, keeping the fitted terms fixed. Shared regional inputs create duplicates. After excluding same-area matches for each selected fuel and removing duplicate factor combinations within each target, 15 of 5,558 substitutions still matched at ten tonnes. These comparisons are dependent and were chosen after exploration.</p>
+<p lang="zh">可以。固定各项差额，把增长倍数逐一换成别的经济体对应值。由于部分地区共用增长率，我们要求每种燃料的来源地区都不同，并在每个目标内去掉重复的增长倍数组合。5,558 次替换中仍有 15 次在 10 吨以内。这些比较彼此相关，不能当作随机概率。</p></details>
+</section>
+<section><h3 lang="en">Evidence and limits</h3><h3 lang="zh">原始来源与局限</h3>
+<p lang="en">The evidence archive includes all 67 rows, both implementations, the tested procedure, sensitivity results and the nine misses. The region choices are analytical approximations. Only the compilers can confirm which baselines and growth inputs were actually used. The gaps are not extra global emissions.</p>
+<p lang="zh">配套证据包含全部 67 行、两套复算程序、检验规则、敏感性结果及 9 个反例。地区映射为研究者选择的近似口径。具体编制基数和增长率来源仍需编制方确认，无法将差额解读成额外的全球排放。</p></section>
+<footer class="tools"><a href="https://meta.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw">ICOS · GCB v0.1</a>　<a href="https://zenodo.org/records/23667912">Zenodo · 2026v11</a>　<a href="https://www.energyinst.org/statistical-review/resources-and-data-downloads">Energy Institute · 2026</a>　<a href="https://github.com/owid/etl/tree/master/snapshots/energy_institute/2026-06-30">OWID · snapshot</a></footer></main>
+<script>
+const rs=@@cases@@
+const el=id=>document.getElementById(id),set=(id,s)=>el(id).innerHTML=s,mode=el('scope'),country=el('country'),tol=el('tol')
+let zh=location.hash==='#zh',id='CHN'
+const t=(a,b)=>zh?b:a,nums=(v,d=3)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}).replace('-','−')
+const cn={ALB:'阿尔巴尼亚',ARE:'阿联酋',ARG:'阿根廷',ARM:'亚美尼亚',BEN:'贝宁',BFA:'布基纳法索',BGD:'孟加拉国',BHR:'巴林',BOL:'玻利维亚',BRN:'文莱',BWA:'博茨瓦纳',CHL:'智利',CHN:'中国',CIV:'科特迪瓦',CMR:'喀麦隆',COL:'哥伦比亚',CRI:'哥斯达黎加',DOM:'多米尼加共和国',ECU:'厄瓜多尔',EGY:'埃及',GEO:'格鲁吉亚',GHA:'加纳',GTM:'危地马拉',HKG:'中国香港',HND:'洪都拉斯',IDN:'印度尼西亚',IRN:'伊朗',ISR:'以色列',JAM:'牙买加',JOR:'约旦',KEN:'肯尼亚',KGZ:'吉尔吉斯斯坦',KHM:'柬埔寨',KWT:'科威特',LKA:'斯里兰卡',MAR:'摩洛哥',MDG:'马达加斯加',MEX:'墨西哥',MNG:'蒙古',MUS:'毛里求斯',MWI:'马拉维',MYS:'马来西亚',NGA:'尼日利亚',NIC:'尼加拉瓜',NPL:'尼泊尔',OMN:'阿曼',PAK:'巴基斯坦',PAN:'巴拿马',PER:'秘鲁',PHL:'菲律宾',PRY:'巴拉圭',QAT:'卡塔尔',RWA:'卢旺达',SEN:'塞内加尔',SLV:'萨尔瓦多',TGO:'多哥',TJK:'塔吉克斯坦',TTO:'特立尼达和多巴哥',TUN:'突尼斯',TZA:'坦桑尼亚',UGA:'乌干达',URY:'乌拉圭',VEN:'委内瑞拉',VNM:'越南',ZAF:'南非',ZMB:'赞比亚',ZWE:'津巴布韦'}
+const label=r=>r[0]+' · '+t(r[1],cn[r[0]]||r[1])
+function view(){
+ const arr=rs.filter(r=>mode.value==='all'||r[2]===mode.value),v=+tol.value,pass=r=>r[6]<=v,win=arr.filter(pass).length
+ if(!arr.some(r=>r[0]===id))id=arr[0][0]
+ el('count').textContent=win+' / '+arr.length
+ el('status').textContent=t('Matches within '+nums(v,0)+' tonnes of CO₂','误差在 '+nums(v,0)+' 吨 CO₂ 内')
+ el('ok').textContent=t('Within limit','达标')+'　'+win
+ el('bad').textContent=t('Above limit','未达标')+'　'+(arr.length-win)
+ country.replaceChildren(...arr.map(r=>new Option(label(r),r[0])));country.value=id
+ set('grid',arr.map(r=>'<button class="'+(pass(r)?'ok':'miss')+(r[0]===id?' chosen':'')+'" data-id="'+r[0]+'" title="'+label(r)+'" aria-label="'+label(r)+' '+t('error','误差')+' '+nums(r[6],2)+' t" aria-pressed="'+(r[0]===id)+'">'+r[0]+'</button>').join(''))
+ const a=arr.find(r=>r[0]===id)
+ el('place').textContent=label(a)
+ const card=(label,n,col='')=>'<div><span class="sm">'+label+'</span><b class="'+col+'">'+n+'</b></div>'
+ let html='<div class="metrics">'+card(t('2024 gap · MtCO₂','原表差额 · 百万吨'),nums(a[4],7))+card(t('Reconstruction · MtCO₂','重算差额 · 百万吨'),nums(a[5],7))+card(t('Absolute error · tCO₂','绝对误差 · 吨'),nums(a[6],3),pass(a)?'sea':'rust')+'</div>'
+ let h=t(['Fuel','2023 term · Mt','Growth factor','2024 term · Mt'],['燃料','2023 项 · 百万吨','增长倍数','2024 项 · 百万吨'])
+ html+='<div class="scroll"><table><thead><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'
+ for(let [f,k,n,z,x,g]of a[10])html+='<tr><td>'+t(f,({Coal:'煤',Oil:'油',Gas:'天然气'})[f])+'</td><td>'+nums(x,6)+'</td><td>× '+nums(g,8)+'</td><td>'+nums(x*g,6)+'</td></tr>'
+ html+='</tbody></table></div><div class="sm">'+(a[2]==='national'?t('National inputs','本国或本地数据'):t('Regional proxy','地区近似值'))+'　·　'+a[10].map(([f,k,n,z])=>n+' / '+f+' Consumption - EJ / '+z).join('　·　')+'</div>'
+ set('details',html)
+ set('controls',t(['2024 growth','No change','2023 growth','2022 growth'],['2024 年增长率','沿用上年差额','2023 年增长率','2022 年增长率']).map((s,i)=>{const n=arr.filter(r=>r[6+i]<=v).length;return '<div class="rowChart"><span>'+s+'</span><div class="rail"><div style="width:'+n*100/arr.length+'%"></div></div><b>'+n+' / '+arr.length+'</b></div>'}).join('')+'<div class="sm">'+el('status').textContent+' · '+mode.selectedOptions[0].text+'</div>')
+ set('misses','<span class="sm">'+t('Inspect the nine original misses','查看原始门槛下的九个反例')+'</span>'+rs.filter(r=>r[6]>10).sort((a,b)=>b[6]-a[6]).map(r=>'<button data-id="'+r[0]+'">'+r[0]+'</button>').join(''))
+}
+function draw(){
+ document.documentElement.lang=zh?'zh':'en';el('lang').textContent=t('中文','English')
+ let v=mode.value||'all';mode.replaceChildren(...[new Option(t('All economies','全部经济体'),'all'),new Option(t('National only','仅本国或本地'),'national'),new Option(t('Regional proxy','含地区近似值'),'proxy')]);mode.value=v;view()
+}
+el('grid').onclick=e=>{if(e.target.dataset.id){id=e.target.dataset.id;view();el('grid').querySelector('.chosen').focus({preventScroll:true})}}
+el('misses').onclick=e=>{if(e.target.dataset.id){id=e.target.dataset.id;mode.value='all';tol.value='10';view();el('place').scrollIntoView({block:'center'})}}
+mode.onchange=tol.onchange=view;country.onchange=()=>{id=country.value;view()};el('lang').onclick=()=>location.hash=zh?'en':'zh';window.onhashchange=()=>{zh=location.hash==='#zh';draw()};draw()
+</script></body></html>

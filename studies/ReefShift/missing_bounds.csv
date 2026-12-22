@@ -1,0 +1,13 @@
+sample,metric,both_observed,both_ceiling,either_observed,either_ceiling
+reference,8,47,47,1310,1310
+reference,10,0,0,402,402
+reference,top10,0,0,465,465
+touching,8,120,120,2216,2216
+touching,10,2,2,742,742
+touching,top10,2,2,814,814
+center,8,20,20,400,400
+center,10,0,0,98,98
+center,top10,4,4,170,170
+inside_reference,8,43,43,1218,1218
+inside_reference,10,0,0,365,365
+inside_reference,top10,0,0,444,444

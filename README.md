@@ -1,4 +1,4 @@
-# Climate and energy
+# Climate, oceans and energy
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
@@ -8,13 +8,38 @@ Compare revised electricity data, repeated satellite detections and two temperat
 
 ![Climate and energy](overview.svg)
 
-## Explore the results
+**13 studies** · Start with a topic. Several carbon studies examine the same workbook. Their results are related.
+
+### Carbon accounting
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
-| [Two ways to read a methane alert](studies/MethaneSignals/README.md) | The gap by recorded reply was 38.6 percentage points for “Potentially ceased” and 1.8 for a recorded frequency of zero. Neither measures the effect of a reply. | [Counts](studies/MethaneSignals/cells.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneSignals/MethaneSignals.html) |
+| [Conflicting balances](studies/BalanceCheck/README.md) | Two ways of reading one 2026 workbook give opposite trade directions for **seven economy-year pairs** in 2023–24. | [Data](studies/BalanceCheck/opposite.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/BalanceCheck/BalanceCheck.html) |
+| [Sign checks](studies/OriginTest/README.md) | An exploratory fuel adjustment identified all **seven conflicts in 240 comparisons**. The rule was developed after inspecting those outcomes. | [Data](studies/OriginTest/direction.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/OriginTest/OriginTest.html) |
+| [Fuel reconstruction](studies/FuelTrace/README.md) | A reconstruction using energy growth came within ten tonnes of the 2024 CO₂ discrepancy in **58 of 67** selected economies. All nine misses are shown. | [Data](studies/FuelTrace/replay.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/FuelTrace/FuelTrace.html) |
+| [Carbon revisions](studies/CarbonRevisions/README.md) | Between the 2024 and 2026 archives, **312 of 3,828** estimates of net CO₂ embodied in trade changed sign across 62 economies. | [Data](studies/CarbonRevisions/revisions.csv) |
+
+### Electricity and methane
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Wind, solar and hydro](studies/HydroLine/README.md) | From November 2025 through October 2026, daily mean wind and solar generation in **all 12 months** exceeded hydro’s highest monthly daily mean since January 2019 in Ember’s world series. | [Data](studies/HydroLine/months.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HydroLine/HydroLine.html) |
 | [Wind, solar and the 100% line](studies/PowerShift/README.md) | The estimate of how much 2025 global electricity demand growth was covered by wind and solar growth moved from 98.99% to 100.29% across releases. | [Data](studies/PowerShift/bridge.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/PowerShift/PowerShift.html) |
+| [Two ways to read a methane alert](studies/MethaneSignals/README.md) | The gap by recorded reply was 38.6 percentage points for “Potentially ceased” and 1.8 for a recorded frequency of zero. Neither measures the effect of a reply. | [Counts](studies/MethaneSignals/cells.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneSignals/MethaneSignals.html) |
 | [When satellite detections recur](studies/MethaneReturn/README.md) | Of 50 sources in the high-frequency 2025 group, 40 were observed again in the 2026 follow-up. With a Sentinel-2 baseline and other instruments at follow-up the count was 29 of 36. | [Data](studies/MethaneReturn/standardization.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneReturn/MethaneReturn.html) |
+
+### Ocean temperatures, reefs and tides
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Ocean warmth](studies/OceanSeasons/README.md) | The larger area of year-round tropical warmth shifted from **2023–24 to 2015–16** when the test used a local warm-season threshold instead of monthly norms. | [Data](studies/OceanSeasons/display.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/OceanSeasons/OceanSeasons.html) |
+| [Reef heat stress](studies/ReefShift/README.md) | Among 1,310 Great Barrier Reef cells reaching 8 °C-weeks in either season, only **47** reached it in both 2023–24 and 2024–25. | [Data](studies/ReefShift/pairs.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/ReefShift/ReefShift.html) |
+| [Port sea levels](studies/TideCalendar/README.md) | At two Hokkaido gauges, **384 consecutive months** exceeded the highest available mean for the same calendar month in 1961–90. These are local relative levels. | [Data](studies/TideCalendar/months.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/TideCalendar/TideCalendar.html) |
+
+### Sea ice and heat
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
 | [Four low sea-ice years depend on the end month](studies/IceWindows/README.md) | With November as the end month, the four latest 12-month periods ranked lowest for both combined sea-ice extent and area. None of the other ten tested end months gave that result. | [Data](studies/IceWindows/monthly_ranks.csv) |
 | [One year versus two decades of extreme heat](studies/HeatCheck/README.md) | No qualifying station passed both tests. Of 705 candidates, 121 met the completeness criteria. None had at least 20 days with a minimum of 25°C in one recent year and more than the entire historical baseline. | [Data](studies/HeatCheck/sites.csv) |
 

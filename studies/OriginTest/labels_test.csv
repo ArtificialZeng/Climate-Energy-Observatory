@@ -1,0 +1,11 @@
+year,label,tp,fp,fn,tn
+2023,UN energy,66,3,1,50
+2023,CDIAC2025,58,7,9,46
+2023,broad,67,7,0,46
+2023,NGHGI,0,34,67,19
+2023,Energy Institute and UN energy,66,3,1,50
+2024,UN energy,66,3,1,50
+2024,CDIAC2025,58,7,9,46
+2024,broad,67,7,0,46
+2024,NGHGI,0,34,67,19
+2024,Energy Institute and UN energy,66,3,1,50

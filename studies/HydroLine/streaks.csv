@@ -1,0 +1,13 @@
+release,metric,rule,start,consecutive,all_passes
+old,total,same_month,2024-09,26,37
+old,total,entire_series,2025-11,12,18
+old,daily,same_month,2024-09,26,37
+old,daily,entire_series,2025-11,12,19
+old,share,same_month,2024-09,26,37
+old,share,entire_series,2026-02,9,14
+new,total,same_month,2024-09,26,37
+new,total,entire_series,2025-11,12,18
+new,daily,same_month,2024-09,26,37
+new,daily,entire_series,2025-11,12,19
+new,share,same_month,2024-09,26,37
+new,share,entire_series,2026-02,9,14

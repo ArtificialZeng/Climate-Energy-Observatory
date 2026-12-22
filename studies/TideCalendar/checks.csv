@@ -1,0 +1,17 @@
+code,baseline,rule,nold,months,passed,margin_mm,longest,tail
+KR,anchor,calendar,357,384,384,18,384,384
+KR,anchor,absolute,357,384,331,-81,46,31
+KR,anchor,zero_gaps,357,372,372,18,158,1
+KR,anchor,plus20,357,384,383,-2,363,363
+KR,anchor,plus50,357,384,376,-32,258,44
+KR,anchor,plus100,357,384,309,-82,38,25
+KR,post_move,calendar,159,384,384,18,384,384
+KR,earlier_history,calendar,503,384,384,18,384,384
+HN,anchor,calendar,352,384,384,12,384,384
+HN,anchor,absolute,352,384,360,-60,199,199
+HN,anchor,zero_gaps,352,363,363,12,37,13
+HN,anchor,plus20,352,384,383,-8,359,359
+HN,anchor,plus50,352,384,381,-38,238,238
+HN,anchor,plus100,352,384,366,-88,214,214
+HN,post_move,calendar,162,384,384,88,384,384
+HN,earlier_history,calendar,430,384,384,12,384,384
