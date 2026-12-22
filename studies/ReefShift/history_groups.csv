@@ -1,0 +1,13 @@
+earlier_rule,earlier_threshold,later_threshold,eligible,crossed,first_2024,first_2025,first_2026
+below,4,8,276,76,76,0,0
+below,4,12,276,0,0,0,0
+reached,4,8,2041,1234,755,479,0
+reached,4,12,2041,115,58,57,0
+below,6,8,613,205,192,13,0
+below,6,12,613,0,0,0,0
+reached,6,8,1704,1105,639,466,0
+reached,6,12,1704,115,58,57,0
+below,8,8,1107,450,401,49,0
+below,8,12,1107,0,0,0,0
+reached,8,8,1210,860,430,430,0
+reached,8,12,1210,115,58,57,0

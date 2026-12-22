@@ -1,4 +1,4 @@
-# 气候与能源
+# 气候、海洋与能源
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
@@ -8,13 +8,38 @@
 
 ![气候与能源](overview.zh-CN.svg)
 
-## 研究结果
+**13 个专题** · 可按主题阅读。多项碳核算研究使用同一份工作簿，结果相互关联。
+
+### 碳核算
 
 | 专题 | 主要发现 | 证据 |
 | --- | --- | --- |
-| [甲烷预警的两个指标](studies/MethaneSignals/README.zh-CN.md) | 有无反馈两组的“可能已停止”占比相差 38.6 个百分点，检出频率记为零的比例相差 1.8 个百分点。无法据此判定反馈的效果。 | [计数](studies/MethaneSignals/cells.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneSignals/MethaneSignals.html) |
+| [同版碳收支](studies/BalanceCheck/README.zh-CN.md) | 按两种方式读取同一份 2026 年工作簿，2023 至 2024 年有 **7 个经济体与年份组合**得出相反方向。 | [数据](studies/BalanceCheck/opposite.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/BalanceCheck/BalanceCheck.html) |
+| [方向复核](studies/OriginTest/README.zh-CN.md) | 在 240 次比较中，燃料调整法识别出全部 **7 次方向冲突**。规则是在查看结果后设计的，仍待独立数据检验。 | [数据](studies/OriginTest/direction.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/OriginTest/OriginTest.html) |
+| [燃料用量复算](studies/FuelTrace/README.zh-CN.md) | 按能源增速重建 2024 年碳账差额，67 个入选经济体中 **58 个**误差不超过 10 吨二氧化碳，同时列出全部 9 个偏差较大的结果。 | [数据](studies/FuelTrace/replay.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/FuelTrace/FuelTrace.html) |
+| [隐含碳修订](studies/CarbonRevisions/README.zh-CN.md) | 对齐 2024 与 2026 版档案后，3,828 条贸易隐含碳净额估计中有 **312 条**改变方向，涉及 62 个经济体。 | [数据](studies/CarbonRevisions/revisions.csv) |
+
+### 电力与甲烷
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [风光与水电](studies/HydroLine/README.zh-CN.md) | Ember 全球序列中，2025 年 11 月至 2026 年 10 月，风光合计日均发电量**连续 12 个月**超过 2019 年 1 月以来水电最高月的日均值。 | [数据](studies/HydroLine/months.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HydroLine/HydroLine.html) |
 | [风光发电增量跨过 100% 的结论有多稳](studies/PowerShift/README.zh-CN.md) | 两次发布中，2025 年全球风光发电增量与需求增量之比从 98.99% 变为 100.29%。 | [数据](studies/PowerShift/bridge.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/PowerShift/PowerShift.html) |
+| [甲烷预警的两个指标](studies/MethaneSignals/README.zh-CN.md) | 有无反馈两组的“可能已停止”占比相差 38.6 个百分点，检出频率记为零的比例相差 1.8 个百分点。无法据此判定反馈的效果。 | [计数](studies/MethaneSignals/cells.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneSignals/MethaneSignals.html) |
 | [卫星何时会再看到同一甲烷来源](studies/MethaneReturn/README.zh-CN.md) | 2025 年高频组的 50 个来源中，40 个在次年观察期再次出现。只用 Sentinel-2 选点，再用其他平台复核，有 36 个中的 29 个再次出现。 | [数据](studies/MethaneReturn/standardization.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/MethaneReturn/MethaneReturn.html) |
+
+### 海温、珊瑚礁与潮位
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [海温比较](studies/OceanSeasons/README.zh-CN.md) | 从逐月常值换为当地暖季门槛后，全年持续偏暖的热带海域面积较大的一期从 **2023–24 年变为 2015–16 年**。 | [数据](studies/OceanSeasons/display.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/OceanSeasons/OceanSeasons.html) |
+| [珊瑚礁热压力](studies/ReefShift/README.zh-CN.md) | 大堡礁有 1,310 个网格在两个季节中至少一次达到 8 °C·周，只有 **47 个**在 2023–24 和 2024–25 两季都达标。 | [数据](studies/ReefShift/pairs.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/ReefShift/ReefShift.html) |
+| [港口潮位](studies/TideCalendar/README.zh-CN.md) | 北海道两处验潮站**连续 384 个月**的平均潮位均超过本站 1961 至 1990 年可用记录中的同月最高均值。这里比较当地相对海平面。 | [数据](studies/TideCalendar/months.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/TideCalendar/TideCalendar.html) |
+
+### 海冰与高温
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
 | [四个近期海冰低值为何取决于截止月份](studies/IceWindows/README.zh-CN.md) | 若以 11 月截止，最近四个十二个月窗口在两极合计海冰范围和面积上均为最低四期。其余十个可检验截止月均未复现。 | [数据](studies/IceWindows/monthly_ranks.csv) |
 | [一年里的高温天数会超过过去二十年之和吗](studies/HeatCheck/README.zh-CN.md) | 705 个候选站中只有 121 个满足完整性要求，没有一个同时达到两项门槛。近年某一年日最低温达 25°C 的天数须至少 20 天，且超过基准期合计。 | [数据](studies/HeatCheck/sites.csv) |
 

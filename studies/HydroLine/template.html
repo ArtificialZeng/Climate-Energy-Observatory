@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>High water • Wind, solar and hydro</title>
+<style>
+:root{--ink:#132a36;--soft:#48606b;--bg:#f6f5ef;--a:#017268;--b:#e6a635;--h:#6346b4;--line:#cfdbdc;--dark:#0c2937}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1088px;margin:auto;width:92%}header,.top,.row,.key,.buttons,.switch{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+header{border-bottom:1px solid #b5c5c4;padding:18px 0}header strong,.label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}header strong{display:flex;align-items:center;gap:10px}.logo{width:19px;height:19px;display:inline-block;transform:rotate(45deg);background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%);border-radius:0 50% 50%}
+h1{font:normal clamp(37px,5.7vw,67px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:25px 0 16px;max-width:1000px;text-wrap:balance}
+.zh{line-height:1.7}h1.zh{font:700 clamp(29px,4.8vw,48px)/1.34 system-ui;letter-spacing:0}h2{font-size:clamp(21px,3vw,30px);line-height:1.23;margin:10px 0 16px;letter-spacing:-.025em;text-wrap:balance}
+p{margin:10px 0 14px}.lead{max-width:980px;font-size:clamp(16px,2.2vw,20px)}.note,.key,.caption,footer,summary{font-size:14px;color:var(--soft)}.note{max-width:970px}
+section{border:1px solid var(--line);padding:clamp(13px,2.7vw,30px);border-radius:14px;margin:24px 0;background:white}
+.label,a{color:var(--a)}a{text-underline-offset:3px}button,select{cursor:pointer;background:white;padding:9px 13px;border:1px solid #9eadb2;border-radius:7px;font:inherit;color:var(--ink);font-size:14px;min-height:41px}
+button:hover,select:hover{background:#ecf3f0}button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--b)}
+.buttons,.key{gap:6px;justify-content:flex-start}.buttons button{font-weight:600}.key{gap:8px 20px}.key i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px;border-radius:2px}.key b{color:var(--ink)}
+.numbers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin:24px 0 16px}
+.fig{border-top:3px solid var(--a);padding-top:9px}.fig:nth-child(2){border-color:var(--h)}.fig:last-child{border-color:#9aabaf}
+.fig strong{display:block;color:var(--a);font-size:clamp(27px,4.2vw,48px);letter-spacing:-.035em;line-height:1.28}.fig:nth-child(2) strong{color:var(--h)}.fig:last-child strong{color:var(--ink)}.fig span{display:block;font-size:14px;line-height:1.4;color:var(--soft)}
+svg{width:100%;display:block;overflow:visible}svg text{font-family:inherit;fill:var(--soft);font-size:12px}
+#headline{padding:12px 15px;background:#eaf4ef;border-left:3px solid var(--a);margin-top:12px}
+#trace{margin-top:12px}.period{font-weight:650;color:var(--a)}
+input{width:100%;accent-color:var(--a);margin:4px 0}hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:30px}.caption{margin:8px 0}.counter{font-weight:700;font-size:18px;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:right;padding:9px 8px;border-bottom:1px solid var(--line);line-height:1.4}tr th:first-child,tr td:first-child{text-align:left;padding-left:0}
+summary{font-weight:bold;cursor:pointer}details{margin:15px 0}footer{padding-bottom:42px}.pill{display:inline-block;padding:3px 8px;color:var(--a);border:1px solid var(--line);border-radius:8px}
+html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
+@media(max-width:690px){.columns{display:block}.numbers{gap:10px;grid-template-columns:repeat(2,1fr)}.fig:last-child{grid-column:span 2;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.fig strong{font-size:28px}.fig span,.key,.note,.caption{font-size:13px}.fig:last-child span{max-width:112px}header strong,.label{font-size:11px;letter-spacing:1px}button,select{font-size:13px;padding:8px 9px}section{margin:18px 0}.buttons{gap:4px}td,th{font-size:13px;padding:9px 3px}.key{gap:4px 10px}.logo{width:15px;height:15px}#lang{min-height:36px}.fig:last-child span:last-child{display:none}.top select{width:100%}}
+@media(max-width:380px){.fig strong{font-size:25px}.buttons button{font-size:12px;padding:7px}.fig span{font-size:12px}header strong{letter-spacing:.4px}}
+</style></head>
+<body><main>
+<header><strong><i class="logo"></i><span class="en">Power • World series</span><span class="zh">电力研究 · 全球月表</span></strong><button id="lang">简体中文</button></header>
+<h1 class="en">A year of wind and solar above hydropower’s best month</h1>
+<h1 class="zh">全球风光发电连续一年，每月日均值都高于水电最高月</h1>
+<p class="lead en">From November 2025 through October 2026, even the weakest month of wind and solar combined averaged more electricity per day than the strongest hydro month in Ember’s global monthly series. The series starts in January 2019.</p>
+<p class="lead zh">2025 年 11 月至 2026 年 10 月，按每个月的实际天数折算，全球风电和太阳能合计最少的一个月，日均发电量仍超过 Ember 全球月表中水电最强的月份。该序列始于 2019 年 1 月。</p>
+<p class="note en">These are monthly estimates. Individual days and hours can differ. The result depends on using energy per day, monthly totals or shares. Switch views to see exactly where it holds.</p>
+<p class="note zh">月表包含估计值，不能推断每天或每小时的出力。按日均发电量、整月电量或发电占比比较，答案会变。可切换下方口径核对。</p>
+<section id="compare">
+<div class="top"><div class="buttons"><button data-v="daily" aria-pressed="true">Daily average</button><button data-v="total" aria-pressed="false">Total</button><button data-v="share" aria-pressed="false">Share</button></div>
+<select id="version" aria-label="File version / 数据版本"><option value="new">21 Dec 2026</option><option value="old">1 Dec 2026</option></select></div>
+<div class="numbers" id="stats" aria-live="polite"></div>
+<div class="key"><span><i style="background:var(--a)"></i><span class="en">Wind + solar</span><span class="zh">风电与太阳能</span></span><span><i style="background:var(--h)"></i><span class="en">Hydro</span><span class="zh">水电</span></span><b id="units"></b></div>
+<svg id="trace" role="img"></svg>
+<div class="row caption"><span class="en">Move the 12-month window</span><span class="zh">移动全年窗口</span><strong id="dates" class="period"></strong></div>
+<input type="range" id="window" min="11" max="93" value="93" aria-label="End month / 结束月">
+<div class="row caption"><span>2019-12</span><button id="reset">Latest year</button><span>2026-10</span></div>
+<div id="headline"></div><p id="context" class="caption"></p>
+</section>
+<section>
+<div class="label"><span class="en">Timing experiment • fixed year ending October 2026</span><span class="zh">月份重排实验 · 固定截至 2026 年 10 月的一年</span></div>
+<h2 class="en">Wind peaked in the month solar was weakest</h2><h2 class="zh">太阳能最低的那个月，恰好是风电最高月</h2>
+<p class="en">In December 2025, solar reached its lowest daily average of the twelve months. Wind reached its highest. Together they still had their lowest month. Even giving the weakest solar month the strongest wind month could do no better.</p>
+<p class="zh">2025 年 12 月，太阳能日均发电量在这 12 个月中最低，风电最高，两者合计仍是全年最低。把最强的风电给最弱的太阳能，已经用尽了能抬高这个低谷的空间。</p>
+<div class="key"><span><i style="background:var(--b)"></i><span class="en">Solar</span><span class="zh">太阳能</span></span><span><i style="background:var(--a)"></i><span class="en">Wind</span><span class="zh">风电</span></span><span><i style="background:var(--h)"></i><span class="en">Hydro peak</span><span class="zh">水电最高月</span></span><b>TWh / <span class="en">day</span><span class="zh">日</span></b></div>
+<svg id="bars" role="img"></svg>
+<div class="row"><b id="shiftLabel"></b><button id="actual">Observed</button></div>
+<input id="delay" type="range" min="0" max="11" value="0" aria-label="Circular wind shift in months / 风电循环后移月数">
+<p class="counter" id="effect" aria-live="polite"></p>
+<p id="counts" class="note"></p>
+<p class="note en">This exercise reorders monthly average rates. It changes the pairing only. Wind and solar cannot be moved between months this way in practice. Counts describe the data and do not estimate a probability or a storage requirement.</p>
+<p class="note zh">实验仅将每月日均值换序配对，现实中不能这样跨月移动发电量。配对数量描述这组数据的特征，不能用于推算发生概率或储能需求。</p>
+<details><summary><span class="en">See all twelve months</span><span class="zh">查看十二个月的原始配对</span></summary><table><thead id="head1"></thead><tbody id="monthRows"></tbody></table></details>
+</section>
+<section><div class="label"><span class="en">What can overturn the finding?</span><span class="zh">哪些条件会改变结果</span></div>
+<h2 class="en">The monthly energy lead is unusually small</h2><h2 class="zh">按整月发电量比较，差距很小</h2>
+<p class="en">In the newer file, wind and solar generated 452.667 TWh in February 2026, just 0.229 TWh above hydro’s July 2024 record in this series. February had 28 days, July had 31. Using daily averages moves the wind and solar low to December 2025. That month also had 31 days.</p>
+<p class="zh">新版中，2026 年 2 月风光合计 452.667 TWh，比 2024 年 7 月的水电峰值仅高 0.229 TWh。2 月有 28 天，7 月有 31 天。改用月内日均值后，风光低谷移至 2025 年 12 月，两个比较月份均为 31 天。</p>
+<div class="columns"><div><h3 class="en">Two December releases</h3><h3 class="zh">两份 12 月公开快照</h3>
+<table><thead id="head2"></thead><tbody id="revision"></tbody></table>
+<p class="caption en">Margins compare wind and solar’s 12-month minimum with hydro’s peak since 2019. Scaling each source’s monthly profile to its separately published annual total narrows the daily margin and reverses the monthly-total result. There is no annual 2026 figure here. This sensitivity test carries the 2025 factors forward.</p>
+<p class="caption zh">各栏均比较全年风光最低值与 2019 年以来水电最高值。将各电源按年表与月表合计的比例调整，日均优势缩小，整月电量结果反转。这里没有 2026 年年表，模拟沿用 2025 年比例。</p></div>
+<div><h3 class="en">Remove one market</h3><h3 class="zh">扣除某个市场后</h3><table><thead id="head3"></thead><tbody id="drops"></tbody></table><p class="caption" id="dropNote"></p></div></div>
+<hr>
+<p class="en">The global rows in Ember’s monthly and annual tables do not always agree. For 2024 the newer monthly hydro figures add to 4,356.159 TWh, compared with 4,462.836 TWh in the annual file. Their difference cannot identify which months account for the gap. Scaling is one possible scenario.</p>
+<p class="zh">Ember 的两种全球表并不完全一致。新版 2024 年水电月表合计 4,356.159 TWh，年表为 4,462.836 TWh。两表之差本身不能确定差额落在哪些月份，按比例分配只是其中一种情景。</p>
+<details open><summary><span class="en">Methods and sources</span><span class="zh">方法与来源</span></summary>
+<p class="note en">Use Ember’s published World estimates. Scan all 83 overlapping years from January 2019 to October 2026. Compare the weakest wind and solar month with the highest hydro month from the start of the series through that window’s end. The main chart uses the combined series. The timing test adds the published component series. Rounding can produce a 1 GWh difference. All findings are exploratory and file-specific.</p>
+<p class="note zh">取 Ember 直接发布的 World 估计值，检验从 2019 年 1 月至 2026 年 10 月的全部 83 个重叠年度。每个窗口取风光最低月份，对照从序列起点到窗口结束日期间的水电最高月。主图使用官方风光合计项，月份重排使用两个单项，舍入可产生 1 GWh 差异。研究为探索性分析，结果对应指定版本。</p>
+<a href="https://ember-energy.org/data/monthly-electricity-data/">Ember · Monthly</a> · <a href="https://ember-energy.org/data/yearly-electricity-data/">Annual</a> · <a href="https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf">Methodology</a> · <a href="https://environmentdashboard.org/data/electricity/ember/monthly-mix-world">Archive</a>
+</details></section>
+<footer>HydroLine · <span class="en">Analysis and graphics based on Ember electricity data.</span><span class="zh">根据 Ember 电力数据计算与绘图。</span> © Ember · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</main>
+<script>
+const RAW=/*RAW*/;
+const $=x=>document.getElementById(x),num=(x,places=3)=>x.toFixed(places),tr=(a,b)=>zh?b:a,txt=(x,y,s,anchor='middle',color='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" style="fill:'+color+'">'+s+'</text>'
+const line=(x,y,u,v,c,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="1" stroke-dasharray="'+d+'"/>',box=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+Math.max(0,h)+'" fill="'+c+'"/>'
+let zh=location.hash==='#zh',metric='daily'
+function display(){
+ const version=$('version').value,v=RAW[version],m=v.m,end=+$('window').value,beg=end-11
+ document.documentElement.lang=zh?'zh-CN':'en'
+ $('lang').textContent=tr('简体中文','English')
+ let units=metric==='daily'?tr('TWh/day','TWh/日'):metric==='share'?'%':'TWh'
+ $('units').textContent=units
+ for(const [i,b]of Array.from(document.querySelectorAll('button[data-v]')).entries()){
+ b.textContent=tr(['Daily average','Monthly total','Share'][i],['月内日均','整月电量','发电占比'][i])
+ b.setAttribute('aria-pressed',metric===b.dataset.v?'true':'false')
+ }
+ $('version').options[0].text=tr('21 Dec 2026 file','12 月 21 日版');$('version').options[1].text=tr('1 Dec 2026 file','12 月 1 日版')
+ $('reset').textContent=tr('Latest year','最新一年');$('actual').textContent=tr('Observed pairing','恢复实际月份')
+ const cv=(r,k)=>metric==='share'?r[k]/r[6]*100:r[k]/1000/(metric==='daily'?r[1]:1)
+ const a=m.map(r=>cv(r,4)),h=m.map(r=>cv(r,5)),lo=Math.min(...a.slice(beg,end+1)),peak=Math.max(...h.slice(0,end+1)),li=a.indexOf(lo,beg),hi=h.indexOf(peak),n=a.slice(beg,end+1).filter(x=>x>peak).length
+ const pct=(lo/peak-1)*100,prec=metric==='total'?3:2
+ const stat=(title,value,sub)=>'<div class="fig"><span>'+title+'</span><strong>'+value+'</strong><span>'+sub+'</span></div>'
+ $('stats').innerHTML=stat(tr('Wind + solar low','风光最低月'),num(lo)+ (metric==='share'?'%':''),m[li][0])+stat(tr('Hydro high to date','截至当期的水电最高月'),num(peak)+(metric==='share'?'%':''),m[hi][0])+stat(tr('Relative difference','相对差距'),(pct>0?'+':'')+num(pct,prec)+'%',tr('Low vs. high','最低月对最高月'))
+ $('dates').textContent=m[beg][0]+' — '+m[end][0]
+ $('headline').textContent=tr(n+' of 12 months cleared the hydro peak. ', '这 12 个月中有 '+n+' 个月超过水电最高月。')+tr('The two markers show the months being compared.','图中两个圆点标出比较月份。')
+ const passes=Array.from({length:83},(_,i)=>Math.min(...a.slice(i,i+12))>Math.max(...h.slice(0,i+12))).filter(Boolean).length
+ $('context').textContent=tr('Of 83 overlapping years, '+passes+' cleared the peak in all 12 months. The shaded band marks the selected year.','全部 83 个滚动年度中，有 '+passes+' 个全年每月都超过水电最高月。浅色区为所选时段。')
+ const w=$('trace').clientWidth||650,ht=w<500?212:265,L=34,R=w-7,B=ht-27,M=metric==='total'?600:metric==='share'?25:20
+ const x=i=>L+(R-L)*i/93,y=t=>B-(B-14)*t/M
+ let q=box(x(beg),9,x(end)-x(beg),B-9,'#e3f0eb')
+ for(let k=0;k<=5;k++){
+ const yy=y(k*M/5);q+=line(L,yy,R,yy,'#dbe5e5')+txt(L-7,yy+4,k*M/5,'end')
+ }
+ for(let k=0;k<94;k+=(w<490?24:12))q+=txt(x(k),ht-6,m[k][0].slice(0,4))
+ q+=line(L,y(peak),x(end),y(peak),'#6346b4','4 4')
+ for(const [data,color,id]of [[h,'#6346b4',hi],[a,'#017268',li]]){
+ q+='<polyline fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linejoin="round" points="'+data.map((t,i)=>x(i)+','+y(t)).join(' ')+'"/><circle cx="'+x(id)+'" cy="'+y(data[id])+'" r="5" fill="'+color+'" stroke="white" stroke-width="1.6"/>'
+ }
+ $('trace').setAttribute('viewBox','0 0 '+w+' '+ht);$('trace').innerHTML=q;$('trace').setAttribute('aria-label',$('stats').innerText)
+ const r=m.slice(-12),offset=+$('delay').value,daily=(v,k)=>v[k]/1000/v[1],hydro=Math.max(...m.map(z=>daily(z,5)))
+ const bw=(R-L)/12,bh=210,by=z=>bh-9.45*z
+ let block='',totals=[]
+ for(let a=0;a<=20;a+=5)block+=line(L,by(a),R,by(a),'#dbe5e5')+txt(L-7,by(a)+4,a,'end')
+ r.forEach((t,i)=>{
+ const s=daily(t,3),f=daily(r[(i+12-offset)%12],2),v=s+f,bx=L+(i+.14)*bw
+ totals.push(v)
+ block+=box(bx,by(s),bw*.72,bh-by(s),'#e6a635')+box(bx,by(v),bw*.72,by(s)-by(v),'#017268')
+ const label=w<600?t[0].slice(5):t[0].slice(2)
+ block+=txt(bx+bw*.36,bh+19,label)
+ })
+ block+=line(L,by(hydro),R,by(hydro),'#6346b4','4 3')
+ const low=Math.min(...totals),idx=totals.indexOf(low),months=totals.filter(t=>t>hydro).length
+ block+='<circle r="4" fill="#122a36" stroke="white" stroke-width="1.5" cx="'+(L+(idx+.5)*bw)+'" cy="'+by(low)+'"/>'
+ $('bars').setAttribute('viewBox','0 0 '+w+' 242');$('bars').innerHTML=block
+ $('shiftLabel').textContent=tr('Wind shifted by '+offset+' months','风电循环后移 '+offset+' 个月')
+ $('effect').textContent=r[idx][0]+' · '+num(low)+' '+tr('TWh/day','TWh/日')+' · '+months+tr(' of 12 months above the hydro peak',' 个月超过水电最高月')
+ $('bars').setAttribute('aria-label',$('effect').textContent)
+ const perm=v.a[0].toLocaleString('en-US'),rate=num(v.a[0]/4790016,2)
+ $('counts').textContent=tr('The actual pairing attained the highest possible minimum in just one of 83 rolling years. Among 479,001,600 possible pairings in that year, '+perm+' ('+rate+'%) cleared the hydro peak in all twelve months. The slider cycles through 12 shifts.','在 83 个滚动年度中，仅最后一个年度的实际配对达到了最低月的理论上限。该年度全部 479,001,600 种配对中，有 '+perm+' 种（'+rate+'%）能连续 12 个月超过水电最高月。滑块可试验 12 种循环移动。')
+ const row=(list,tag='td')=>'<tr>'+list.map(v=>'<'+tag+'>'+v+'</'+tag+'>').join('')+'</tr>'
+ $('head1').innerHTML=row(tr(['Month','Solar','Wind','Sum','Hydro'],['月份','太阳能','风电','合计','水电']),'th')
+ $('monthRows').innerHTML=r.map(t=>row([t[0],...[daily(t,3),daily(t,2),daily(t,3)+daily(t,2),daily(t,5)].map(k=>num(k))])).join('')
+ $('head2').innerHTML=row(tr(['File','Total','Daily','Daily scaled'],['文件','整月','日均','调整后日均']),'th')
+ $('revision').innerHTML=['old','new'].map((v,i)=>{
+ const m=RAW[v].m
+ let deltas=[false,true].map(daily=>{const f=(r,i)=>r[i]/(daily?r[1]:1);return num((Math.min(...m.slice(-12).map(x=>f(x,4)))/Math.max(...m.map(x=>f(x,5)))-1)*100,daily?2:3)+'%'})
+ return row([tr(i?'Dec 21':'Dec 1',i?'12 月 21 日':'12 月 1 日'),...deltas,num(RAW[v].c[0],2)+'%'])
+ }).join('')
+ $('head3').innerHTML=row(tr(['Removed','Above peak','Above same month'],['扣除市场','高于峰值','高于当月']),'th')
+ $('drops').innerHTML=v.e.slice().sort((a,b)=>a[0].length-b[0].length).map(t=>row([tr(t[0],{'China':'中国','United States':'美国','Germany':'德国','China + United States':'中美合计'}[t[0]]),t[1]+'/12',t[2]+'/12'])).join('')
+ $('dropNote').textContent=tr('Daily averages, '+(version==='new'?'Dec 21':'Dec 1')+' file. Subtract each market from both World series and find both extremes again. These are arithmetic checks.','按月内日均值，使用'+(version==='new'?'12 月 21 日':'12 月 1 日')+'版。从两条全球序列中扣除相应市场后，重新寻找最低和最高月份。这是算术对照。')
+}
+for(let b of document.querySelectorAll('button[data-v]'))b.onclick=()=>{metric=b.dataset.v;display()}
+$('lang').onclick=()=>{zh=!zh;history.replaceState(null,'',zh?'#zh':'#en');display()}
+$('window').oninput=$('version').onchange=$('delay').oninput=display
+$('reset').onclick=()=>{$('window').value=93;display()}
+$('actual').onclick=()=>{$('delay').value=0;display()}
+window.addEventListener('resize',display)
+display()
+</script></body></html>

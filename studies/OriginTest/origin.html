@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the carbon trade signs disagree · Origin Test</title>
+<style>
+*{box-sizing:border-box}html[lang=en] [lang=zh],html[lang=zh] [lang=en],[hidden]{display:none!important}
+body{margin:0;background:#f6f4ec;color:#172f33;font:16px/1.57 -apple-system,system-ui,'PingFang SC',sans-serif}
+main,header,footer{max-width:1060px;margin:auto;padding:24px 40px}header{padding-bottom:0}h1,h2{font:500 clamp(37px,5.4vw,66px)/1.04 Georgia,'Songti SC',serif;letter-spacing:-.035em;margin:30px 0 17px;max-width:970px}
+h2{font-size:clamp(28px,3.3vw,40px);margin:18px 0}html[lang=zh] h1,html[lang=zh] h2{line-height:1.24}p{max-width:800px;margin:10px 0 18px}header p{font-size:19px;max-width:840px}
+nav,.row,.filters{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}nav{padding-bottom:13px;border-bottom:1px solid #47706e}nav strong,.cap{font:650 12px/1.4 ui-monospace,monospace;letter-spacing:.09em;color:#24605e;text-transform:uppercase}button,input,select{font:inherit;color:inherit;background:#fffcf3;border:1px solid #76908d;border-radius:4px;padding:7px 11px;max-width:100%}select,button{cursor:pointer}button:hover{background:#d3ece7}
+.intro{display:grid;grid-template-columns:minmax(200px,.9fr) 1.5fr;gap:23px;background:#13393c;color:#fffefa;padding:25px 30px;margin-bottom:34px}.intro .cap{color:#add9d4}.intro p{font-size:15px}.axis{display:grid;grid-template-columns:1fr 1fr;color:#dcece9;font-size:13px;border-bottom:1px solid #839b96}.axis span:last-child{text-align:right}.bar{position:relative;height:41px;background:linear-gradient(90deg,transparent 49.85%,#fff 49.85%,#fff 50.15%,transparent 50.15%)}.line{position:absolute;top:14px;height:12px}.l{right:50%;background:#eca586}.r{left:50%;background:#77dec9}.marker{position:absolute;top:8px;width:4px;height:24px;background:white}.anno{font-size:14px;display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}.case{padding-top:9px}.small,small{font-size:14px;line-height:1.48;color:#456364}.intro .small{color:#daebe8}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #8da19a;gap:13px;padding:15px 0 18px;margin:18px 0}.metrics b{display:block;font:500 36px Georgia,serif;color:#116660;font-variant-numeric:tabular-nums}.metrics div{font-size:14px}
+label{font-size:14px;display:grid;gap:4px}select{font-size:16px}.filters{justify-content:start;align-items:end;gap:11px 20px}.scroll{overflow:auto;max-height:466px;background:#fffdf7;border-block:1px solid #8faba6;margin-top:11px}table{border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:100%;font-size:14px}th,td{padding:10px;text-align:right;border-bottom:1px solid #d7dfda;white-space:nowrap}th{background:#e0ece7;position:sticky;top:0}th:first-child,td:first-child,th:last-child,td:last-child{text-align:left}td button{padding:3px 6px;font-size:14px;border:0;text-decoration:underline;text-underline-offset:4px;background:none}tr.sel{background:#f4dfca}.no{color:#a13916}.ok{color:#046259}.detail{border-left:4px solid #d98b54;background:#f5e8d6;padding:14px 20px;margin:14px 0 38px;overflow-wrap:anywhere}.detail p{margin:5px 0;font-size:15px}.note{margin-top:31px;border-block:1px solid #98aca3;padding:14px 0}.foot{max-width:820px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}a{color:#00625d;text-underline-offset:4px}footer{border-top:1px solid #98aca3;padding-bottom:45px}summary{cursor:pointer;color:#005f57;font-weight:600}
+@media(max-width:730px){main,header,footer{padding:16px}.intro,.grid{grid-template-columns:1fr;gap:10px}.intro{padding:18px}.metrics{grid-template-columns:1fr 1fr}h1{margin-top:18px}header p{font-size:17px}label{width:100%}select,input{width:100%;min-width:0}.scroll{max-height:340px}nav strong{font-size:10px}th,td{padding:8px}.anno{font-size:12px}.small{font-size:13px}td:first-child{position:sticky;left:0;background:#fffdf7}tr.sel td:first-child{background:#f4dfca}th:first-child{left:0;z-index:2}}
+</style></head>
+<body><header><nav><strong>AI4Science　/　Carbon accounts　03</strong><button id="lang">简体中文</button></nav>
+<h1 lang="en">When the same carbon ledger points in opposite directions</h1><h1 lang="zh">同一本碳账，两种算法给出相反的贸易方向</h1>
+<p lang="en">Two ways of reading the 2026 Global Carbon Budget give opposite signs in seven of 240 comparisons. A reconstruction using fuel source labels finds all seven without fitting any past gap.</p>
+<p lang="zh">对照全球碳预算 2026 版的三张表，240 条记录中有 7 条出现隐含碳净进出口方向相反的情况。利用旧版燃料来源标签，无需拟合历年差额，就能定位这 7 条记录。</p>
+</header><main>
+<section class="intro"><div><div class="cap" lang="en">Malaysia · 2024 · Mt CO₂</div><div class="cap" lang="zh">马来西亚 · 2024 年 · 百万吨 CO₂</div>
+<h2 lang="en">Importer or exporter?</h2><h2 lang="zh">净进口还是净出口？</h2>
+<p lang="en">Negating the transfer gives +5.27. Subtracting territorial emissions from consumption gives −8.09. Adjust the first figure using the gas series and it becomes −8.09 after rounding.</p><p lang="zh">转移量取负得到 +5.27，消费减属地却得到 −8.09。把天然气序列算出的差额加到前者上，四舍五入后也得到 −8.09。</p></div>
+<div><div class="axis"><span id="exp"></span><span id="imp"></span></div><div id="bars"></div><p class="small" lang="en">The reconstruction differs from subtraction by 1,608 tonnes. Equal rounded values can hide a material difference.</p><p class="small" lang="zh">重算值与消费减属地的结果仍相差 1,608 吨。显示精度会掩盖这项差异。</p></div></section>
+<div class="cap" lang="en">01　/　Test the reconstruction</div><div class="cap" lang="zh">01　/　动手复核</div>
+<h2 lang="en">Which differences survive a change of inputs?</h2><h2 lang="zh">换一组输入，还能找到哪些冲突？</h2>
+<p lang="en">Start with the transfer column, reverse its sign, then add a fuel adjustment. A sign change is a flag. Check it against the sign of consumption minus territorial emissions. Net imports are positive throughout.</p><p lang="zh">先把原表转移量取负，再加上燃料调整值。若方向反转，就标记该条记录。用消费减属地的正负号核对。全篇均以净进口为正。</p>
+<div class="filters"><label><span id="yl"></span><select id="year"><option>2024</option><option>2023</option></select></label><label><span id="ml"></span><select id="method"></select></label></div>
+<div id="metrics" class="metrics" aria-live="polite"></div><p id="hint" class="small"></p>
+<div class="filters"><label><span id="sl"></span><select id="subset"></select></label><label><span id="fl"></span><input id="query" type="search" placeholder="MYS · Malaysia"></label><span id="count" class="small"></span></div>
+<div class="scroll"><table><thead id="cols"></thead><tbody id="rows"></tbody></table></div><div class="detail" id="detail" aria-live="polite"></div>
+<div class="cap" lang="en">02　/　A clue in an earlier release</div><div class="cap" lang="zh">02　/　旧版留下的线索</div>
+<h2 lang="en">One label selects 69 economies.</h2><h2 lang="zh">一个来源标签，圈出 69 个经济体</h2>
+<div class="grid"><div><strong lang="en">What the label finds</strong><strong lang="zh">标签能定位什么</strong>
+<p lang="en">The 2025 release labels 110 fuel entries for 2022 as “UN energy”. Of the 69 economies with that label, 66 show a gap above 2,000 tonnes in 2024. Only one of the other 51 does. The same four exceptions appear in 2023.</p>
+<p lang="zh">2025 版中，2022 年有 110 个燃料分项标为“UN energy”。涉及的 69 个经济体中有 66 个在 2024 年的差额超过 2,000 吨。其余 51 个中只有 1 个越线。2023 年也有相同的四个例外。</p>
+<p class="small" lang="en">Below threshold despite the label — Azerbaijan, Mozambique and Saudi Arabia. Above threshold without it — Togo.</p><p class="small" lang="zh">有标记但未超门槛的有阿塞拜疆、莫桑比克和沙特阿拉伯。没有标记却越线的是多哥。</p></div>
+<div><strong lang="en">How much it explains</strong><strong lang="zh">它能重算到什么程度</strong>
+<p lang="en">In 2024, method A cuts mean absolute error from 1.924 to 0.245 Mt CO₂ compared with assuming zero gap. Excluding China, the largest gap, the reduction is still 79.7%. Bangladesh alone misses by 9.23 Mt CO₂.</p>
+<p lang="zh">在 2024 年，相比把差额一律记作零，方法 A 把平均绝对误差从 1.924 降到 0.245 百万吨 CO₂。剔除差额最大的中国后，降幅仍为 79.7%。孟加拉国一项就差了 923 万吨。</p>
+<p class="small" lang="en">Among the 67 above threshold, method A comes within 2,000 tonnes in 12 cases and within ten tonnes in none.</p><p class="small" lang="zh">在差额超过门槛的 67 个经济体中，方法 A 有 12 个能在 2,000 吨内吻合，十吨内吻合的为零。</p></div></div>
+<div class="note"><strong lang="en">What the seven cases cannot tell us</strong><strong lang="zh">这七条记录仍然回答不了的问题</strong>
+<p lang="en">The test is retrospective. Four economies account for all seven rows, and both years share source data. Keeping the 2023 adjustment also works. Removing regional proxies loses Jamaica twice. Reversing the reconstruction adds a false flag for Tunisia in 2024. The calculation cannot establish which series to prefer, the cause of the discrepancies or any change in global emissions.</p>
+<p lang="zh">这是回溯分析。7 条记录只涉及 4 个经济体，两年共享数据来源。沿用上年调整值也能找到全部冲突。去掉区域替代值会漏掉牙买加两年，反向推算则会在 2024 年多报突尼斯。计算无法判定哪个序列更可信、差异如何产生，或全球排放是否发生了变化。</p></div>
+<details><summary id="more"></summary>
+<p lang="en">For every coal, oil or gas term labelled “UN energy” for 2022 in GCB2025v15, take 2022 emissions in GCB2026v11, scale by the Energy Institute’s 2023/2022 energy ratio and subtract reported 2023 emissions. For 2024 multiply that residual by the 2024/2023 energy ratio. Sum across flagged terms. This is method A. The workbook supplies the current transfer and the two comparison columns. Past workbook gaps never enter the formula. We examined the outcomes before developing the method and compared four variants. Method A has the smallest mean absolute error in 2024. This is an exploratory comparison.</p>
+<p lang="zh">在 GCB2025v15 中找出 2022 年来源为“UN energy”的煤、油、气分项。把 GCB2026v11 的 2022 年分项值乘以能源学会 2023 与 2022 年的能源用量比，再减去公布的 2023 年分项值。对 2024 年再乘以 2024 与 2023 年的用量比。各分项求和即方法 A 的调整值。原表提供当年转移量和用来验证的两列。公式不输入历年账本差额。设计方法前看过结果，四种方案中方法 A 在 2024 年的平均绝对误差最低。这是探索性比较。</p>
+</details>
+</main><footer class="small"><div id="sources"></div><a href="https://meta.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw">GCB 2026 v0.1</a> · <a href="https://zenodo.org/records/17417124">GCB2025v15</a> · <a href="https://zenodo.org/records/23667912">GCB2026v11</a> · <a href="https://www.energyinst.org/statistical-review/resources-and-data-downloads">Energy Institute 2026</a></footer>
+<script>
+const records=@@data@@, el=id=>document.getElementById(id)
+let zh=location.hash==='#zh',iso='MYS'
+const t=(a,b)=>zh?b:a, set=(k,v)=>el(k).textContent=v
+function fmt(x,n=4){return (x<0?'−':x>0?'+':'')+Math.abs(x).toFixed(n)}
+function options(id,opts){let v=el(id).value;el(id).replaceChildren(...opts.map((s,i)=>new Option(s,i)));el(id).value=v||'0'}
+function language(){
+ document.documentElement.lang=zh?'zh':'en';set('lang',t('简体中文','English'))
+ for(const [id,en,cn] of [['yl','Year','年份'],['ml','Fuel adjustment','燃料调整方法'],['sl','Rows to display','筛选记录'],['fl','Name in English or ISO code','英文名称或代码'],['exp','← Net exports','← 净出口'],['imp','Net imports →','净进口 →'],['more','How the calculation works','如何计算'],['sources','Data and methods','数据和方法']])set(id,t(en,cn))
+ options('method',t(['A · 2026 base, annual growth','B · Compare with current fuel totals','C · Earlier base and current totals','D · Earlier base, annual growth','Hold 2023 adjustment fixed','Only national energy series','No adjustment'],['A · 2026 版基数，逐年增长','B · 对照当年燃料值','C · 旧版基数，对照当年值','D · 旧版基数，逐年增长','沿用 2023 年调整值','仅用本国能源序列','不作调整']))
+ options('subset',t(['Sign conflicts or model flags','All economies','Four label exceptions','Above 2,000 tonnes','Largest reconstruction errors'],['方向冲突或模型标记','所有经济体','四个标签例外','差额超过 2,000 吨','重算误差从大到小']))
+ const m=records.find(r=>r[0]==='MYS'&&r[2]===2024),a=m[3]+m[5].reduce((s,p)=>s+p[4],0)
+ el('bars').innerHTML=[m[3],m[4],a].map((x,i)=>'<div class="case"><div class="anno"><span>'+t(['Transfer, sign reversed','Consumption less territory','Reconstruction A'],['转移量取负','消费减属地','方法 A 重算'])[i]+'</span><b>'+fmt(x)+'</b></div><div class="bar"><div class="line '+(x<0?'l':'r')+'" style="width:'+Math.abs(x)*5+'%"></div></div></div>').join('')
+ el('cols').innerHTML='<tr>'+t(['Economy','Transfer × −1','Subtraction','Reconstruction','Abs. error','Result'],['经济体','转移量取负','消费减属地','重算值','绝对误差','核对结果']).map(v=>'<th>'+v+'</th>').join('')+'</tr>'
+ show()
+}
+function show(){
+ const k=+el('method').value,year=+el('year').value,sub=+el('subset').value,q=el('query').value.trim().toLowerCase()
+ const all=records.filter(r=>r[2]===year).map(r=>{const [i,name,y,b,a,parts,bt,at,tt,truth]=r,s=b+parts.reduce((s,p)=>s+(k===6?0:p[k+4]),0);return {i,name,y,b,a,parts,bt,at,tt,truth,s,flag:s*b<0,err:Math.abs(s-a)}})
+ const totals=[all.filter(r=>r.truth&&r.flag).length,all.filter(r=>r.truth&&!r.flag).length,all.filter(r=>!r.truth&&r.flag).length,(all.reduce((s,r)=>s+r.err,0)/all.length).toFixed(3)]
+ el('metrics').innerHTML=totals.map((v,j)=>'<div><b>'+v+'</b>'+t(['Conflicts found','Missed','Extra flags','Mean absolute error · Mt'],['命中冲突','漏报','多报','平均绝对误差 · 百万吨'])[j]+'</div>').join('')
+ set('hint',t('Metrics use all 120 economies. Table values are in Mt CO₂. Select an economy to see the cells and fuel terms.','上方指标按全部 120 个经济体计算。表中单位为百万吨 CO₂。点选经济体可核对单元格和燃料分项。'))
+ let vis=all.filter(r=>([r.flag||r.truth,true,!!r.parts.length!==(Math.abs(r.a-r.b)>.002),Math.abs(r.a-r.b)>.002,true][sub])&&(r.i+' '+r.name).toLowerCase().includes(q)).sort((a,b)=>sub===4?b.err-a.err:Math.abs(b.a-b.b)-Math.abs(a.a-a.b))
+ if(!vis.some(r=>r.i===iso))iso=vis[0]?.i||''
+ set('count',vis.length+t(' rows',' 行'));el('rows').replaceChildren()
+ for(const r of vis){
+  const tr=el('rows').insertRow();tr.className=iso===r.i?'sel':''
+  let btn=document.createElement('button');btn.textContent=r.i+' · '+r.name;btn.onclick=()=>{iso=r.i;show()};tr.insertCell().append(btn)
+  for(const x of [r.b,r.a,r.s])tr.insertCell().textContent=fmt(x)
+  tr.insertCell().textContent=r.err.toFixed(5)
+  let c=tr.insertCell();c.textContent=r.truth?(r.flag?t('Found','命中'):t('Missed','漏报')):(r.flag?t('Extra','多报'):t('Same sign','同向'));c.className=r.flag===!!r.truth?'ok':'no'
+ }
+ const r=vis.find(v=>v.i===iso);el('detail').replaceChildren()
+ if(!r){set('detail',t('No matching rows. Try all economies.','没有符合条件的记录，可切换到所有经济体。'));return}
+ function add(s,tag='p'){let e=document.createElement(tag);e.textContent=s;el('detail').append(e)}
+ add(r.i+' · '+r.name+' · '+r.y,'strong')
+ add(t('Transfer ','转移量 ')+r.bt+'　/　'+t('Consumption ','消费 ')+r.at+'　/　'+t('Territorial ','属地 ')+r.tt)
+ for(const p of r.parts)add((zh?({Gas:'天然气',Coal:'煤炭',Oil:'石油'})[p[0]]:p[0])+' · '+p[2]+' · '+p[3]+'　'+fmt(k===6?0:p[k+4],6)+' Mt')
+ if(!r.parts.length)add(t('No matching prior label. The adjustment is zero.','旧版中无相符的燃料标签，调整为零。'))
+ add(t('Absolute error in tonnes　','绝对误差（吨）　')+Math.round(r.err*1e6).toLocaleString('en-US'))
+}
+for(const id of ['method','subset','year','query'])el(id).oninput=show
+el('lang').onclick=()=>{zh=!zh;history.replaceState(null,'',zh?'#zh':'#en');language()}
+language()
+</script></body></html>

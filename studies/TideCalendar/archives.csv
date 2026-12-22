@@ -1,0 +1,5 @@
+code,source,through,count,outside,hits,min_mm,criterion
+KR,PSMSL,2025-12,372,12,372,,exact agreement in mm
+KR,UH-RQ,2023-12,347,37,347,17.032,339 baseline months with all days
+KR,UH-FD,2026-10,381,3,381,17.032,339 baseline months with all days
+HN,PSMSL,2025-12,365,19,365,,exact agreement in mm

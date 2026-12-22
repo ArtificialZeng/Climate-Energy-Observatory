@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ocean Seasons • The measure of a hot year</title>
+<style>
+:root{--navy:#102e40;--muted:#455f68;--early:#d84724;--late:#0861b4;--together:#39194c;--line:#d3dedf;--accent:#006c62}
+*{box-sizing:border-box}body{margin:0;background:#f5f6f0;color:var(--navy);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;width:min(1100px,92%)}header,nav,.flex,.legend,.scale,.charthead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid #acbcbd}
+label,header,b,.sub,h2{font-weight:680}header,.sub,.tag{font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font:normal clamp(33px,5.3vw,64px)/1.06 Georgia,serif;letter-spacing:-.036em;margin:26px 0 16px;text-wrap:balance}
+html[lang=zh-CN] h1{font:700 clamp(30px,4.4vw,48px)/1.35 system-ui,sans-serif;letter-spacing:0}h2{font-size:24px;line-height:1.25;margin:0 0 12px;letter-spacing:-.025em}p{margin:8px 0 15px}a{color:var(--accent);text-underline-offset:3px}.lead{font-size:clamp(16px,2vw,20px);max-width:980px;text-wrap:pretty}
+button,select{color:var(--navy);background:white;cursor:pointer;min-height:40px;padding:8px 12px;border-radius:6px;font:inherit;border:1px solid #b3c6cb}button:focus-visible,select:focus-visible{outline:3px solid #d98c2d}button:hover{background:#eaf6f0}
+nav{margin-top:26px;padding:16px 22px;background:var(--navy);color:white;border-radius:12px 12px 0 0;display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}nav label{font-size:13px;min-width:0}select{display:block;font-size:16px;font-weight:500;margin-top:4px;width:100%;border:0}
+section{background:white;padding:22px;margin-bottom:24px;border-radius:12px;border:1px solid var(--line)}#view{border-radius:0 0 12px 12px;border-top:0}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-bottom:22px}
+.metric{border-top:3px solid currentColor;padding-top:10px}.metric:first-child{color:#b6381a}.metric:nth-child(2){color:#0859a1}.metric:last-child{color:var(--together)}
+.metric strong{display:block;font-size:clamp(24px,4vw,46px);letter-spacing:-.03em;line-height:1.3}
+.date,small,.note,.scale,.legend,.tag{font-size:14px;color:var(--muted)}.date{font-size:13px}
+canvas{width:100%;display:block;image-rendering:pixelated;background:#d6edf1}.map{margin:16px 0 4px;border:1px solid var(--line)}.scale{font-size:12px;line-height:1.3}.legend{justify-content:flex-start;gap:8px 20px}.legend i{display:inline-block;width:13px;height:13px;vertical-align:-1px;margin-right:6px;border-radius:2px}
+#trend{display:block;width:100%;height:130px}#slide{width:100%;margin:0;accent-color:var(--accent)}#point{font-weight:700;color:var(--accent)}
+.sub{color:var(--accent);margin:3px 0 8px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:6%}.twocol section{min-width:0}.twocol p,details p{color:#324c57}summary{cursor:pointer;font-weight:bold}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}td,th{padding:11px 6px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}footer{padding:14px 0 44px;font-size:14px}#switch{color:#00594d;border-color:#78afa8;font-weight:600}hr{border:0;border-bottom:1px solid var(--line);margin:20px 0}
+@media(max-width:710px){.twocol{display:block}.metrics{grid-template-columns:1fr 1fr;gap:13px}.metric:last-child{grid-column:span 2;display:flex;gap:6px 16px;flex-wrap:wrap;align-items:center}.metric:last-child .date{width:100%}nav{grid-template-columns:1fr 1fr;gap:12px}nav label:first-child{grid-column:span 2}section,nav{padding:14px}header{padding:13px 0}.date,.sub,.legend{font-size:12px}.metric strong{font-size:clamp(21px,6.5vw,38px)}td,th{padding:10px 3px;font-size:13px}.scale{font-size:11px}.legend{gap:8px}h2{font-size:21px}.lead{line-height:1.48}#switch{width:100%}.metric .date{display:block}select{padding:8px 4px;font-size:14px}}
+[lang=en] .zh,[lang=zh-CN] .en{display:none}
+</style></head>
+<body><main>
+<header><div>Ocean Seasons &nbsp; / &nbsp; <span class="en">Tropical Pacific & beyond</span><span class="zh">热带海洋</span></div><button id="lang">中文版</button></header>
+<h1 class="en">Where did the ocean stay unusually warm all year?</h1>
+<h1 class="zh">哪些海域整整一年持续偏暖？</h1>
+<p class="lead en">Across the tropics, more ocean stayed over half a degree above the usual temperature for each month in 2023–24. Set a higher bar, half a degree above even the <b>warmest</b> normal month, and 2015–16 covered nearly eight times as much area.</p>
+<p class="lead zh">在热带海域，若要求全年每个月都比当地常年同月暖逾 0.5°C，2023–2024 年间达标的最大面积更大。把参照换成当地常年<b>最暖月</b>，2015–2016 年间达标的最大面积接近后一期的八倍。</p>
+<p class="note en">Both datasets must agree in every month. The comparison uses the largest rolling area within each two-year period, with local averages from 1982–2011. The periods and half-degree cutoff were chosen during exploration.</p>
+<p class="note zh">每个海格每个月都要两套数据同时达标。以 1982–2011 年为基准，在两个时期内各自寻找覆盖最大的连续时段。对比年份与半度门槛均在探索数据后选定。</p>
+<nav>
+<label><span class="en">Local reference</span><span class="zh">当地比较基准</span><select id="ref"><option value="peak">Warmest normal month</option><option value="calendar">Same calendar month</option></select></label>
+<label><span class="en">Excess above normal</span><span class="zh">严格高于基准</span><select id="cut"><option value="0">+0 °C</option><option value="10">+0.1 °C</option><option value="20">+0.2 °C</option><option value="50" selected>+0.5 °C</option></select></label>
+<label><span class="en">Consecutive months</span><span class="zh">连续月数</span><select id="length"><option>12</option><option>18</option></select></label>
+</nav>
+<section id="view">
+<div class="metrics" id="stats" aria-live="polite"></div>
+<div class="flex"><div class="legend"><span><i style="background:var(--early)"></i>2015–16 <span class="en">only</span><span class="zh">独有</span></span><span><i style="background:var(--late)"></i>2023–24 <span class="en">only</span><span class="zh">独有</span></span><span><i style="background:var(--together)"></i><span class="en">Both peaks</span><span class="zh">两期重合</span></span></div><button id="zoom"></button></div>
+<div class="map"><canvas id="map" role="img"></canvas></div><div class="scale" id="scale"></div>
+<p class="note" id="caption"></p><button id="switch"></button>
+<hr>
+<div class="charthead"><b class="en">All rolling windows since January 2012</b><b class="zh">从 2012 年 1 月开始的全部滑动窗口</b><span id="point"></span></div>
+<svg id="trend" viewBox="0 0 1000 130" preserveAspectRatio="none" role="img"></svg>
+<input type="range" id="slide" min="0" step="1" aria-label="Period ending / 截止月份">
+<div class="scale"><span id="first"></span><span id="hint"></span><span>2026-10</span></div>
+</section>
+<section>
+<div class="sub"><span class="en">Sensitivity tests · million km²</span><span class="zh">不同判据下的峰值面积 · 百万平方公里</span></div>
+<h2 class="en">How the choice of baseline changes the result</h2><h2 class="zh">改变三项条件，结论怎样变化</h2>
+<table><thead><tr><th><span class="en">Rule for every month</span><span class="zh">每个月须满足的条件</span></th><th>2015–16</th><th>2023–24</th></tr></thead><tbody id="summary"></tbody></table>
+<p class="en"><b>The same reversal appeared at all 21 cutoffs</b> tested from 0 to 1°C in 0.05°C steps for 12-month peaks. The cutoffs use the same observations. They describe sensitivity to the cutoff.</p>
+<p class="zh"><b>从 0 到 1°C，每隔 0.05°C 计算一次，21 个门槛下均出现相同的反转。</b>这里比较的是连续 12 个月的峰值面积。21 个门槛共用同一批观测，只用于检验结论对温差的敏感性。</p>
+<div class="twocol"><div>
+<p class="en">With no extra margin, the two 12-month peaks differed by just 0.78%. Extending the run to 18 months gave the later period more area. Comparing each month to its own seasonal average also favored the later period.</p>
+<p class="zh">以常年最暖月为基准，刚好要求超过它，连续 12 个月的两期峰值面积仅差 0.78%。延长至 18 个月，后一期更大。逐月和常年同期相比，后一期也更大。</p></div>
+<div><p class="en">The warmest-month test favors places with little seasonal change. In 2023–24, all 33 qualifying cells at +0.5°C had a normal seasonal range of at most 1°C in both products. In 2015–16, cells like these accounted for just 20% of qualifying area.</p>
+<p class="zh">全年超过最暖月的条件对季节温差小的海域更容易满足。在半度门槛下，2023–2024 年的 33 格，在两套数据中的常年月温极差都不超过 1°C。前一期这样的格子只占达标面积的约 20%。</p></div></div>
+<hr>
+<h2 class="en">The two datasets agreed less often the second time</h2><h2 class="zh">第二次，两个数据集的一致性更低</h2>
+<p class="en">At the 12-month, half-degree peaks above the warmest normal month, the products agreed on 75.6% of the area flagged by either in 2015–16. That fell to 22.8% in 2023–24. Allowing each product its own peak, the earlier area was 3.15 times as large by JMA and 2.96 times as large by NOAA. The nearly eightfold difference depends on requiring both to agree in the same cells.</p>
+<p class="zh">按最暖月加半度、连续 12 个月的条件，在两套数据共同达标面积最大的窗口里，只要有一套判为达标，前一期有 75.6% 的面积能得到另一套支持，后一期只有 22.8%。让各套数据单独选峰值月份，前一期面积分别是后一期的 3.15 倍和 2.96 倍。接近八倍的差距依赖于两套数据在相同海格同时达标。</p>
+<p class="en">The periods also differ in timing. Across the 13 pairs of windows ending in matching months, the earlier area was larger in seven, smaller in five and tied in one at +0.5°C. Overlapping windows share observations.</p>
+<p class="zh">比较两个时期同月结束的 13 对窗口，按最暖月加半度计算，前一期有 7 次面积更大、5 次更小、1 次持平。相邻窗口共享大部分月份。</p>
+</section>
+<section>
+<details open><summary><span class="en">What counts as a hot year here?</span><span class="zh">如何判断海水一整年持续偏暖？</span></summary><div class="en">
+<p>For each product and grid cell, average the 30 Januaries, 30 Februaries and so on. Compare a given month either with its own average or with the largest of those 12 averages. A cell counts only when both products exceed their respective references by strictly more than the chosen margin every month. Each period gets a fresh search for the highest simultaneous area at every setting.</p>
+<p>Replacing the warmest average with the single hottest observed baseline month left zero cells for either 12-month event, even at +0°C. This test cannot establish daily persistence, a permanent change, damage, a cause, or the global annual temperature ranking.</p></div>
+<div class="zh"><p>每套产品的每个海格分别求出基准期内 30 个一月的平均值、30 个二月的平均值，依此类推。用当月的常年均值或这 12 个均值中的最高值作为参照。只有每个月两套产品都严格超过各自参照加上所选温差的海格才计入。每次调整判据，两个时期都重新选取同时达标面积最大的窗口。</p>
+<p>若把参照换成基准期实际出现过的单月最高温，即使不加温差，两个时期均没有海格连续 12 个月超过它。月均温不能说明每天都超温、气候永久改变、生态损害、成因或全球年均温排名。</p></div></details>
+<hr>
+<div class="sub"><span class="en">Data & checks</span><span class="zh">数据与核验</span></div>
+<p class="en">The study spans 30°S to 30°N. It retains 15,456 complete 1° cells from January 1982 to October 2026, totaling 182.8 million km² on a sphere. All sixteen NOAA quarter-degree subcells must be present every month. The two analyses may share observations. A raw-file check of 214 NOAA daily fields across seven months found differences no larger than 0.005°C from the monthly archive.</p>
+<p class="zh">南北纬 30° 之间，保留 1982 年 1 月至 2026 年 10 月数据完整的 15,456 个 1° 海格。每个海格内 16 个 NOAA 子格每月都要完整，球面合计约 1.828 亿平方公里。两套产品可能使用部分相同观测。另用 7 个月的 214 份 NOAA 逐日原档重算月均温，与月表最大差异为 0.005°C。</p>
+<a href="https://www.data.jma.go.jp/goos/data/rrtdb/jma-pro/cobe2_sst_glb_M.html">JMA COBE-SST2</a> · <a href="https://www.ncei.noaa.gov/products/optimum-interpolation-sst">NOAA OISST v2.1</a> · <a href="https://source.coop/ocean-icechunks/noaa-oisst">Source Cooperative</a>
+</section><footer>Ocean Seasons &nbsp; / &nbsp; <span class="en">Exploratory analysis · All charts work offline</span><span class="zh">探索性研究 · 图表可离线查看</span></footer>
+</main>
+<script>
+const DATA=/*DATA*/;
+const $=id=>document.getElementById(id),sea=atob(DATA.sea),fmt=n=>n.toLocaleString('en-US'),unit=n=>(n/1e6).toFixed(2),month=i=>(2012+Math.floor(i/12))+'-'+String(1+i%12).padStart(2,'0')
+let zh=location.hash==='#zh',focusPacific=false,v
+function tr(a,b){return zh?b:a}
+function draw(){
+ const canvas=$('map'),ctx=canvas.getContext('2d'),a=atob(v.a),b=atob(v.b)
+ const bit=(s,i)=>(s.charCodeAt(i>>3)>>(7-i%8))&1
+ const [left,top,W,H]=focusPacific?[140*4,18*4,120*4,24*4]:[0,0,1440,240]
+ canvas.width=W;canvas.height=H
+ const buffer=ctx.createImageData(W,H),colors=[[210,231,236],[216,71,36],[8,97,180],[57,25,76],[228,222,207]]
+ for(let i=0;i<W*H;i++){
+ const x=i%W+left,y=Math.floor(i/W)+top,k=(y>>2)*360+(x>>2)
+ const color=colors[(bit(a,k)+2*bit(b,k))||(bit(sea,y*1440+x)?0:4)]
+ buffer.data.set([...color,255],i*4)
+ }
+ ctx.putImageData(buffer,0,0)
+ ctx.strokeStyle='#09293742';ctx.lineWidth=1;ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(0,H/2);ctx.lineTo(W,H/2);ctx.moveTo(720-left,0);ctx.lineTo(720-left,H);ctx.stroke()
+ $('scale').innerHTML=(focusPacific?['140°E','170°E','160°W','130°W','100°W']:['0°','90°E','180°','90°W','0°']).map(t=>'<span>'+t+'</span>').join('')
+ $('zoom').textContent=focusPacific?tr('Show all tropics','全部热带海域'):tr('Zoom to Pacific','放大太平洋')
+ const bounds=focusPacific?'12°S – 12°N':'30°S – 30°N'
+ $('caption').textContent=bounds+tr(' · North up. Dashed lines mark the equator and 180°. Totals always cover the full tropical belt. Shared area at the two selected peaks is ',' · 上北下南，虚线是赤道与 180° 经线。数值始终统计全部热带海域。两期峰值在相同海格重合 ')+fmt(v.overlap)+' km².'
+ canvas.setAttribute('aria-label',$('stats').innerText+' '+$('caption').textContent)
+}
+function trace(){
+ const s=v.series,L=+$('length').value,k=+$('slide').value,ceil=Math.max(...s,1)
+ const coord=i=>1000*i/(s.length-1),y=t=>126-120*t/ceil
+ const line=s.map((t,i)=>coord(i).toFixed(2)+','+y(t).toFixed(2)).join(' ')
+ $('trend').innerHTML='<polygon fill="#def1ed" points="0,126 '+line+' 1000,126"/><polyline fill="none" stroke="#08786c" stroke-width="2.5" points="'+line+'"/><line x1="'+coord(k)+'" x2="'+coord(k)+'" y1="0" y2="130" stroke="#cf4726" stroke-width="3"/>'
+ $('first').textContent=month(L-1)
+ $('point').textContent=month(k)+' – '+month(k+L-1)+'  ·  '+fmt(s[k])+' km²'
+ $('trend').setAttribute('aria-label',$('point').textContent)
+ $('hint').textContent=tr('Slide to inspect end dates','滑动查看各结束月')
+}
+function update(reset){
+ document.documentElement.lang=zh?'zh-CN':'en';$('lang').textContent=tr('中文版','English')
+ $('ref').options[0].text=tr('Warmest normal month','常年最暖月');$('ref').options[1].text=tr('Same calendar month','常年同月')
+ const ref=$('ref').value,L=$('length').value,k=$('cut').value
+ v=DATA.views[[ref,L,k].join('-')]
+ const [u,w]=v.peaks
+ const metric=(tag,value,detail)=>'<div class="metric"><b>'+tag+'</b><strong>'+value+'</strong><span class="date">'+detail+'</span></div>'
+ const single=(k,p)=>metric(k+' · '+tr('million km²','百万 km²'),unit(p[2]),p[3]?p[0]+' – '+p[1]+' · '+fmt(p[3])+tr(' cells',' 格'):tr('No qualifying cells','无达标海格'))
+ $('stats').innerHTML=single('2015–16',u)+single('2023–24',w)+metric(tr('Earlier ÷ later','前期 ÷ 后期'),w[2]?(u[2]/w[2]).toFixed(2)+'×':'—',w[2]?tr('Areas in square kilometres','面积按平方公里计算'):tr('Later area is zero','后期面积为零'))
+ $('switch').textContent=ref==='peak'?tr('Compare with each month’s normal →','与每个月的常年均温相比 →'):tr('Compare with the warmest normal month →','与常年最暖月相比 →')
+ $('slide').max=v.series.length-1
+ if(reset)$('slide').value=v.series.indexOf(Math.max(...v.series))
+ $('summary').innerHTML=[
+ ['peak-12-0','12','+0'],['peak-12-10','12','+0.1'],['peak-12-20','12','+0.2'],['peak-12-50','12','+0.5'],['peak-18-0','18','+0'],['calendar-12-50','12','+0.5']].map(([id,n,t])=>{
+ let [p,q]=DATA.views[id].peaks
+ let desc=id.startsWith('peak')?tr('Warmest','最暖月'):tr('Same month','同月')
+ return '<tr><td>'+desc+' '+t+'°C · '+n+tr(' mo',' 个月')+'</td><td>'+unit(p[2])+'</td><td>'+unit(q[2])+'</td></tr>'}).join('')
+ draw();trace()
+}
+for(let name of ['ref','length','cut'])$(name).onchange=()=>update(true)
+$('lang').onclick=()=>{zh=!zh;history.replaceState(null,'',zh?'#zh':'#en');update(false)}
+$('zoom').onclick=()=>{focusPacific=!focusPacific;draw()}
+$('slide').oninput=trace
+$('switch').onclick=()=>{$('ref').selectedIndex=1-$('ref').selectedIndex;update(true)}
+update(true)
+</script></body></html>

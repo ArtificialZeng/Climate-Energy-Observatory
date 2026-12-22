@@ -1,0 +1,10 @@
+file,url,sha256
+dataei.csv,https://snapshots.owid.io/f2/5ee66736be97cfab483d26446a71c2,d197762cfb89012bc4d16ea0ef06766b24cffb37aa47491d391ab8a6d894d1a8
+dataei.xlsx,https://snapshots.owid.io/8c/eed4d558ceeb045fd90c499d2c4d8c,846e72c22d0a6cc14358d0faa0caafa99d6080c65218b19954dd62b11b72c448
+fuels.csv,https://zenodo.org/api/records/23667912/files/GCB2026v11_sources_flat.csv/content,48b5f285a3b39c750bb3ddcc3065dfa8c01449fcab9b684bbe33d14568e4ebad
+fuel2024.csv,https://zenodo.org/api/records/14106218/files/GCB2024v18_sources_flat.csv/content,f407d4ad2269e6b1567174f2093345a830a653cf069ba1b13a35f1c030d98a42
+fuel2025.csv,https://zenodo.org/api/records/17417124/files/GCB2025v15_sources_flat.csv/content,763e4d05be15f2403f3a11a83edb12974e16e5d7b588c8027e44e44d05812b13
+zen2026v11.csv,https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat.csv/content,51981027f2de992ed824c21f40a93784dc618db9348755d0c6e67441c921d30a
+zen2025v15.csv,https://zenodo.org/api/records/17417124/files/GCB2025v15_MtCO2_flat.csv/content,20650c19b394d91b6b31cddff2fbc9508bcdbbed7c3f93660336f2f655f367ff
+2026.xlsx,https://globalcarbonbudget.org/download/3703/?tmstv=1793961822,670cb7564e395dd87070cda01a6a3642e3f0adf222bed98b1978a50a4741bc79
+method26.pdf,https://zenodo.org/api/records/23667912/files/GCP%20fossilCO2%202026v11.pdf/content,5537b7fc7d062eef11564195118d7d72f77b53146d2297caf2d01a450f57a179

@@ -1,0 +1,4 @@
+file,url,sha256
+dataei.csv,https://snapshots.owid.io/f2/5ee66736be97cfab483d26446a71c2,d197762cfb89012bc4d16ea0ef06766b24cffb37aa47491d391ab8a6d894d1a8
+fuels.csv,https://zenodo.org/api/records/23667912/files/GCB2026v11_sources_flat.csv/content,48b5f285a3b39c750bb3ddcc3065dfa8c01449fcab9b684bbe33d14568e4ebad
+dataei.xlsx,https://snapshots.owid.io/8c/eed4d558ceeb045fd90c499d2c4d8c,846e72c22d0a6cc14358d0faa0caafa99d6080c65218b19954dd62b11b72c448

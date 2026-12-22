@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reef Shift · The Great Barrier Reef in two summers</title>
+<style>
+:root{--ink:#0d3443;--muted:#486572;--blue:#006b91;--orange:#c14c14;--plum:#6a267d;--water:#d9e9eb;--rule:#bdcfd0;--paper:#faf9f3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}html[lang=en] [lang=zh-CN],html[lang=zh-CN] [lang=en]{display:none!important}
+main,article,footer{width:min(1100px,100%);padding:0 36px;margin:0 auto}
+header{background:#0d3242;color:#fff}nav,.spread,.controls,.legend,.mapTitles,.links,.numbers{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{min-height:72px;border-bottom:1px solid #ffffff47}.wordmark,.tag,nav,.legend,.mapTitles,.controls,label,.small,.section{font-size:13px;font-weight:650;letter-spacing:.01em}.wordmark{font-size:15px;letter-spacing:.11em}.wordmark i{display:inline-block;width:25px;height:13px;vertical-align:middle;border-top:3px solid #77d7e8;border-bottom:3px solid #fba45c;transform:skew(-24deg);margin-right:12px}
+nav .date{color:#c5d9df;font-variant-numeric:tabular-nums}button,select{color:inherit;font:inherit;border:1px solid #86a3a9;background:none;padding:8px 13px;border-radius:5px;cursor:pointer;font-weight:600;font-size:14px}button:hover,button:focus-visible{background:#d3eaed;color:var(--ink)}
+.hero{padding:34px 0 33px}.tag,.section{font-size:12px;text-transform:uppercase;letter-spacing:.12em}.tag{color:#8fd3e0}
+h1,h2,h3{font-family:Georgia,"Songti SC",serif;line-height:1.08;letter-spacing:-.035em;text-wrap:balance;font-weight:500}
+h1{font-size:clamp(40px,5.6vw,69px);margin:13px 0 16px}
+.hero p{font-size:clamp(17px,2vw,20px);color:#e3f0f3;max-width:914px;line-height:1.5;margin:0}
+h2{font-size:clamp(32px,4.2vw,46px);margin:9px 0 18px}h3{font-size:26px;margin:10px 0}html[lang=zh-CN] :is(h1,h2,h3){letter-spacing:0;line-height:1.25;font-weight:680}
+section{padding:35px 0;border-bottom:1px solid var(--rule)}section:first-child{padding-top:20px}.section{color:#006278}.controls{gap:9px;flex-wrap:wrap}
+.controls>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.controls label{margin-right:9px}
+#frame{max-width:100%;background:white}button.active{background:var(--ink);color:white;border-color:var(--ink)}
+.legend{gap:8px 20px;flex-wrap:wrap;justify-content:start;margin:16px 0 13px;font-weight:520}.legend span{display:flex;align-items:center;gap:6px}.legend i{display:inline-block;width:11px;height:11px;border-radius:50%}.sea{background:var(--water);border:1px solid #a4bec2;border-radius:7px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:1px}.map{min-width:0;position:relative;overflow:hidden}.map+.map{border-left:1px solid #93b4be}
+.mapTitles{position:absolute;top:12px;right:12px;background:#faf9f3f2;display:grid;gap:0;text-align:right;padding:7px 12px;border-radius:4px;pointer-events:none;line-height:1.3}
+.mapTitles strong{font-size:clamp(19px,3vw,29px);margin:2px 0}.mapTitles span{font-size:12px;font-weight:500}
+canvas{display:block;width:100%;aspect-ratio:420/500;cursor:crosshair}
+.readout{font-size:14px;color:#3e5962;padding:9px 0;min-height:40px;text-align:center}
+.numbers{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0;gap:0}.numbers>div{flex:1 1 0;padding:3px 22px;border-left:1px solid var(--rule)}
+.numbers>div:first-child{border:none;padding-left:0}.numbers b{display:block;font:600 clamp(22px,3.5vw,36px)/1.3 Georgia,"Songti SC",serif;letter-spacing:-.03em}
+.numbers span{font-size:14px;display:block;color:var(--muted)}#explain{margin:17px 0 0}
+p{max-width:830px;margin:10px 0 13px}.note,footer,.caption{font-size:14px;line-height:1.55;color:var(--muted)}.note{padding-left:15px;border-left:3px solid #5596a8}.caption{margin:12px 0}
+.framebox{display:grid;grid-template-columns:1fr 1fr;gap:42px;margin:22px 0}.framebox p{font-size:16px}
+.bar{display:flex;height:15px;overflow:hidden;background:#dae5e6;width:100%;border-radius:2px}.bar i{display:block}
+.comp{font-size:15px;font-weight:600;margin:12px 0 22px}.comp span{color:var(--muted);font-weight:500}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:15px}th,td{padding:11px 10px;border-bottom:1px solid var(--rule);vertical-align:middle}
+th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}th{font-size:13px;font-weight:620}
+thead tr{background:#e1ecec}thead th:first-child{padding-left:9px}thead th:last-child{padding-right:10px}
+.chart{display:grid;grid-template-columns:repeat(23,1fr);align-items:end;gap:4px;min-height:187px;margin:25px 0 0;border-bottom:1px solid var(--rule)}
+.tick{font-size:12px;position:relative;text-align:center;min-width:0}.tick i{display:block;width:100%;background:#6695a2;min-height:2px}.tick b{display:block;margin:0 0 2px;font-size:13px}.tick span{position:absolute;top:calc(100% + 4px);left:0;right:0}
+details{margin-top:17px;padding:12px 0;border-top:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:650;color:#0c6172}details p{font-size:15px}footer{padding-top:30px;padding-bottom:44px}a{color:#045b72;text-underline-offset:.16em}footer p{max-width:100%}
+@media(max-width:780px){main,article,footer{padding-left:18px;padding-right:18px}.hero{padding:26px 0 27px}.wordmark{font-size:12px}nav{min-height:58px}.numbers>div{padding:2px 9px}.numbers span{font-size:12px}.framebox{grid-template-columns:1fr;gap:6px}.controls>div{max-width:100%}.controls label{margin-right:2px}button,select{padding:7px 9px}.mapTitles{top:6px;right:6px;padding:4px 7px;font-size:11px}.mapTitles strong{font-size:17px}.mapTitles span{font-size:11px}.mapTitles .micro{display:none}.legend{font-size:12px;column-gap:12px}.chart{gap:2px}.tick b{font-size:10px}.tick span{font-size:11px}.tick:nth-child(even) span{display:none}th,td{padding:10px 4px;font-size:13px}}
+@media(max-width:540px){.date{display:none}.controls>div{width:100%}.controls label{font-size:12px}.controls button{font-size:13px;padding:7px 9px}select{font-size:13px}.wordmark{letter-spacing:.07em}.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}.sea{grid-template-columns:1fr}.map+.map{border:none;border-top:1px solid #9cbcc4}.mapTitles{right:8px;top:9px;padding:6px 10px;font-size:14px}.mapTitles strong{font-size:22px}.mapTitles span{font-size:13px}.readout{font-size:13px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:8px 0}.numbers>div:nth-child(odd){padding-left:0;border:none}.numbers b{font-size:25px}.tick b{font-size:0}.tick:nth-child(13) b,.tick:nth-child(17) b,.tick:nth-child(21) b{font-size:11px}.chart{gap:1px}.tick span{font-size:10px}th,td{font-size:12px}.controls select{max-width:78%}}
+h1[lang=zh-CN] span{display:block} @media(max-width:590px){h1[lang=zh-CN]{font-size:clamp(27px,9vw,43px)}.tick:nth-child(even) span{display:none}}
+@media print{.sea{break-inside:avoid}.controls,nav button,.readout{display:none}.mapTitles{right:6px;top:6px}.chart{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><header><article><nav><div class="wordmark"><i></i>REEF SHIFT</div><div class="date">NOAA CRW　/　21 DEC 2026</div><button id="toggle">简体中文</button></nav>
+<div class="hero"><div class="tag"><span lang="en">Great Barrier Reef　·　Australia　 /　Satellite analysis</span><span lang="zh-CN">澳大利亚大堡礁　/　卫星热压力分析</span></div>
+<h1 lang="en">Two summers, 1,056 km apart</h1><h1 lang="zh-CN"><span>两季高热压力区</span><span>南北相差 1,056 公里</span></h1>
+<p lang="en">The median latitude of Great Barrier Reef locations under severe heat stress was 9.5° farther north in 2024–25 than in 2023–24. Of 1,310 satellite cells that reached the threshold in either season, only <b>47</b> did so in both.</p>
+<p lang="zh-CN">与 2023–24 季相比，2024–25 季大堡礁达到高热压力阈值的网格，纬度中位数向北偏了 9.5°。两季合计有 1,310 个网格达到阈值，其中只有 <b>47 个</b>两季都达到。</p>
+</div></article></header>
+<main><section>
+<div class="controls"><div id="rule"><label><span lang="en">DHW (°C-weeks)</span><span lang="zh-CN">热压力（摄氏度周）</span></label></div>
+<div><label for="frame"><span lang="en">Sample</span><span lang="zh-CN">样本</span></label><select id="frame"></select></div></div>
+<div id="legend" class="legend"></div>
+<div class="sea">
+<div class="map"><canvas id="left" width="1260" height="1500" role="img" aria-label="2023–24"></canvas><div class="mapTitles" id="first"></div></div>
+<div class="map"><canvas id="right" width="1260" height="1500" role="img" aria-label="2024–25"></canvas><div class="mapTitles" id="second"></div></div>
+</div>
+<div class="readout" id="point"></div>
+<div id="stats" aria-live="polite" class="numbers"></div>
+<p id="explain"></p>
+<p class="caption" lang="en">The headline uses 2,317 ocean cells containing at least one mapped reef reference point and a seasonal peak of at least 8 °C-weeks. Each season starts on 1 July. The dashed lines mark median latitudes. Their separation describes the distribution of locations. It does not track a moving heatwave.</p>
+<p class="caption" lang="zh-CN">标题采用含礁体参考点的 2,317 个有效海洋网格，以单季峰值达到 8 摄氏度周为门槛。每季从 7 月 1 日开始。虚线标示纬度中位数，两线间距只描述地点的分布，不能当作同一股热浪的移动距离。</p>
+</section>
+<section><div class="section">01　/　<span lang="en">Reading the maps</span><span lang="zh-CN">如何理解这两幅图</span></div>
+<h2 lang="en">The threshold changes the story</h2><h2 lang="zh-CN">阈值不同，重叠程度就不同</h2>
+<p lang="en">NOAA’s Degree Heating Week (DHW) index adds up heat stress over 12 weeks. The same value can result from longer moderate heat or shorter intense heat. At 8 °C-weeks the risk of severe bleaching rises. A satellite reading alone cannot confirm bleaching or coral death.</p>
+<p lang="zh-CN">NOAA 的累积热压力指标 DHW 汇总过去 12 周的热压力。较长时间的中等高温和较短时间的强烈高温都可能产生相同数值。达到 8 摄氏度周时，严重白化的风险升高。只看卫星读数无法确认白化或死亡。</p>
+<div id="bars" class="framebox"></div>
+<p class="note" lang="en">The overlap percentage uses cells seen in either season as the denominator. Of the 526 cells reaching 8 in the second season, 47 had reached 8 in the first. That gives a different figure, 8.9%.</p>
+<p class="note" lang="zh-CN">重叠率的分母是两季至少一次达标的网格。若只看第二季达标的 526 个网格，前一季也达标的 47 个占 8.9%。</p>
+<p lang="en">Taking only March in each year reproduces exactly the same sets of 831 and 526 cells. Tightening the test to at least 28 days at or above 8 over each full season reduces the overlap to 13 of 1,143 cells. These days need not be consecutive.</p>
+<p lang="zh-CN">仅查看两年的 3 月，得到的仍是完全相同的 831 和 526 个网格。若要求一季内累计至少 28 天达到 8，重叠降至 1,143 个中的 13 个。这里不要求连续达标。</p>
+<h3 lang="en">Where the top tenth changes</h3><h3 lang="zh-CN">最热的十分之一会重复出现吗？</h3>
+<p lang="en">Ranking by seasonal peak DHW gives no repeat cells in the top tenth of the reference sample. Two alternative ways of matching satellite cells to mapped reefs give a small overlap. The result depends on the map boundary.</p>
+<p lang="zh-CN">在参考点样本中，按每季 DHW 峰值排名前 10% 的网格没有重复。换两种边界定义就会出现少数重复，不能把“零重复”推广到所有空间口径。</p>
+<div id="rank"></div>
+<p class="caption" lang="en">The top tenth includes every tie at the cutoff. Each cell counts once. A cell touching a reef polygon may contain very little reef. The figures do not measure coral area.</p>
+<p class="caption" lang="zh-CN">前 10% 纳入分界处的所有并列记录，每格计一次。一个与礁体相交的网格可能只包含很小一部分礁体。这里的比例不能代表珊瑚面积。</p>
+<h3 lang="en">A different result within latitude bands</h3><h3 lang="zh-CN">在同一纬度带内比较，结果会变</h3>
+<p lang="en">Divide the reef into one-degree latitude bands and rank reference cells separately within each band. The top tenth then contains 238 cells in the first season and 241 in the second. <b>69 appear in both.</b> The reef-wide ranking captures a large north–south difference. It can hide places that repeatedly rank high in their own part of the reef.</p>
+<p lang="zh-CN">将大堡礁每一度纬度划为一带，在各带内分别选出峰值最高的 10% 参考网格。两季分别选出 238 个和 241 个，<b>其中 69 个重复</b>。全区排名反映了明显的南北差异，但容易漏掉在当地连续两季都排在前列的网格。</p>
+<p class="note" lang="en">The choice of spatial scale also matters. Grouping the original grid into eight-by-eight blocks and counting any block with a reference cell reaching 8 gives 10.1% to 16.5% overlap across all 64 ways of shifting the grid origin. Different cells in one block can qualify in different seasons.</p>
+<p class="note" lang="zh-CN">网格大小也会影响结果。将原网格按 8×8 合并，只要块内有参考网格达到 8，整块就算达标。遍历 64 种起点，重叠率为 10.1% 至 16.5%。同一块里前后达标的可能是不同网格。</p></section>
+<section><div class="section">02　/　<span lang="en">23 heat seasons</span><span lang="zh-CN">23 个监测季</span></div>
+<h2 lang="en">A longer view of exposure</h2><h2 lang="zh-CN">把这两个夏季放回 23 年的记录</h2>
+<p id="yearNote"></p><div class="chart" id="chart"></div>
+<p style="margin-top:35px" id="history"></p>
+<p class="note" id="older"></p>
+<h3 lang="en">A short memory misses many repeat locations</h3><h3 lang="zh-CN">只看上一季，会漏掉多少曾经达标的地方</h3>
+<p lang="en">Of the 526 cells reaching 8 in 2024–25, only 47 had done so one season earlier. Extend that lookback to five seasons and the count rises to 325. At ten seasons it reaches 477. A low overlap between two summers can coexist with widespread repeat exposure over a decade.</p>
+<p lang="zh-CN">2024–25 季达到 8 的 526 个网格中，只有 47 个在上一季也达标。把回溯期拉长到五季，有 325 个曾达标。回溯十季时，这个数字达到 477 个。相邻两个夏季重叠很少，仍然可能有许多地点在十年内多次承受高热压力。</p>
+<p class="caption" lang="en">The three-versus-twenty comparison started with 52 snapshots per season. That sampling scheme found 607 cells. The daily reconstruction found 665. The three-season window ending in June 2025 ties the one ending in June 2026.</p>
+<p class="caption" lang="zh-CN">最初按每季 52 张周图比较最近三季与此前二十季，得到 607 个网格。逐日重算后为 665 个。把三季窗口提前一年，截至 2025 年 6 月的三季与其余二十季相比，也有 665 个。</p>
+<p lang="en">The <a href="https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2025-26">Australian Institute of Marine Science</a> describes less intense heat in 2025–26 than in the two preceding summers. Its field surveys measure coral condition. Here we measure satellite heat stress.</p>
+<p lang="zh-CN"><a href="https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2025-26">澳大利亚海洋科学研究所</a>也指出，2025–26 季的热压力弱于此前两个夏季。该机构的现场调查记录珊瑚状况，本分析聚焦卫星热压力。</p></section>
+<section><div class="section">03　/　<span lang="en">Audit trail</span><span lang="zh-CN">核查记录</span></div>
+<h2 lang="en">What the maps can tell us</h2><h2 lang="zh-CN">这份分析能说明什么</h2>
+<p lang="en">Three checks matter here. Some reef records share a pixel. The public archive has gaps. The two-season comparison emerged during an exploration of a longer record.</p>
+<p lang="zh-CN">读图时要注意三点。不同礁体可能落在同一格，公开档案中有缺日，两季对比来自对长期记录的探索。</p>
+<details open><summary><span lang="en">Five dates are missing in the two seasons</span><span lang="zh-CN">两个监测季缺少五张日图</span></summary>
+<p lang="en">The first season has 365 of 366 maps and the second has 361 of 365. The archive lacks 30 January, 4–6 July and 25 July 2024. Restricting both seasons to 360 identical month-day pairs leaves the 47 and 1,310 counts unchanged. An additional check bounds the missing values under the 84-day accumulation rule. It assumes nonnegative contributions, consistent processing and at most 0.02 °C-weeks of rounding or reporting error per map. Under those assumptions, no additional reference cell can reach 8 in either season.</p>
+<p lang="zh-CN">第一季有 366 天中的 365 张图，第二季有 365 天中的 361 张。缺少 2024 年 1 月 30 日、7 月 4 至 6 日和 7 月 25 日。只取两季都有记录的 360 个相同月日，47 和 1,310 两个计数均不变。另依据 84 日累积规则核算缺日上界，前提是每日贡献非负、处理方法一致、每张图误差不超过 0.02 摄氏度周。在这些前提下，补齐缺日不会增加任一季达到 8 的参考网格数。</p></details>
+<details><summary><span lang="en">From 3,862 mapped features to 2,317 ocean cells</span><span lang="zh-CN">从 3,862 条礁体记录到 2,317 个有效网格</span></summary>
+<p lang="en">Each reference coordinate maps to the closest grid center on the 0.05° grid. The 3,862 features yield 2,323 unique cells, six of which have no readings. Some reference coordinates lie outside their own polygon. Using only points inside their polygons gives 43 repeat cells among 1,218 that crossed 8. Using all valid intersecting cells instead gives 120 of 2,216. Nearby cells are correlated.</p>
+<p lang="zh-CN">把每个参考点分配到经纬度间隔为 0.05° 的最近网格中心，3,862 条记录对应 2,323 个不同网格，其中 6 个没有读数。部分参考点位于自身多边形之外。仅取多边形内的参考点，达到 8 摄氏度周的 1,218 个网格中有 43 个重复。若取全部与礁体相交的有效网格，2,216 个中有 120 个重复。邻近网格存在空间相关。</p></details>
+<details><summary><span lang="en">Scope and limits</span><span lang="zh-CN">范围与解释边界</span></summary>
+<p lang="en">The satellite product covers sea surface temperature near mapped reefs. Depth, currents, coral species and field conditions can change actual exposure. The analysis selected the two seasons after inspecting weekly summaries. This is an exploratory description of this region. It cannot establish cause, long-term recovery or a global trend.</p>
+<p lang="zh-CN">卫星产品反映礁区附近海表的情况。水深、海流、珊瑚物种与现场条件都可能影响实际暴露。研究在检视周快照后选取这两个监测季，属于区域性的探索分析，不能用于确定成因、长期恢复情况或全球趋势。</p></details></section>
+</main><footer>
+<p><b>Reef Shift　/　21 DEC 2026 UTC</b></p>
+<p><a href="https://pae-paha.pacioos.hawaii.edu/erddap/info/dhw_5km/index.html">NOAA Coral Reef Watch v3.1 · PacIOOS</a>　·　<a href="https://coralreefwatch.noaa.gov/product/5km/methodology.php">DHW methods</a>　·　<a href="https://researchdata.edu.au/great-barrier-reef-features/1730196">GBRMPA 2018 v1.4 · IMAS</a>　·　<a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/">Natural Earth</a></p>
+<p lang="en">Independent analysis. Data courtesy of NOAA Coral Reef Watch. Reef features adapted from the Great Barrier Reef Marine Park Authority under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. No endorsement implied.</p>
+<p lang="zh-CN">独立分析。热压力数据来自 NOAA Coral Reef Watch。大堡礁海洋公园管理局的礁体边界数据按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 整理使用。相关机构未为本分析背书。</p></footer>
+<script>
+const payload=__DATA__
+__CODE__
+</script></body></html>

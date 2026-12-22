@@ -1,0 +1,465 @@
+code,area,window_years,measure,peak_2024,peak_2026,shift,higher_by_5pct
+ALB,Albania,1,territorial,2014,2014,0,0
+ALB,Albania,1,consumption,2011,2011,0,0
+ALB,Albania,3,territorial,2013,2013,0,0
+ALB,Albania,3,consumption,2010,2010,0,0
+ARE,United Arab Emirates,1,territorial,2016,2016,0,0
+ARE,United Arab Emirates,1,consumption,2016,2015,-1,0
+ARE,United Arab Emirates,3,territorial,2016,2016,0,0
+ARE,United Arab Emirates,3,consumption,2015,2015,0,0
+ARG,Argentina,1,territorial,2022,2015,-7,0
+ARG,Argentina,1,consumption,2015,2015,0,0
+ARG,Argentina,3,territorial,2012,2015,3,0
+ARG,Argentina,3,consumption,2014,2014,0,0
+ARM,Armenia,1,territorial,1990,1990,0,0
+ARM,Armenia,1,consumption,2007,2007,0,0
+ARM,Armenia,3,territorial,1991,1991,0,0
+ARM,Armenia,3,consumption,2021,2021,0,0
+AUS,Australia,1,territorial,2019,2018,-1,0
+AUS,Australia,1,consumption,2012,2012,0,0
+AUS,Australia,3,territorial,2018,2018,0,0
+AUS,Australia,3,consumption,2011,2011,0,0
+AUT,Austria,1,territorial,2005,2005,0,0
+AUT,Austria,1,consumption,2006,2005,-1,0
+AUT,Austria,3,territorial,2004,2004,0,0
+AUT,Austria,3,consumption,2006,2005,-1,0
+AZE,Azerbaijan,1,territorial,1992,1992,0,0
+AZE,Azerbaijan,1,consumption,2004,2021,17,0
+AZE,Azerbaijan,3,territorial,1991,1991,0,0
+AZE,Azerbaijan,3,consumption,2021,2021,0,0
+BEL,Belgium,1,territorial,1998,1998,0,0
+BEL,Belgium,1,consumption,2007,2008,1,0
+BEL,Belgium,3,territorial,2003,2003,0,0
+BEL,Belgium,3,consumption,2007,2007,0,0
+BEN,Benin,1,territorial,2022,2022,0,0
+BEN,Benin,1,consumption,2011,2013,2,0
+BEN,Benin,3,territorial,2021,2021,0,0
+BEN,Benin,3,consumption,2012,2014,2,0
+BFA,Burkina Faso,1,territorial,2022,2022,0,0
+BFA,Burkina Faso,1,consumption,2022,2022,0,0
+BFA,Burkina Faso,3,territorial,2021,2021,0,0
+BFA,Burkina Faso,3,consumption,2021,2021,0,0
+BGD,Bangladesh,1,territorial,2022,2022,0,0
+BGD,Bangladesh,1,consumption,2022,2022,0,0
+BGD,Bangladesh,3,territorial,2021,2021,0,0
+BGD,Bangladesh,3,consumption,2021,2021,0,0
+BGR,Bulgaria,1,territorial,1990,1990,0,0
+BGR,Bulgaria,1,consumption,1990,1990,0,0
+BGR,Bulgaria,3,territorial,1991,1991,0,0
+BGR,Bulgaria,3,consumption,2007,2007,0,0
+BHR,Bahrain,1,territorial,2019,2022,3,0
+BHR,Bahrain,1,consumption,2020,2019,-1,0
+BHR,Bahrain,3,territorial,2020,2021,1,0
+BHR,Bahrain,3,consumption,2019,2019,0,0
+BLR,Belarus,1,territorial,1990,1990,0,0
+BLR,Belarus,1,consumption,1998,2018,20,1
+BLR,Belarus,3,territorial,1991,1991,0,0
+BLR,Belarus,3,consumption,2013,2018,5,0
+BOL,Bolivia,1,territorial,2019,2022,3,0
+BOL,Bolivia,1,consumption,2019,2022,3,0
+BOL,Bolivia,3,territorial,2018,2018,0,0
+BOL,Bolivia,3,consumption,2018,2018,0,0
+BRA,Brazil,1,territorial,2014,2014,0,0
+BRA,Brazil,1,consumption,2014,2014,0,0
+BRA,Brazil,3,territorial,2014,2014,0,0
+BRA,Brazil,3,consumption,2013,2014,1,0
+BRN,Brunei,1,territorial,2021,2022,1,0
+BRN,Brunei,1,consumption,2020,2011,-9,1
+BRN,Brunei,3,territorial,2021,2021,0,0
+BRN,Brunei,3,consumption,2020,2012,-8,1
+BWA,Botswana,1,territorial,2018,2018,0,0
+BWA,Botswana,1,consumption,2014,2014,0,0
+BWA,Botswana,3,territorial,2018,2018,0,0
+BWA,Botswana,3,consumption,2015,2021,6,0
+CAN,Canada,1,territorial,2007,2007,0,0
+CAN,Canada,1,consumption,2005,2010,5,0
+CAN,Canada,3,territorial,2007,2007,0,0
+CAN,Canada,3,consumption,2011,2011,0,0
+CHE,Switzerland,1,territorial,1991,1991,0,0
+CHE,Switzerland,1,consumption,2016,2012,-4,0
+CHE,Switzerland,3,territorial,2005,2005,0,0
+CHE,Switzerland,3,consumption,2015,2015,0,0
+CHL,Chile,1,territorial,2019,2019,0,0
+CHL,Chile,1,consumption,2019,2019,0,0
+CHL,Chile,3,territorial,2018,2018,0,0
+CHL,Chile,3,consumption,2018,2018,0,0
+CHN,China,1,territorial,2021,2022,1,0
+CHN,China,1,consumption,2021,2022,1,0
+CHN,China,3,territorial,2021,2021,0,0
+CHN,China,3,consumption,2021,2021,0,0
+CIV,Cote d'Ivoire,1,territorial,2021,2022,1,0
+CIV,Cote d'Ivoire,1,consumption,2022,2022,0,0
+CIV,Cote d'Ivoire,3,territorial,2021,2021,0,0
+CIV,Cote d'Ivoire,3,consumption,2021,2021,0,0
+CMR,Cameroon,1,territorial,2022,2016,-6,0
+CMR,Cameroon,1,consumption,2016,2016,0,0
+CMR,Cameroon,3,territorial,2016,2016,0,0
+CMR,Cameroon,3,consumption,2016,2016,0,0
+COL,Colombia,1,territorial,2022,2021,-1,0
+COL,Colombia,1,consumption,2015,2021,6,1
+COL,Colombia,3,territorial,2015,2020,5,0
+COL,Colombia,3,consumption,2015,2020,5,0
+CRI,Costa Rica,1,territorial,2017,2022,5,0
+CRI,Costa Rica,1,consumption,2018,2018,0,0
+CRI,Costa Rica,3,territorial,2017,2017,0,0
+CRI,Costa Rica,3,consumption,2018,2018,0,0
+CYP,Cyprus,1,territorial,2008,2008,0,0
+CYP,Cyprus,1,consumption,2008,2008,0,0
+CYP,Cyprus,3,territorial,2008,2008,0,0
+CYP,Cyprus,3,consumption,2007,2009,2,1
+CZE,Czechia,1,territorial,1990,1990,0,0
+CZE,Czechia,1,consumption,1990,1990,0,0
+CZE,Czechia,3,territorial,1991,1991,0,0
+CZE,Czechia,3,consumption,1991,1991,0,0
+DEU,Germany,1,territorial,1990,1990,0,0
+DEU,Germany,1,consumption,1992,1992,0,0
+DEU,Germany,3,territorial,1991,1991,0,0
+DEU,Germany,3,consumption,1991,1991,0,0
+DNK,Denmark,1,territorial,1996,1996,0,0
+DNK,Denmark,1,consumption,1996,1996,0,0
+DNK,Denmark,3,territorial,1996,1996,0,0
+DNK,Denmark,3,consumption,2007,2007,0,0
+DOM,Dominican Republic,1,territorial,2021,2022,1,0
+DOM,Dominican Republic,1,consumption,2010,2010,0,0
+DOM,Dominican Republic,3,territorial,2021,2021,0,0
+DOM,Dominican Republic,3,consumption,2011,2010,-1,0
+ECU,Ecuador,1,territorial,2014,2014,0,0
+ECU,Ecuador,1,consumption,2014,2014,0,0
+ECU,Ecuador,3,territorial,2014,2015,1,0
+ECU,Ecuador,3,consumption,2014,2014,0,0
+EGY,Egypt,1,territorial,2022,2021,-1,0
+EGY,Egypt,1,consumption,2021,2021,0,0
+EGY,Egypt,3,territorial,2018,2021,3,0
+EGY,Egypt,3,consumption,2021,2021,0,0
+ESP,Spain,1,territorial,2005,2005,0,0
+ESP,Spain,1,consumption,2007,2007,0,0
+ESP,Spain,3,territorial,2006,2006,0,0
+ESP,Spain,3,consumption,2006,2006,0,0
+EST,Estonia,1,territorial,1990,1990,0,0
+EST,Estonia,1,consumption,1990,1990,0,0
+EST,Estonia,3,territorial,1991,1991,0,0
+EST,Estonia,3,consumption,1991,1991,0,0
+ETH,Ethiopia,1,territorial,2019,2022,3,0
+ETH,Ethiopia,1,consumption,2019,2022,3,1
+ETH,Ethiopia,3,territorial,2020,2021,1,0
+ETH,Ethiopia,3,consumption,2020,2021,1,0
+FIN,Finland,1,territorial,2003,2003,0,0
+FIN,Finland,1,consumption,1992,1992,0,0
+FIN,Finland,3,territorial,2003,2003,0,0
+FIN,Finland,3,consumption,1993,1993,0,0
+FRA,France,1,territorial,1991,1991,0,0
+FRA,France,1,consumption,2005,2005,0,0
+FRA,France,3,territorial,2004,2004,0,0
+FRA,France,3,consumption,2006,2006,0,0
+GBR,United Kingdom,1,territorial,1991,1991,0,0
+GBR,United Kingdom,1,consumption,2004,2004,0,0
+GBR,United Kingdom,3,territorial,1991,1991,0,0
+GBR,United Kingdom,3,consumption,2005,2005,0,0
+GEO,Georgia,1,territorial,1990,1990,0,0
+GEO,Georgia,1,consumption,2021,2022,1,0
+GEO,Georgia,3,territorial,1991,1991,0,0
+GEO,Georgia,3,consumption,2021,2021,0,0
+GHA,Ghana,1,territorial,2021,2021,0,0
+GHA,Ghana,1,consumption,2021,2021,0,0
+GHA,Ghana,3,territorial,2021,2021,0,0
+GHA,Ghana,3,consumption,2021,2021,0,0
+GIN,Guinea,1,territorial,2020,2017,-3,1
+GIN,Guinea,1,consumption,2022,2017,-5,0
+GIN,Guinea,3,territorial,2021,2018,-3,0
+GIN,Guinea,3,consumption,2021,2018,-3,0
+GRC,Greece,1,territorial,2007,2007,0,0
+GRC,Greece,1,consumption,2002,2007,5,1
+GRC,Greece,3,territorial,2006,2006,0,0
+GRC,Greece,3,consumption,2001,2007,6,1
+GTM,Guatemala,1,territorial,2021,2021,0,0
+GTM,Guatemala,1,consumption,2021,2021,0,0
+GTM,Guatemala,3,territorial,2020,2020,0,0
+GTM,Guatemala,3,consumption,2021,2021,0,0
+HKG,Hong Kong,1,territorial,2014,2014,0,0
+HKG,Hong Kong,1,consumption,1997,2013,16,1
+HKG,Hong Kong,3,territorial,2013,2013,0,0
+HKG,Hong Kong,3,consumption,1996,2013,17,1
+HND,Honduras,1,territorial,2019,2022,3,1
+HND,Honduras,1,consumption,2013,2013,0,0
+HND,Honduras,3,territorial,2018,2021,3,0
+HND,Honduras,3,consumption,2014,2014,0,0
+HRV,Croatia,1,territorial,2007,2007,0,0
+HRV,Croatia,1,consumption,2008,2008,0,0
+HRV,Croatia,3,territorial,2007,2007,0,0
+HRV,Croatia,3,consumption,2007,2007,0,0
+HUN,Hungary,1,territorial,1990,1990,0,0
+HUN,Hungary,1,consumption,1992,2008,16,1
+HUN,Hungary,3,territorial,1991,1991,0,0
+HUN,Hungary,3,consumption,1991,2007,16,1
+IDN,Indonesia,1,territorial,2022,2022,0,0
+IDN,Indonesia,1,consumption,2022,2022,0,0
+IDN,Indonesia,3,territorial,2021,2021,0,0
+IDN,Indonesia,3,consumption,2021,2021,0,0
+IND,India,1,territorial,2022,2022,0,0
+IND,India,1,consumption,2022,2022,0,0
+IND,India,3,territorial,2021,2021,0,0
+IND,India,3,consumption,2021,2021,0,0
+IRL,Ireland,1,territorial,2005,2005,0,0
+IRL,Ireland,1,consumption,2005,2006,1,0
+IRL,Ireland,3,territorial,2006,2006,0,0
+IRL,Ireland,3,consumption,2006,2006,0,0
+IRN,Iran,1,territorial,2022,2021,-1,0
+IRN,Iran,1,consumption,2022,2021,-1,0
+IRN,Iran,3,territorial,2021,2021,0,0
+IRN,Iran,3,consumption,2021,2021,0,0
+ISR,Israel,1,territorial,2012,2012,0,0
+ISR,Israel,1,consumption,2008,2022,14,0
+ISR,Israel,3,territorial,2011,2011,0,0
+ISR,Israel,3,consumption,2011,2021,10,0
+ITA,Italy,1,territorial,2005,2005,0,0
+ITA,Italy,1,consumption,2006,2010,4,0
+ITA,Italy,3,territorial,2005,2005,0,0
+ITA,Italy,3,consumption,2006,2006,0,0
+JAM,Jamaica,1,territorial,2006,2006,0,0
+JAM,Jamaica,1,consumption,1998,1995,-3,1
+JAM,Jamaica,3,territorial,2007,2007,0,0
+JAM,Jamaica,3,consumption,1998,1994,-4,1
+JOR,Jordan,1,territorial,2014,2014,0,0
+JOR,Jordan,1,consumption,2014,2016,2,0
+JOR,Jordan,3,territorial,2015,2015,0,0
+JOR,Jordan,3,consumption,2014,2015,1,0
+JPN,Japan,1,territorial,2013,2013,0,0
+JPN,Japan,1,consumption,2012,2000,-12,0
+JPN,Japan,3,territorial,2012,2012,0,0
+JPN,Japan,3,consumption,2012,2001,-11,0
+KAZ,Kazakhstan,1,territorial,2018,2018,0,0
+KAZ,Kazakhstan,1,consumption,1990,2015,25,0
+KAZ,Kazakhstan,3,territorial,2017,2017,0,0
+KAZ,Kazakhstan,3,consumption,1991,2016,25,1
+KEN,Kenya,1,territorial,2021,2021,0,0
+KEN,Kenya,1,consumption,2021,2022,1,0
+KEN,Kenya,3,territorial,2021,2021,0,0
+KEN,Kenya,3,consumption,2021,2021,0,0
+KGZ,Kyrgyzstan,1,territorial,1990,1990,0,0
+KGZ,Kyrgyzstan,1,consumption,1990,1992,2,1
+KGZ,Kyrgyzstan,3,territorial,1991,1991,0,0
+KGZ,Kyrgyzstan,3,consumption,1991,1991,0,0
+KHM,Cambodia,1,territorial,2022,2022,0,0
+KHM,Cambodia,1,consumption,2020,2022,2,0
+KHM,Cambodia,3,territorial,2021,2021,0,0
+KHM,Cambodia,3,consumption,2021,2021,0,0
+KOR,South Korea,1,territorial,2018,2018,0,0
+KOR,South Korea,1,consumption,2018,2018,0,0
+KOR,South Korea,3,territorial,2018,2018,0,0
+KOR,South Korea,3,consumption,2018,2018,0,0
+KWT,Kuwait,1,territorial,1991,1991,0,0
+KWT,Kuwait,1,consumption,2016,2022,6,0
+KWT,Kuwait,3,territorial,1992,1992,0,0
+KWT,Kuwait,3,consumption,2017,2016,-1,0
+LAO,Laos,1,territorial,2022,2022,0,0
+LAO,Laos,1,consumption,2022,2018,-4,1
+LAO,Laos,3,territorial,2021,2021,0,0
+LAO,Laos,3,consumption,2021,2018,-3,1
+LKA,Sri Lanka,1,territorial,2021,2016,-5,0
+LKA,Sri Lanka,1,consumption,2021,2021,0,0
+LKA,Sri Lanka,3,territorial,2017,2017,0,0
+LKA,Sri Lanka,3,consumption,2021,2021,0,0
+LTU,Lithuania,1,territorial,1991,1991,0,0
+LTU,Lithuania,1,consumption,1992,1992,0,0
+LTU,Lithuania,3,territorial,1991,1991,0,0
+LTU,Lithuania,3,consumption,1991,1991,0,0
+LUX,Luxembourg,1,territorial,1991,1991,0,0
+LUX,Luxembourg,1,consumption,2008,2008,0,0
+LUX,Luxembourg,3,territorial,1992,1992,0,0
+LUX,Luxembourg,3,consumption,2007,2005,-2,0
+LVA,Latvia,1,territorial,1990,1990,0,0
+LVA,Latvia,1,consumption,1990,1990,0,0
+LVA,Latvia,3,territorial,1991,1991,0,0
+LVA,Latvia,3,consumption,1991,1991,0,0
+MAR,Morocco,1,territorial,2021,2021,0,0
+MAR,Morocco,1,consumption,2021,2021,0,0
+MAR,Morocco,3,territorial,2021,2021,0,0
+MAR,Morocco,3,consumption,2020,2020,0,0
+MDG,Madagascar,1,territorial,2021,2021,0,0
+MDG,Madagascar,1,consumption,2021,2021,0,0
+MDG,Madagascar,3,territorial,2021,2021,0,0
+MDG,Madagascar,3,consumption,2021,2021,0,0
+MEX,Mexico,1,territorial,2012,2012,0,0
+MEX,Mexico,1,consumption,2013,2013,0,0
+MEX,Mexico,3,territorial,2013,2013,0,0
+MEX,Mexico,3,consumption,2013,2013,0,0
+MLT,Malta,1,territorial,2003,2003,0,0
+MLT,Malta,1,consumption,2022,2018,-4,0
+MLT,Malta,3,territorial,2003,2003,0,0
+MLT,Malta,3,consumption,2021,2019,-2,0
+MNG,Mongolia,1,territorial,2019,2021,2,0
+MNG,Mongolia,1,consumption,2013,2021,8,1
+MNG,Mongolia,3,territorial,2019,2021,2,0
+MNG,Mongolia,3,consumption,2019,2021,2,0
+MOZ,Mozambique,1,territorial,2016,2022,6,0
+MOZ,Mozambique,1,consumption,2014,2014,0,0
+MOZ,Mozambique,3,territorial,2015,2021,6,0
+MOZ,Mozambique,3,consumption,2015,2015,0,0
+MUS,Mauritius,1,territorial,2017,2017,0,0
+MUS,Mauritius,1,consumption,2019,2022,3,0
+MUS,Mauritius,3,territorial,2018,2018,0,0
+MUS,Mauritius,3,consumption,2018,2021,3,0
+MWI,Malawi,1,territorial,2021,2020,-1,1
+MWI,Malawi,1,consumption,2021,2022,1,0
+MWI,Malawi,3,territorial,2021,2021,0,0
+MWI,Malawi,3,consumption,2021,2021,0,0
+MYS,Malaysia,1,territorial,2022,2022,0,0
+MYS,Malaysia,1,consumption,2022,2022,0,0
+MYS,Malaysia,3,territorial,2021,2021,0,0
+MYS,Malaysia,3,consumption,2021,2021,0,0
+NGA,Nigeria,1,territorial,2021,2021,0,0
+NGA,Nigeria,1,consumption,2021,2021,0,0
+NGA,Nigeria,3,territorial,2020,2021,1,0
+NGA,Nigeria,3,consumption,2021,2021,0,0
+NIC,Nicaragua,1,territorial,2017,2022,5,0
+NIC,Nicaragua,1,consumption,2016,2016,0,0
+NIC,Nicaragua,3,territorial,2016,2016,0,0
+NIC,Nicaragua,3,consumption,2016,2016,0,0
+NLD,Netherlands,1,territorial,1996,2010,14,0
+NLD,Netherlands,1,consumption,1992,2006,14,0
+NLD,Netherlands,3,territorial,2004,2004,0,0
+NLD,Netherlands,3,consumption,1993,2010,17,1
+NPL,Nepal,1,territorial,2022,2021,-1,0
+NPL,Nepal,1,consumption,2022,2022,0,0
+NPL,Nepal,3,territorial,2021,2021,0,0
+NPL,Nepal,3,consumption,2021,2021,0,0
+NZL,New Zealand,1,territorial,2008,2008,0,0
+NZL,New Zealand,1,consumption,2005,2005,0,0
+NZL,New Zealand,3,territorial,2007,2007,0,0
+NZL,New Zealand,3,consumption,2006,2006,0,0
+OMN,Oman,1,territorial,2022,2022,0,0
+OMN,Oman,1,consumption,2021,2022,1,0
+OMN,Oman,3,territorial,2021,2021,0,0
+OMN,Oman,3,consumption,2021,2021,0,0
+PAK,Pakistan,1,territorial,2021,2021,0,0
+PAK,Pakistan,1,consumption,2021,2021,0,0
+PAK,Pakistan,3,territorial,2021,2020,-1,0
+PAK,Pakistan,3,consumption,2021,2020,-1,0
+PER,Peru,1,territorial,2019,2022,3,1
+PER,Peru,1,consumption,2019,2022,3,0
+PER,Peru,3,territorial,2018,2018,0,0
+PER,Peru,3,consumption,2018,2018,0,0
+PHL,Philippines,1,territorial,2022,2022,0,0
+PHL,Philippines,1,consumption,2022,2022,0,0
+PHL,Philippines,3,territorial,2018,2021,3,0
+PHL,Philippines,3,consumption,2021,2021,0,0
+POL,Poland,1,territorial,1996,1996,0,0
+POL,Poland,1,consumption,1992,1992,0,0
+POL,Poland,3,territorial,1991,1991,0,0
+POL,Poland,3,consumption,1992,1992,0,0
+PRT,Portugal,1,territorial,2005,2005,0,0
+PRT,Portugal,1,consumption,2005,2005,0,0
+PRT,Portugal,3,territorial,2005,2005,0,0
+PRT,Portugal,3,consumption,2006,2006,0,0
+PRY,Paraguay,1,territorial,2018,2018,0,0
+PRY,Paraguay,1,consumption,2022,2021,-1,0
+PRY,Paraguay,3,territorial,2018,2018,0,0
+PRY,Paraguay,3,consumption,2021,2021,0,0
+QAT,Qatar,1,territorial,2022,2022,0,0
+QAT,Qatar,1,consumption,2020,2020,0,0
+QAT,Qatar,3,territorial,2021,2021,0,0
+QAT,Qatar,3,consumption,2020,2019,-1,0
+ROU,Romania,1,territorial,1990,1990,0,0
+ROU,Romania,1,consumption,1990,1990,0,0
+ROU,Romania,3,territorial,1991,1991,0,0
+ROU,Romania,3,consumption,1991,1991,0,0
+RUS,Russia,1,territorial,1990,1990,0,0
+RUS,Russia,1,consumption,1991,1991,0,0
+RUS,Russia,3,territorial,1991,1991,0,0
+RUS,Russia,3,consumption,1991,1991,0,0
+RWA,Rwanda,1,territorial,2021,2022,1,1
+RWA,Rwanda,1,consumption,2021,2022,1,0
+RWA,Rwanda,3,territorial,2021,2021,0,0
+RWA,Rwanda,3,consumption,2021,2021,0,0
+SAU,Saudi Arabia,1,territorial,2022,2019,-3,1
+SAU,Saudi Arabia,1,consumption,2022,2021,-1,0
+SAU,Saudi Arabia,3,territorial,2021,2020,-1,0
+SAU,Saudi Arabia,3,consumption,2021,2020,-1,0
+SEN,Senegal,1,territorial,2019,2022,3,0
+SEN,Senegal,1,consumption,2021,2022,1,0
+SEN,Senegal,3,territorial,2020,2021,1,0
+SEN,Senegal,3,consumption,2021,2021,0,0
+SGP,Singapore,1,territorial,1994,1994,0,0
+SGP,Singapore,1,consumption,2013,2013,0,0
+SGP,Singapore,3,territorial,1993,1998,5,0
+SGP,Singapore,3,consumption,2012,2012,0,0
+SLV,El Salvador,1,territorial,2022,2022,0,0
+SLV,El Salvador,1,consumption,2022,2022,0,0
+SLV,El Salvador,3,territorial,2021,2021,0,0
+SLV,El Salvador,3,consumption,2021,2021,0,0
+SVK,Slovakia,1,territorial,1990,1990,0,0
+SVK,Slovakia,1,consumption,1990,1990,0,0
+SVK,Slovakia,3,territorial,1991,1991,0,0
+SVK,Slovakia,3,consumption,1991,1991,0,0
+SVN,Slovenia,1,territorial,2008,2008,0,0
+SVN,Slovenia,1,consumption,2008,2008,0,0
+SVN,Slovenia,3,territorial,2007,2007,0,0
+SVN,Slovenia,3,consumption,2007,2007,0,0
+SWE,Sweden,1,territorial,1996,1996,0,0
+SWE,Sweden,1,consumption,1992,1992,0,0
+SWE,Sweden,3,territorial,1995,1995,0,0
+SWE,Sweden,3,consumption,2006,1991,-15,0
+TGO,Togo,1,territorial,2022,2020,-2,0
+TGO,Togo,1,consumption,2022,2022,0,0
+TGO,Togo,3,territorial,2021,2021,0,0
+TGO,Togo,3,consumption,2021,2021,0,0
+THA,Thailand,1,territorial,2018,2018,0,0
+THA,Thailand,1,consumption,2022,2022,0,0
+THA,Thailand,3,territorial,2017,2017,0,0
+THA,Thailand,3,consumption,2021,2021,0,0
+TJK,Tajikistan,1,territorial,1990,1990,0,0
+TJK,Tajikistan,1,consumption,2014,2014,0,0
+TJK,Tajikistan,3,territorial,1991,1991,0,0
+TJK,Tajikistan,3,consumption,2015,2015,0,0
+TTO,Trinidad and Tobago,1,territorial,2010,2011,1,0
+TTO,Trinidad and Tobago,1,consumption,2016,2016,0,0
+TTO,Trinidad and Tobago,3,territorial,2011,2011,0,0
+TTO,Trinidad and Tobago,3,consumption,2016,2016,0,0
+TUN,Tunisia,1,territorial,2022,2017,-5,0
+TUN,Tunisia,1,consumption,2021,2021,0,0
+TUN,Tunisia,3,territorial,2016,2016,0,0
+TUN,Tunisia,3,consumption,2021,2020,-1,0
+TUR,Turkey,1,territorial,2021,2021,0,0
+TUR,Turkey,1,consumption,2017,2017,0,0
+TUR,Turkey,3,territorial,2021,2021,0,0
+TUR,Turkey,3,consumption,2017,2017,0,0
+TWN,Taiwan,1,territorial,2017,2017,0,0
+TWN,Taiwan,1,consumption,2004,2004,0,0
+TWN,Taiwan,3,territorial,2017,2017,0,0
+TWN,Taiwan,3,consumption,2005,2005,0,0
+TZA,Tanzania,1,territorial,2021,2022,1,0
+TZA,Tanzania,1,consumption,2021,2022,1,0
+TZA,Tanzania,3,territorial,2021,2021,0,0
+TZA,Tanzania,3,consumption,2021,2021,0,0
+UGA,Uganda,1,territorial,2021,2021,0,0
+UGA,Uganda,1,consumption,2021,2022,1,0
+UGA,Uganda,3,territorial,2020,2021,1,0
+UGA,Uganda,3,consumption,2021,2021,0,0
+UKR,Ukraine,1,territorial,1990,1990,0,0
+UKR,Ukraine,1,consumption,1990,1990,0,0
+UKR,Ukraine,3,territorial,1991,1991,0,0
+UKR,Ukraine,3,consumption,1991,1991,0,0
+URY,Uruguay,1,territorial,2012,2012,0,0
+URY,Uruguay,1,consumption,2012,2012,0,0
+URY,Uruguay,3,territorial,2012,2012,0,0
+URY,Uruguay,3,consumption,2012,2012,0,0
+USA,United States,1,territorial,2005,2005,0,0
+USA,United States,1,consumption,2005,2005,0,0
+USA,United States,3,territorial,2006,2006,0,0
+USA,United States,3,consumption,2006,2005,-1,0
+VNM,Vietnam,1,territorial,2020,2020,0,0
+VNM,Vietnam,1,consumption,2020,2020,0,0
+VNM,Vietnam,3,territorial,2020,2020,0,0
+VNM,Vietnam,3,consumption,2020,2020,0,0
+ZAF,South Africa,1,territorial,2008,2008,0,0
+ZAF,South Africa,1,consumption,2012,1997,-15,1
+ZAF,South Africa,3,territorial,2008,2009,1,0
+ZAF,South Africa,3,consumption,2013,1998,-15,1
+ZMB,Zambia,1,territorial,2020,2022,2,1
+ZMB,Zambia,1,consumption,2019,2022,3,0
+ZMB,Zambia,3,territorial,2020,2021,1,0
+ZMB,Zambia,3,consumption,2018,2018,0,0
+ZWE,Zimbabwe,1,territorial,1994,1994,0,0
+ZWE,Zimbabwe,1,consumption,1990,2022,32,1
+ZWE,Zimbabwe,3,territorial,1993,1993,0,0
+ZWE,Zimbabwe,3,consumption,1991,2021,30,0

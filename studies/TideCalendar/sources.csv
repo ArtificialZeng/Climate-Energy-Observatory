@@ -1,0 +1,9 @@
+name,url,sha256
+hn_metric.txt,https://psmsl.org/data/obtaining/met.monthly.data/1442.metdata,9ec7a4d87c445d6fbec345e17770aaf2e98746847b2c1373af3344225220be1e
+kr_metric.txt,https://psmsl.org/data/obtaining/met.monthly.data/518.metdata,be648c10a1f7b3c020ceb6a263787cd34307247164a813343b29bd26f829c2f7
+dailyKR.csv,"https://uhslc.soest.hawaii.edu/erddap/tabledap/global_daily_rqds.csv?time,sea_level,uhslc_id,record_id&uhslc_id=350",bfa85d127e4520d266ced15e97ab3d0e82bc89aeb63ea15363b4fe1e6e96023f
+fdKR.csv,"https://uhslc.soest.hawaii.edu/erddap/tabledap/global_daily_fast.csv?time,sea_level,uhslc_id&uhslc_id=350",0db86a22b70c2f33fd0f0a73b3660dbbabb36fa0e7379edd03c7cb51b3c134b4
+jpstations,https://www.data.jma.go.jp/kaiyou/db/tide/sea_lev_var/station_history.php,a1db1fc8c911e108a7f3d72336e066f53fdde0688f2ace561b376ecef3326bb4
+kr0,https://www.data.jma.go.jp/kaiyou/db/tide/sea_lev_var/sea_lev_var_his.php?stn=KR,bf50cd70e203591b8ddb40e46f49b75ecb739ade185d7176b90733c2befa35b3
+HN.html,https://www.data.jma.go.jp/kaiyou/db/tide/sea_lev_var/sea_lev_var_his.php?stn=HN,84e599a95d3f1ac192929827f264c6ddce3aed4ebc9f05e0265deff69b6d6ba6
+rlr_monthly.zip,https://psmsl.org/data/obtaining/rlr.monthly.data/rlr_monthly.zip,9be7692d3cc218c8d1af9d65aaf7d869bd9d70ec153bc1f2fd3174b42698e9da

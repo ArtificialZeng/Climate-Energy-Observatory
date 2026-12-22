@@ -1,0 +1,8 @@
+source,edition,file,url,sha256
+owid,2024,owid2024.csv,https://raw.githubusercontent.com/owid/co2-data/c67340b1f482f61b3c342a191ff4c6ecfc065266/owid-co2-data.csv,f659db45a92b7cd295e950c4ee9733104000a331657a96e630e00e1ec95076ca
+owid,2025,owid2025.csv,https://raw.githubusercontent.com/owid/co2-data/a499dd34c1372468f2335a370c5dd13cc3a72d90/owid-co2-data.csv,5f36ddd3ec7799f30d0223d0b447b512b17f7e7e1652cd9c10890eb8bc4eaaed
+owid,2026,owid2026.csv,https://raw.githubusercontent.com/owid/co2-data/e830f0992c29d9d587330ac6c076a149315bc5a1/owid-co2-data.csv,300fb68fe6b0d514ed7f5cf773df77d7e24a495438d84b76e2f39eba1584a0f7
+owid,catalog,catalog.csv,https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv,573b5a366028d9a5e8667ad8911602c9b09091908c0b7e6e80b5f8964553cd6d
+zenodo,2026,zen2026v11.csv,https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat.csv/content,51981027f2de992ed824c21f40a93784dc618db9348755d0c6e67441c921d30a
+zenodo,2025,zen2025v15.csv,https://zenodo.org/api/records/17417124/files/GCB2025v15_MtCO2_flat.csv/content,20650c19b394d91b6b31cddff2fbc9508bcdbbed7c3f93660336f2f655f367ff
+zenodo,2024,zen2024v18.csv,https://zenodo.org/api/records/14106218/files/GCB2024v18_MtCO2_flat.csv/content,fdd271c93e6fa40b84571645acfaee06299012f1ab6c044ee130180b89bc3463

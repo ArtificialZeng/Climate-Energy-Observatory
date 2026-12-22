@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Carbon balances · National accounts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#132e36;font:17px/1.56 system-ui,-apple-system,sans-serif}main,nav{max-width:1100px;margin:auto;padding:0 34px}nav,.row,.tabs,header,footer{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}nav{padding-block:22px;border-bottom:1px solid #bbc8c4;font-size:14px;font-weight:700}a{color:#005e62;text-underline-offset:4px}button,select{font:inherit;color:inherit;border:1px solid #9cafac;background:#fffef8;padding:8px 14px;border-radius:7px;cursor:pointer;max-width:100%}button:hover,button.active{background:#123843;color:white}button:focus-visible,select:focus-visible{outline:3px solid #cb5e26}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Songti SC",serif;font-weight:500;letter-spacing:-.04em;line-height:1.07;text-wrap:balance}h1{font-size:clamp(41px,6vw,76px);margin:14px 0 19px}h2{font-size:clamp(32px,4vw,48px);margin:12px 0 18px}h3{font-size:22px;line-height:1.28}section{padding:42px 0;border-top:1px solid #bbc8c4}p{max-width:810px;margin:12px 0}header{padding:46px 0 33px;display:block}small,.note,footer{font-size:14px;line-height:1.6;color:#465e61}.kicker{font-size:12px;letter-spacing:.14em;color:#006457;font-weight:750;text-transform:uppercase}.lead{font-size:clamp(18px,2vw,22px);max-width:880px}main{padding-bottom:50px}.box{border-radius:14px;padding:26px;background:#fffef9;border:1px solid #c8d1c9;margin:16px 0 22px}.cases{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin-bottom:18px}.cases button{font-size:14px;padding:10px 3px;line-height:1.36}.cases b{display:block;font-size:17px}.neg{color:#a23516}.pos{color:#00685d}.axis{position:relative;width:100%;height:15px;margin:10px 0 17px;background:#ecefe8}.axis:before{position:absolute;left:50%;top:-4px;height:23px;width:1px;background:#385356;content:""}.axis div{height:100%;position:absolute;border-radius:2px}.scale{font-size:13px;color:#496469;padding-top:20px}.metric{font-size:clamp(21px,3vw,32px);font-weight:670;letter-spacing:-.02em}.tabs{justify-content:flex-start}.tabs select{font-size:15px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}.cards div{border-top:1px solid #b2bfba;padding-top:10px}.cards b{font-size:20px;display:block}.cards span{display:block;font-size:13px;color:#536569}table{width:100%;font-size:15px;border-spacing:0;white-space:nowrap;text-align:right}td,th{border-bottom:1px solid #d9dfd6;padding:11px 10px}td:first-child,th:first-child{text-align:left}th{color:#365358;font-weight:600;background:#eef2ec}td:first-child{font-weight:600}td:first-child,th:first-child{position:sticky;left:0;background-color:#f9f9f1}.scroll{overflow:auto;margin:16px 0}.row,table,.cards{font-variant-numeric:tabular-nums}.marked{background:#fbe3d0}.feature{background:#153c45;color:#fff;padding:23px 26px;border-radius:13px;max-width:100%;margin:20px 0}.feature .kicker{color:#99e7c8}details{font-size:15px;padding:14px 0;border-bottom:1px solid #bbc8c4}summary{cursor:pointer;font-weight:700}footer{padding-top:25px;justify-content:flex-start}html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}html[lang=zh] h1,html[lang=zh] h2{letter-spacing:0;line-height:1.23}html[lang=zh] p{line-height:1.8}
+@media(max-width:720px){main,nav{padding-inline:17px}header,section{padding-block:28px}.box{padding:15px}.cases{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:1fr;gap:6px}.cards div{display:flex;align-items:center;justify-content:space-between;gap:6px}.cards b{font-size:16px}.cards span{font-size:12px}.cards small{font-size:12px}.tabs{gap:6px}.tabs select{max-width:100%;padding:8px}.row{gap:5px}.metric{font-size:23px}h3{font-size:19px}table{font-size:14px}td,th{padding:8px}.feature{padding:17px}nav{font-size:12px}nav button{font-size:14px}}
+</style>
+<nav><span>AI4SCIENCE &nbsp; / &nbsp; <span lang="en">Carbon accounts</span><span lang="zh">碳排放核算</span></span><button id="language">中文</button></nav>
+<main><header><div class="kicker">Global Carbon Budget &nbsp;·&nbsp; 2026 v0.1 &nbsp; / &nbsp; 22 Dec 2026</div>
+<h1 lang="en">One workbook. Two directions for carbon trade.</h1><h1 lang="zh">同一本碳排放账，<br>为什么进出口方向相反？</h1>
+<p class="lead" lang="en">Seven entries for four economies point to net exports in one calculation and net imports in another. All seven are in the 2023 and 2024 estimates. Select a case to trace it to three spreadsheet cells.</p><p class="lead" lang="zh">阿根廷、牙买加、马来西亚和阿曼共有七条记录，按一种算法是净出口，按另一种却是净进口。七条都对应 2023 或 2024 年。选一行即可核对原表。</p>
+</header>
+<div id="cases" class="cases"></div>
+<div class="box"><div class="row"><h3 id="name"></h3><div class="tabs"><select aria-label="Economy / 经济体" id="economy"></select><select aria-label="Year / 年份" id="year"></select></div></div>
+<div id="bars" aria-live="polite"></div><div class="cards" id="inputs"></div>
+<p class="note" lang="en">Each card shows the sheet and Excel cell. Source units are million tonnes of carbon. Values shown here use the workbook’s multiplier of 3.664 to give million tonnes of CO₂ (MtCO₂). Both bars use the same scale within a case. The scale resets on selection.</p>
+<p class="note" lang="zh">上方表名与编号对应 Excel 工作表及单元格。原始单位是百万吨碳，按原表要求乘 3.664 换成百万吨 CO₂。同一案例的两条柱共用刻度，切换后刻度会调整。</p></div>
+<section>
+<div class="kicker" lang="en">01 &nbsp; / &nbsp; Where the numbers diverge</div><div class="kicker" lang="zh">01 &nbsp; / &nbsp; 差异出现在哪里</div>
+<h2 lang="en">In 2024, four directions change. Twenty-six gaps exceed a million tonnes.</h2><h2 lang="zh">2024 年有四个经济体方向相反，<br>另一个问题是差多少。</h2>
+<p lang="en">A large discrepancy can leave the direction unchanged. China has the largest 2024 gap at 86.58 MtCO₂, with both methods indicating net exports. Jamaica changes direction even though the gap is just 0.90 MtCO₂.</p>
+<p lang="zh">2024 年，26 个经济体的差额绝对值超过 100 万吨 CO₂。中国的差额最大，达到 8,658 万吨，两种算法均指向净出口。牙买加只差约 90 万吨，方向却相反。</p>
+<div class="scroll" id="years"></div>
+<p class="note" lang="en">2026 workbook, matched national rows only. Gaps are absolute. The threshold of 0.002 MtCO₂ (2,000 tonnes) checks numerical agreement. It does not measure scientific uncertainty. Of the seven sign conflicts, four clear 1 MtCO₂ on both sides, Argentina and Malaysia in both years.</p>
+<p class="note" lang="zh">2026 版中三表齐全的国家或地区。差额取绝对值。0.002 百万吨即 2,000 吨，只是核对数值的容差，不能代表科学不确定性。阿根廷、马来西亚各有两条记录在两种算法下的绝对值都超过百万吨。</p>
+<div class="feature"><div class="kicker" lang="en">Independent arithmetic · Shared source</div><div class="kicker" lang="zh">两套复算 · 数据同源</div>
+<p lang="en">For all 360 matches in 2022–24, the territorial sheet agrees with the cited Zenodo fossil totals. The trade series published by Our World in Data agrees with consumption minus territorial emissions. Both checks use the same 0.002 MtCO₂ tolerance.</p>
+<p lang="zh">在 2022 至 2024 年的 360 条记录中，属地表均能与 Zenodo 化石排放总量对上。Our World in Data 的贸易净额则全部与消费减属地相符。两项核对均允许 2,000 吨的数值差。</p></div>
+<p lang="en">For Malaysia in 2024, the consumption and transfer sheets together imply a territorial baseline of 286.815 MtCO₂. The actual territorial sheet gives 300.173. The file does not resolve why. Different input vintages or allocation rules are possibilities to check with the compilers. These gaps cannot be added to global emissions.</p>
+<p lang="zh">把马来西亚 2024 年的消费量和原表转移量相加，反推的属地基数是 286.815 百万吨，原表却列出 300.173 百万吨。是否采用不同版本的基数或分配规则，仍需编制方解释。不能把差额加到全球排放量上。</p>
+<details open><summary lang="en">Do the discrepancies cancel across the sample?</summary><summary lang="zh">加总以后，分歧会相互抵消吗？</summary>
+<p lang="en">Across the same 120 economies in 2024, subtraction gives net exports of 64.742 MtCO₂ while negated transfers give net imports of 47.779 MtCO₂. In 2023 the two balances are −50.870 and +60.982. Both results persist using the 119 economies with complete records in all 35 years.</p>
+<p lang="zh">2024 年，同样 120 个经济体合计，消费减属地为净出口 6,474 万吨 CO₂，转移量取负则为净进口 4,778 万吨。2023 年两值分别为 −5,087 万吨和 +6,098 万吨。改用 35 年数据齐全的 119 个经济体，两年仍然都反号。</p>
+<p lang="en">Leaving out one economy at a time keeps opposite signs in 98 of 120 tests in 2024. Removing China is one of the 22 exceptions. These are sample subtotals. The separate World row balances.</p>
+<p lang="zh">2024 年逐一剔除，120 次中有 98 次仍然反号。另 22 次包括单独剔除中国。这些数字只描述样本小计，单列的世界合计行仍然平衡。</p></details>
+<details><summary lang="en">How was the transfer sign chosen?</summary><summary lang="zh">为什么要对转移量取负？</summary>
+<p lang="en">The consumption sheet identifies territorial emissions as its reference. We use positive values for net imports of emissions embodied in goods and services. With that convention, subtracting territorial emissions from consumption agrees with the negative of the transfer column within 0.002 MtCO₂ for every matched row in the 2024 and 2025 releases. The sign convention is inferred from these comparisons.</p><p lang="zh">消费表将属地排放列为参照。本文把商品和服务中隐含排放的净进口记为正值。2024、2025 两版共 8,012 条匹配记录，消费减属地均与转移量取负后的数值相符，差距不超过 2,000 吨。符号约定由此推断。</p></details>
+<details><summary lang="en">Four editions, two different questions</summary><summary lang="zh">四个版本，两种不同的对比</summary>
+<p lang="en">We checked 16,025 matched rows across the 2023–26 releases. In release order, 94, 0, 0 and 184 rows exceed the tolerance. Only the last release has opposing signs. This differs from comparing revisions across releases. For 116 economies from 1990 to 2022, all three calculations reproduce the same 312 historical sign changes between the 2024 and 2026 releases.</p><p lang="zh">2023 至 2026 四版有 16,025 条可比记录，各版超过容差的有 94、0、0 和 184 条，仅末版出现相反方向。跨版本另算，固定 116 个经济体和 1990 至 2022 年，OWID、原表相减、转移取负都能重现 2024 与 2026 两版之间完全相同的 312 条变号。</p></details>
+</section>
+<section><div class="kicker" lang="en">02 &nbsp; / &nbsp; A separate test of land-use accounting</div><div class="kicker" lang="zh">02 &nbsp; / &nbsp; 另一项核对 · 土地利用变化排放</div>
+<h2 lang="en">Hold the models fixed and nine sign changes become two.</h2><h2 lang="zh">固定模型后，九个变号只剩两个。</h2>
+<p lang="en">For cumulative land-use change emissions over 1990–2022, nine of 197 economies switch sign between two Our World in Data releases. Its 2026 release changed from BLUE to the mean of BLUE, OSCAR and LUCE. Applying either rule to both releases leaves only North Korea and Sweden switching sign.</p>
+<p lang="zh">把 1990 至 2022 年的土地利用变化排放逐年相加，197 个经济体中有 9 个在 OWID 两版之间变号。2026 版将 BLUE 单模型改为 BLUE、OSCAR、LUCE 的平均值。固定任一规则后，只有朝鲜和瑞典仍然变号。</p>
+<div class="box"><div class="row"><h3 id="landname"></h3><div class="tabs"><select id="location" aria-label="Land / 土地"></select><select id="start" aria-label="Start / 起点"></select></div></div>
+<div class="scroll" id="totals"></div>
+<p class="note" lang="en">Cumulative MtCO₂ through 2022. Negative values mean net removal in this component alone. The three individual models show how much they disagree. Select a different period to see the limits of the result.</p><p class="note" lang="zh">单位为截至 2022 年累计百万吨 CO₂。负数仅表示土地利用变化这个分项的净吸收，不能解读为整个经济体已实现碳中和。切换起点可查看时间范围的影响。</p></div>
+<div class="scroll" id="windows"></div>
+<p lang="en">Kazakhstan and Uzbekistan meet the same test in all four windows. The published comparison changes sign while neither fixed rule does. This is a sensitivity test of the reporting choice. It does not decide which model is closer to reality.</p>
+<p lang="zh">四个窗口中都符合这一特征的只有哈萨克斯坦和乌兹别克斯坦。两地在发布值之间变号，而固定任一口径就不变号。这个检验衡量结果对核算选择的敏感程度，不能裁定哪个模型更接近实际。</p>
+</section><section><h3 lang="en">Sources and replication</h3><h3 lang="zh">来源和复算</h3>
+<p lang="en">Open the accompanying evidence ZIP for data, source addresses, checksums and Python scripts. All comparisons use matching names or codes and data years. Missing cells stay missing. These are exploratory checks of published data.</p>
+<p lang="zh">配套证据包内有数据、单元格、来源、文件指纹和复算脚本。全部按名称或代码和数据年配对，缺失保留为空。本文是对公开数据的探索性复核。</p>
+<footer><a href="https://meta.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw">ICOS · v0.1</a><a href="https://globalcarbonbudget.org/download/3703/?tmstv=1793961822">GCB 2026 · XLSX</a><a href="https://globalcarbonbudget.org/archive/">GCB archive</a><a href="https://zenodo.org/records/23667912">Zenodo · 2026v11</a><a href="https://github.com/owid/co2-data/blob/e830f0992c29d9d587330ac6c076a149315bc5a1/README.md#changelog">OWID · changelog</a><a href="https://doi.org/10.5194/bg-9-3247-2012">Peters et al.</a></footer></section></main>
+<script>
+const data=@@data@@
+const el=k=>document.getElementById(k),iso=el('economy'),yr=el('year'),land=el('location'),start=el('start')
+let zh=location.hash==='#zh',t=(en,cn)=>zh?cn:en
+const n=(x,k=3,s=true)=>(s&&+x>0?'+':'')+(+x).toLocaleString('en-US',{minimumFractionDigits:k,maximumFractionDigits:k}).replace('-','−')
+const label=i=>i+' · '+(zh&&({MYS:'马来西亚',ARG:'阿根廷',OMN:'阿曼',JAM:'牙买加',CHN:'中国',KAZ:'哈萨克斯坦',UZB:'乌兹别克斯坦',SWE:'瑞典',PRK:'朝鲜',ARE:'阿联酋',FJI:'斐济',LBN:'黎巴嫩',LVA:'拉脱维亚',SAU:'沙特阿拉伯'})[i]||data.names[i])
+const options=(sel,arr,format,init)=>{let old=sel.value;sel.replaceChildren(...arr.map(x=>new Option(format(x),x)));sel.value=arr.includes(old)?old:init||arr[0]}
+const distinct=m=>[...new Set(m.map(r=>r[0]))].sort()
+const html=(id,v)=>el(id).innerHTML=v
+const cases=data.balance.filter(r=>+r[8])
+function table(id,headers,body){html(id,'<table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+body.map(a=>'<tr>'+a.map(d=>'<td>'+d+'</td>').join('')+'</tr>').join('')+'</tbody></table>')}
+function trade(){
+ const all=data.balance.filter(r=>r[0]===iso.value).reverse()
+ options(yr,all.map(r=>r[1]),x=>x)
+ const a=all.find(r=>r[1]===yr.value)
+ el('name').textContent=label(a[0])+' · '+a[1]
+ html('cases',cases.map((r,i)=>'<button class="'+(a===r?'active':'')+'" aria-pressed="'+(a===r)+'" aria-label="'+label(r[0])+' '+r[1]+'" data-idx="'+i+'"><b>'+r[0]+'</b>'+r[1]+'</button>').join(''))
+ const max=Math.max(Math.abs(+a[5]),Math.abs(+a[6]),.00001)*1.07
+ function bar(name,v){let pos=v>=0,w=50*Math.abs(v)/max
+ return '<div class="row"><b>'+name+'</b><span class="metric '+(pos?'pos':'neg')+'">'+n(v)+' <small>MtCO₂</small></span></div><div class="axis"><div style="background:'+(pos?'#087769':'#be4721')+';width:'+w+'%;left:'+(pos?50:50-w)+'%"></div></div>'}
+ html('bars','<div class="row scale"><span>← '+t('Net exports','净出口')+'</span><span>'+t('Net imports','净进口')+' →</span></div>'+bar(t('Consumption − territorial','消费排放 − 属地排放'),+a[5])+bar(t('Transfer × (−1)','转移量 × (−1)'),+a[6])+'<div class="row"><strong>'+ (+a[8]?t('Opposite signs','方向相反'):Math.min(Math.abs(a[5]),Math.abs(a[6]))===0?t('Includes zero','含零值'):t('Same direction','方向相同'))+'</strong><span>'+t('Absolute gap','差额绝对值')+' <b>'+n(Math.abs(a[7]),3,false)+' MtCO₂</b></span></div>')
+ html('inputs',['Territorial Emissions','Consumption Emissions','Emissions Transfers'].map((s,i)=>'<div><span>'+s+'</span><b>'+n(+a[2+i],6,false)+'</b><small>'+a[i+9]+' · MtCO₂</small></div>').join(''))
+}
+el('cases').onclick=e=>{const b=e.target.closest('button');if(!b)return;let r=cases[b.dataset.idx];iso.value=r[0];trade();yr.value=r[1];trade();el('cases').querySelector('.active').focus({preventScroll:true})}
+function calc(){
+ const r=data.land.find(a=>a[0]===land.value&&a[1]===start.value)
+ el('landname').textContent=label(r[0])+' · '+r[1]+'–22'
+ table('totals',[t('Series','核算方法'),t('2024 edition','2024 版'),t('2026 edition','2026 版'),t('Sign switch','变号')],[t('Published','发布值'),'BLUE',t('Three-model mean','三模型均值'),'OSCAR','LUCE'].map((m,i)=>{let u=r[2+2*i],v=r[3+2*i];return [m,n(u,2),n(v,2),u*v<0?'<b class="neg">'+t('Yes','是')+'</b>':t('No','否')]}))
+ el('windows').querySelectorAll('tbody tr').forEach(r=>r.classList.toggle('marked',r.cells[0].innerText.startsWith(start.value)))
+}
+function draw(){
+ document.documentElement.lang=zh?'zh':'en';el('language').textContent=t('中文','English')
+ options(iso,distinct(data.balance),label,'MYS');options(land,distinct(data.land),label,'KAZ');options(start,data.windows.map(r=>r[0]),v=>v+'–2022','1990')
+ const f=data.yearly,pre=f.slice(0,-3)
+ table('years',[t('Years','数据年'),t('Rows','记录数'),'> 0.002 Mt','> 1 Mt',t('Opposite','相反方向')],[['1990–2021',pre.reduce((a,v)=>a+(+v[1]),0),0,0,0],...f.slice(-3).map(r=>r.slice(0,5))])
+ table('windows',[t('Period','时期'),t('Published flips','发布值变号'),'BLUE',t('Mean of three','三模型均值'),t('Published only','仅发布值变号')],data.windows.map(r=>[r[0]+'–2022',...r.slice(1)]))
+ trade();calc()
+}
+iso.onchange=yr.onchange=trade;land.onchange=start.onchange=calc;el('language').onclick=()=>{location.hash=zh?'en':'zh'};window.onhashchange=()=>{zh=location.hash==='#zh';draw()};draw()
+</script></html>
