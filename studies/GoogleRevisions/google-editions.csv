@@ -1,0 +1,26 @@
+report_edition,data_year,reported_total_tCO2e,target_boundary_tCO2e,metric,comparability_zh
+2022,2019,12529953,NA,"Total (Scope 1, 2 [market-based], and 3 [total])",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且精确至个位，未纳制冷剂逸散及Scope 3类别3/5/8（Scope 3仅分差旅通勤与其他）；无全公司目标总量（另列窄口径运营排放及碳信用抵销后归零）
+2022,2020,10326109,NA,"Total (Scope 1, 2 [market-based], and 3 [total])",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且精确至个位，未纳制冷剂逸散及Scope 3类别3/5/8；无全公司目标总量（另列窄口径运营排放及碳信用抵销后归零）
+2022,2021,11371205,NA,"Total (Scope 1, 2 [market-based], and 3 [total])",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且精确至个位，未纳制冷剂逸散及Scope 3类别3/5/8；当期部分指标获有限鉴证；无全公司目标总量（另列窄口径运营排放及碳信用抵销后归零）
+2023,2019,12528000,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且改为百位取整，Scope 3拆分类别2/4/6/7与Other致合计较2022版少2000，仍缺制冷剂逸散及类别3/5/8；无全公司目标总量（另列窄口径运营排放及抵销后归零）
+2023,2020,10322100,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且百位取整，Scope 3拆分部分类别致合计较2022版少4000，仍缺制冷剂逸散及类别3/5/8；无全公司目标总量（另列窄口径运营排放及抵销后归零）
+2023,2021,11371200,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且百位取整（较2022版仅差5公吨取整尾差），仍缺制冷剂逸散及Scope 3类别3/5/8；无全公司目标总量（另列窄口径运营排放及抵销后归零）
+2023,2022,10183400,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径；表内未标GHGP-aligned，采用市场法Scope 2且百位取整，仍缺制冷剂逸散及Scope 3类别3/5/8；当期部分指标获有限鉴证；无全公司目标总量（另列窄口径运营排放及抵销后归零）
+2024,2019,9671400,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径（过渡重列）；表内未标GHGP-aligned，采用市场法Scope 2；扩界纳入制冷剂逸散及Scope 3类别3/5、单列类别1并改用LCA与供应商数据大幅重算基准年（Scope 1与市场法Scope 2获有限鉴证），仍缺类别8；取消抵销归零行，未设目标总量
+2024,2020,8567200,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径（过渡重列）；表内未标GHGP-aligned，采用市场法Scope 2；同步扩界纳入制冷剂逸散及Scope 3类别3/5、单列类别1并按LCA与供应商数据重算，仍缺类别8；取消抵销归零行，未设目标总量
+2024,2021,10775200,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径（过渡重列）；表内未标GHGP-aligned，采用市场法Scope 2；同步扩界纳入制冷剂逸散及Scope 3类别3/5、单列类别1并按LCA与供应商数据重算，仍缺类别8；取消抵销归零行，未设目标总量
+2024,2022,12617400,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径（过渡重列）；表内未标GHGP-aligned，采用市场法Scope 2；扩界新增Scope 3类别3/5并按LCA与供应商数据重算（较2023版上调2434000），仍缺类别8；取消抵销归零行，未设目标总量
+2024,2023,14314800,NA,"Total emissions: Scope 1, 2 (market-based), and 3 (total)",旧口径（过渡重列）；表内未标GHGP-aligned，采用市场法Scope 2；含制冷剂逸散及Scope 3类别1至7与Other合并项，仍缺类别8；当期部分指标获有限鉴证；取消抵销归零行，未设目标总量
+2025,2019,9867800,7661800,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，取消Other行改为合并披露类别2与类别11并重算历史值；首次增设SBTi目标口径总量（剔除类别1与类别2边界外排放共2206000）
+2025,2020,8737400,6682400,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，合并披露类别2与类别11并重算历史值；增设SBTi目标口径总量（剔除类别1与类别2边界外排放共2055000）
+2025,2021,10520600,8066600,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，合并披露类别2与类别11并重算历史值；增设SBTi目标口径总量（剔除类别1与类别2边界外排放共2454000）
+2025,2022,11900300,8994300,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，合并披露类别2与类别11并重算历史值；增设SBTi目标口径总量（剔除类别1与类别2边界外排放共2906000）
+2025,2023,14296800,10375800,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，合并披露类别2与类别11并微调重算历史值；增设SBTi目标口径总量（剔除类别1与类别2边界外排放共3921000）
+2025,2024,15185200,11547200,"Total emissions: Scope 1, 2 (market-based), and 3 (total) / Total ambition-based emissions",准新口径（表内未直接标GHGP-aligned，仍缺Scope 3类别8）；采用市场法Scope 2，当期部分指标获有限鉴证；含SBTi目标口径总量（剔除类别1与类别2边界外排放共3638000）
+2026,2019,10354500,8002500,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8（上游租赁资产）并联动重算Scope 1/2/3历史值；目标口径剔除类别1及类别2/11边界外排放2352000（Scope 3市场工具扣减为0）
+2026,2020,9369400,7152400,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8并联动重算历史值；目标口径剔除类别1及类别2/11边界外排放2217000（Scope 3市场工具扣减为0）
+2026,2021,11159000,8462000,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8并联动重算历史值；目标口径剔除类别1及类别2/11边界外排放2697000（Scope 3市场工具扣减为0）
+2026,2022,12598600,9558600,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8并联动重算历史值；目标口径剔除类别1及类别2/11边界外排放3040000（Scope 3市场工具扣减为0）
+2026,2023,14920100,10906100,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8并联动重算历史值；目标口径剔除类别1及类别2/11边界外排放4014000（Scope 3市场工具扣减为0）
+2026,2024,15937300,12233300,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2；新增Scope 3类别8并联动重算历史值；目标口径剔除类别1及类别2/11边界外排放3704000（Scope 3市场工具扣减为0）
+2026,2025,18847100,14473100,Total emissions - GHGP-aligned emissions / Total emissions - Ambition-based emissions,现行双轨口径；表内明确标GHGP-aligned，采用市场法Scope 2，当期指标获有限鉴证；目标口径除剔除边界外排放4251000外，首次扣减Scope 3市场工具（EACs与SAFc）共123000，与2019-2024年零扣减存在细微差异

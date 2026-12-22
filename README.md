@@ -2,9 +2,26 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Temperature records and corporate disclosures
+
+**22 studies** · The regional comparison extends the existing Scope 2 study. All eight links below lead to source notes and comparison tables.
+
+| Study | One finding | Records |
+| --- | --- | --- |
+| [When a cool year beats an earlier record](studies/TemperatureThreshold/README.md) | In 71 of 194 locations, the coolest annual mean in 2016–25 exceeded the warmest in 1961–90. Saudi Arabia’s gap was about 0.97°C. | [9](studies/TemperatureThreshold/README.md#r052) |
+| [How large was Google’s increase in electricity use?](studies/ElectricityScale/README.md) | Google’s global increase of 11,872.7 GWh in 2025 exceeded the combined 8,664.912 GWh of final electricity consumption in Malta and Cyprus. | [6](studies/ElectricityScale/README.md#r055) |
+| [What data centers report about water](studies/WaterFootprints/README.md) | The five largest named sites were in the US. They consumed 4.713 billion US gallons, 44.79% of Google’s global data center total. | [6](studies/WaterFootprints/README.md#r085) |
+| [Google and residential water use in Council Bluffs](studies/CouncilBluffs/README.md) | Google’s reported withdrawals were 1.21, 1.22, 1.36 and 1.67 times the utility’s metered residential use in 2022–25. The four-year difference was about 1.527 billion US gallons. | [3](studies/CouncilBluffs/README.md#r091) |
+| [Purchased electricity across accounting methods](studies/ScopeCompare/README.md) | Asia accounted for 74.17% of Microsoft’s FY2025 market-based Scope 2 net increase. North America accounted for 54.87% under the location-based method. | [2](studies/ScopeCompare/README.md#r094) |
+| [Electricity, water and emissions at Meta sites](studies/MetaSites/README.md) | All 18 increased electricity use in 2025. Only Clonee and Odense also reduced both water withdrawals and location-based Scope 2 emissions. | [3](studies/MetaSites/README.md#r095) |
+| [How a restatement changed Meta’s emissions trend](studies/MetaRevisions/README.md) | Meta’s 2023–24 market-based Scope 2 series went from a reported 18.09% decline to a 33.22% increase after restatement. The endpoints changed from 1,658 and 1,358 to 5,912 and 7,876 tCO₂e. | [2](studies/MetaRevisions/README.md#r099) |
+| [Five editions of Google’s emissions history](studies/GoogleRevisions/README.md) | Reading 2019 and 2022 directly from Google’s 2023 report gives an apparent 18.71% decline. The 2024 edition restated the same interval as a 30.46% increase. | [2](studies/GoogleRevisions/README.md#r101) |
+
+[Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
+
 ## Data center electricity and corporate emissions
 
-**15 studies in this collection** · Hourly matching describes electricity use at data centers. Scope 2 accounts cover entire companies.
+Hourly matching describes electricity use at data centers. Scope 2 accounts cover entire companies.
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
@@ -17,7 +34,7 @@ Compare revised electricity data, repeated satellite detections and two temperat
 
 ![Climate and energy](overview.svg)
 
-**15 studies** · Start with a topic. Several carbon studies examine the same workbook. Their results are related.
+Start with a topic. Several carbon studies examine the same workbook. Their results are related.
 
 ### Carbon accounting
 

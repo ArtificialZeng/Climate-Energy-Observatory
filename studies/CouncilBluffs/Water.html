@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google 在爱荷华州一地的取水量，超过当地水司全部住宅用水量</title>
+<style>
+*{box-sizing:border-box}
+body,h2,ul,p{margin:0}
+body{background:#f2ece1;color:#151d1c;font:15px/1.5 system-ui,"PingFang SC",sans-serif;padding:clamp(10px,3vw,26px)}
+main{max-width:650px;margin:0 auto;background:#faf6ee;border:1px solid #dcd3c2;border-top:4px solid #0f5c63;padding:clamp(16px,4vw,28px)}
+header,.m{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+header{align-items:center}
+.mut{font-size:.8rem;color:#4e5856}
+button{background:0;border:1.5px solid #0f5c63;color:#0f5c63;border-radius:4px;padding:5px 10px;min-height:34px;font:700 .8rem/1 system-ui;cursor:pointer;white-space:nowrap}
+button:hover{background:#0f5c6314}
+:focus-visible{outline:2px solid #0f5c63;outline-offset:2px}
+[lang=zh-CN] .bz,[lang=en] .be{border-bottom:2px solid}
+h1{font:700 clamp(1.26rem,3.5vw,1.65rem)/1.32 "Songti SC","Noto Serif CJK SC",Georgia,serif;margin:13px 0 16px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding:12px 0;border-block:1px solid #dcd3c2;margin-bottom:18px}
+.big,.v{font-weight:800;font-variant-numeric:tabular-nums;color:#0f5c63}
+.big{font-size:clamp(2.4rem,7vw,3.3rem);line-height:1}
+.note{flex:1 1 200px;font-size:.86rem;color:#4e5856}
+.ax{border-left:2px solid #151d1c;padding:2px 0}
+.r+.r{margin-top:16px}
+.m{padding-left:10px;margin-bottom:6px}
+.l{font-weight:600;line-height:1.35}
+.v{font-size:clamp(1.2rem,3.5vw,1.48rem);line-height:1.1}
+.cp{color:#964e2f}
+svg{display:block;width:100%;height:26px;background:#e8e0d1}
+.sub{margin-top:8px;text-align:right}
+aside{margin-top:18px;background:#efe7d7;border-left:4px solid #b06544;padding:12px 14px}
+h2{margin-bottom:6px;font-size:.86rem;color:#964e2f}
+ul{padding-left:18px;font-size:.85rem}
+li+li{margin-top:5px}
+footer{margin-top:15px;padding-top:11px;border-top:1px solid #dcd3c2}
+footer p+p{margin-top:3px}
+.v{white-space:nowrap} @media(max-width:490px){.m{flex-wrap:wrap;gap:4px}.l{flex-basis:100%}.hero{gap:8px}header .mut{max-width:66%}}</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mut">2025 · <span data-e="million US gallons">百万美制加仑</span> · Council Bluffs, Iowa</div>
+<button type="button" id="b" aria-label="Switch to English" aria-pressed="false"><span class="be">EN</span> / <span class="bz">中文</span></button>
+</header>
+<h1 id="h" data-e="In Council Bluffs, Google data centers drew more water than the utility’s residential customers combined">Google 在爱荷华州一地的取水量，超过当地水司全部住宅用水量</h1>
+<div class="hero">
+<div class="big">1.67×</div>
+<div class="note" data-e="Google’s reported withdrawals compared with the utility’s total metered residential use">Google 当地数据中心取水量是水司全部住宅账户计量用水量的 1.67 倍。</div>
+</div>
+<section aria-labelledby="h">
+<div class="ax">
+<div class="r">
+<div class="m"><span class="l" data-e="Google data center water withdrawals in Council Bluffs">Google 在 Council Bluffs 的数据中心取水量</span><span class="v">1,746.4</span></div>
+<svg viewBox="0 0 1746.4 26" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="1746.4" height="26" fill="#0f5c63"/></svg>
+</div>
+<div class="r">
+<div class="m"><span class="l" data-e="Local utility metered water use across all residential accounts">当地水司全部住宅账户计量用水量</span><span class="v cp">1,047.724</span></div>
+<svg viewBox="0 0 1746.4 26" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="1047.724" height="26" fill="#b06544"/></svg>
+</div>
+</div>
+<p class="mut sub" data-e="Million US gallons">单位为百万美制加仑</p>
+</section>
+<aside>
+<h2 data-e="How to read this comparison">怎样读这两个数字</h2>
+<ul>
+<li><span data-e="Corporate and utility reports use distinct boundaries and definitions.">两份年报统计的范围不同。住宅用水只涵盖这家水司的住宅账户。</span></li>
+<li><span data-e="Company withdrawals cannot be equated with utility deliveries to one client.">企业取水量不能等同于水司向单一客户的供水量。</span></li>
+<li><span data-e="This comparison does not establish shortages or household net consumption.">住宅计量用水和居民净耗水有区别。仅凭这项比较无法判断当地是否缺水。</span></li>
+</ul>
+</aside>
+<footer class="mut">
+<p><span data-e="Sources · ">来源　</span>Google 2026 Environmental Report p.97 · Council Bluffs Water Works 2025 Annual Report p.15</p>
+<p data-e="Gemini reported these figures. They have not been independently recalculated.">数字由 Gemini 报告，未独立复算。</p>
+</footer>
+</main>
+<script>
+var b=document.getElementById('b');
+b.onclick=function(){
+  var r=document.documentElement,e=r.lang!=='en',t;
+  r.lang=e?'en':'zh-CN';
+  document.querySelectorAll('[data-e]').forEach(function(n){t=n.textContent;n.textContent=n.dataset.e;n.dataset.e=t});
+  document.title=document.getElementById('h').textContent;
+  b.setAttribute('aria-pressed',e);
+  b.setAttribute('aria-label',e?'切换为中文':'Switch to English');
+};
+</script>
+</body>
+</html>

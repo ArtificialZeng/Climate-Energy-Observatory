@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google 一年新增的用电量有多大？</title>
+  <style>
+    :root {
+      --bg-page: #f3f2ee;
+      --bg-card: #ffffff;
+      --bg-tabs: #f6f5f2;
+      --bg-tab-hover: #efede8;
+      --bg-tab-active: #fff6f0;
+      --ink-primary: #141821;
+      --ink-secondary: #3f4654;
+      --ink-muted: #687080;
+      --line-strong: #141821;
+      --line-subtle: #e4e2db;
+      --line-grid: #dedcd4;
+      --line-zero: #8b93a2;
+      --bar1: #1b4fd8;
+      --bar1-ink: #153eab;
+      --bar2: #c45516;
+      --bar2-border: #d96b2b;
+      --bar2-ink: #9e410c;
+      --value-gutter: 108px;
+      --bar-height: 28px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 12px;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .chart-card {
+      position: relative;
+      width: 100%;
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 18px 16px 16px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--line-subtle);
+      border-top: 3px solid var(--line-strong);
+      border-radius: 2px;
+      box-shadow: 0 1px 3px rgba(20, 24, 33, 0.04);
+    }
+
+    .sr-radio {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+      opacity: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      pointer-events: none;
+    }
+
+    .chart-header {
+      margin: 0 0 14px;
+    }
+
+    .chart-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.32;
+      letter-spacing: -0.01em;
+      color: var(--ink-primary);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 6px;
+      background-color: var(--bg-tabs);
+      border: 1px solid var(--line-subtle);
+      border-radius: 6px;
+    }
+
+    .tab {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 48px;
+      padding: 7px 9px;
+      background-color: transparent;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      color: var(--ink-secondary);
+      font-size: 0.78125rem;
+      font-weight: 500;
+      line-height: 1.35;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tab:hover {
+      background-color: var(--bg-tab-hover);
+      color: var(--ink-primary);
+    }
+
+    .tab::before {
+      content: "";
+      flex: 0 0 8px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1.5px solid #9aa2b1;
+      background-color: transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .tab-text {
+      display: block;
+      min-width: 0;
+    }
+
+    .nw {
+      white-space: nowrap;
+    }
+
+    #tab-1:checked ~ .tabs label[for="tab-1"],
+    #tab-2:checked ~ .tabs label[for="tab-2"],
+    #tab-3:checked ~ .tabs label[for="tab-3"],
+    #tab-4:checked ~ .tabs label[for="tab-4"] {
+      background-color: var(--bg-tab-active);
+      border-color: var(--bar2-border);
+      color: var(--bar2-ink);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(196, 85, 22, 0.08);
+    }
+
+    #tab-1:checked ~ .tabs label[for="tab-1"]::before,
+    #tab-2:checked ~ .tabs label[for="tab-2"]::before,
+    #tab-3:checked ~ .tabs label[for="tab-3"]::before,
+    #tab-4:checked ~ .tabs label[for="tab-4"]::before {
+      background-color: var(--bar2);
+      border-color: var(--bar2);
+      transform: scale(1.08);
+    }
+
+    #tab-1:focus-visible ~ .tabs label[for="tab-1"],
+    #tab-2:focus-visible ~ .tabs label[for="tab-2"],
+    #tab-3:focus-visible ~ .tabs label[for="tab-3"],
+    #tab-4:focus-visible ~ .tabs label[for="tab-4"] {
+      outline: 2px solid var(--bar2);
+      outline-offset: 2px;
+    }
+
+    .plot-wrap {
+      position: relative;
+      margin: 0 0 16px;
+    }
+
+    .axis-scale {
+      position: relative;
+      width: calc(100% - var(--value-gutter));
+      height: 20px;
+      margin-bottom: 4px;
+      font-size: 0.71875rem;
+      font-variant-numeric: tabular-nums lining-nums;
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      color: var(--ink-muted);
+    }
+
+    .tick {
+      position: absolute;
+      top: 0;
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+
+    .tick-0 {
+      left: 0%;
+      transform: translateX(0);
+    }
+
+    .tick-3000 {
+      left: 25%;
+      transform: translateX(-50%);
+    }
+
+    .tick-6000 {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .tick-9000 {
+      left: 75%;
+      transform: translateX(-50%);
+    }
+
+    .tick-12000 {
+      left: 100%;
+      transform: translateX(-2.7ch);
+    }
+
+    .bars-stage {
+      position: relative;
+      padding: 8px 0 10px;
+    }
+
+    .grid-lines {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: calc(100% - var(--value-gutter));
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .grid-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 0;
+      border-left: 1px dashed var(--line-grid);
+    }
+
+    .grid-line-0 {
+      left: 0%;
+      border-left: 1.5px solid var(--line-zero);
+    }
+
+    .grid-line-3000 {
+      left: 25%;
+    }
+
+    .grid-line-6000 {
+      left: 50%;
+    }
+
+    .grid-line-9000 {
+      left: 75%;
+    }
+
+    .grid-line-12000 {
+      left: 100%;
+    }
+
+    .bar-group {
+      position: relative;
+      z-index: 1;
+    }
+
+    .bar-group + .bar-group,
+    .bar-group + .cmp-slot {
+      margin-top: 16px;
+    }
+
+    .cmp-slot {
+      position: relative;
+      z-index: 1;
+    }
+
+    .bar-caption {
+      margin: 0 0 6px;
+      font-size: 0.84375rem;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--ink-primary);
+    }
+
+    .bar-caption-text {
+      display: inline;
+      padding: 1px 4px 1px 0;
+      background-color: var(--bg-card);
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .bar-track {
+      position: relative;
+      width: calc(100% - var(--value-gutter));
+      height: var(--bar-height);
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 0 3px 3px 0;
+    }
+
+    .bar-fill--primary {
+      width: calc(11872.7 / 12000 * 100%);
+      background-color: var(--bar1);
+    }
+
+    .bar-fill--secondary {
+      background-color: var(--bar2);
+      transform-origin: left center;
+      animation: bar-reveal 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .bar-value {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      padding: 1px 3px;
+      background-color: var(--bg-card);
+      border-radius: 2px;
+      white-space: nowrap;
+      font-size: 0.78125rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums lining-nums;
+      font-feature-settings: "tnum" 1, "lnum" 1;
+      line-height: 1.2;
+    }
+
+    .bar-value--primary {
+      left: calc(11872.7 / 12000 * 100% + 6px);
+      color: var(--bar1-ink);
+    }
+
+    .bar-value--secondary {
+      color: var(--bar2-ink);
+      animation: label-fade 0.2s ease-out;
+    }
+
+    .cmp-panel {
+      display: none;
+    }
+
+    .cmp-panel-1 .bar-fill--secondary {
+      width: calc(7246.537 / 12000 * 100%);
+    }
+
+    .cmp-panel-1 .bar-value--secondary {
+      left: calc(7246.537 / 12000 * 100% + 6px);
+    }
+
+    .cmp-panel-2 .bar-fill--secondary {
+      width: calc(8664.912 / 12000 * 100%);
+    }
+
+    .cmp-panel-2 .bar-value--secondary {
+      left: calc(8664.912 / 12000 * 100% + 6px);
+    }
+
+    .cmp-panel-3 .bar-fill--secondary {
+      width: calc(8120.986 / 12000 * 100%);
+    }
+
+    .cmp-panel-3 .bar-value--secondary {
+      left: calc(8120.986 / 12000 * 100% + 6px);
+    }
+
+    .cmp-panel-4 .bar-fill--secondary {
+      width: calc(8834.693 / 12000 * 100%);
+    }
+
+    .cmp-panel-4 .bar-value--secondary {
+      left: calc(8834.693 / 12000 * 100% + 6px);
+    }
+
+    #tab-1:checked ~ .plot-wrap .cmp-panel-1,
+    #tab-2:checked ~ .plot-wrap .cmp-panel-2,
+    #tab-3:checked ~ .plot-wrap .cmp-panel-3,
+    #tab-4:checked ~ .plot-wrap .cmp-panel-4 {
+      display: block;
+    }
+
+    @keyframes bar-reveal {
+      from {
+        opacity: 0.72;
+        transform: scaleX(0.94);
+      }
+      to {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes label-fade {
+      from {
+        opacity: 0.55;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    .chart-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .chart-note {
+      margin: 0;
+      font-size: 0.75rem;
+      line-height: 1.62;
+      color: var(--ink-muted);
+    }
+
+    .chart-note-lead {
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .chart-source {
+      display: block;
+      margin-top: 4px;
+    }
+
+    @media (min-width: 640px) {
+      :root {
+        --value-gutter: 128px;
+        --bar-height: 34px;
+      }
+
+      body {
+        padding: 28px 20px;
+      }
+
+      .chart-card {
+        padding: 26px 30px 22px;
+      }
+
+      .chart-header {
+        margin-bottom: 18px;
+      }
+
+      .chart-title {
+        font-size: 1.5rem;
+      }
+
+      .axis-scale {
+        font-size: 0.78125rem;
+        margin-bottom: 6px;
+      }
+
+      .bars-stage {
+        padding: 10px 0 12px;
+      }
+
+      .bar-group + .cmp-slot {
+        margin-top: 20px;
+      }
+
+      .bar-caption {
+        font-size: 0.90625rem;
+        margin-bottom: 7px;
+      }
+
+      .bar-value {
+        font-size: 0.875rem;
+      }
+
+      .bar-value--primary {
+        left: calc(11872.7 / 12000 * 100% + 8px);
+      }
+
+      .cmp-panel-1 .bar-value--secondary {
+        left: calc(7246.537 / 12000 * 100% + 8px);
+      }
+
+      .cmp-panel-2 .bar-value--secondary {
+        left: calc(8664.912 / 12000 * 100% + 8px);
+      }
+
+      .cmp-panel-3 .bar-value--secondary {
+        left: calc(8120.986 / 12000 * 100% + 8px);
+      }
+
+      .cmp-panel-4 .bar-value--secondary {
+        left: calc(8834.693 / 12000 * 100% + 8px);
+      }
+
+      .chart-note {
+        font-size: 0.8125rem;
+      }
+    }
+
+    @media (min-width: 780px) {
+      .tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        padding: 7px;
+        margin-bottom: 22px;
+      }
+
+      .tab {
+        min-height: 52px;
+        padding: 8px 11px;
+        font-size: 0.8125rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tab,
+      .tab::before,
+      .bar-fill--secondary,
+      .bar-value--secondary {
+        transition: none;
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <figure class="chart-card" aria-labelledby="chart-title">
+    <input class="sr-radio" type="radio" name="comparison-bar" id="tab-1" checked>
+    <input class="sr-radio" type="radio" name="comparison-bar" id="tab-2">
+    <input class="sr-radio" type="radio" name="comparison-bar" id="tab-3">
+    <input class="sr-radio" type="radio" name="comparison-bar" id="tab-4">
+
+    <header class="chart-header">
+      <h1 class="chart-title" id="chart-title">Google 一年新增的用电量有多大？</h1>
+    </header>
+
+    <div class="tabs" role="group" aria-label="切换第二根对比条">
+      <label class="tab" for="tab-1">
+        <span class="tab-text">西班牙全国<span class="nw">同期增量</span></span>
+      </label>
+      <label class="tab" for="tab-2">
+        <span class="tab-text">马耳他和塞浦路斯<span class="nw">合计全年终端用电</span></span>
+      </label>
+      <label class="tab" for="tab-3">
+        <span class="tab-text">欧洲九国全年<span class="nw">铁路用电合计</span></span>
+      </label>
+      <label class="tab" for="tab-4">
+        <span class="tab-text">欧洲九国全年<span class="nw">道路交通用电合计</span></span>
+      </label>
+    </div>
+
+    <div class="plot-wrap">
+      <div class="axis-scale" aria-hidden="true">
+        <span class="tick tick-0">0</span>
+        <span class="tick tick-3000">3,000</span>
+        <span class="tick tick-6000">6,000</span>
+        <span class="tick tick-9000">9,000</span>
+        <span class="tick tick-12000">12,000 GWh</span>
+      </div>
+
+      <div class="bars-stage">
+        <div class="grid-lines" aria-hidden="true">
+          <span class="grid-line grid-line-0"></span>
+          <span class="grid-line grid-line-3000"></span>
+          <span class="grid-line grid-line-6000"></span>
+          <span class="grid-line grid-line-9000"></span>
+          <span class="grid-line grid-line-12000"></span>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar-caption">
+            <span class="bar-caption-text">Google 全球 2025 年比重述后的 2024 年<span class="nw">多用的电量</span></span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill bar-fill--primary"></div>
+            <span class="bar-value bar-value--primary">11,872.7 GWh</span>
+          </div>
+        </div>
+
+        <div class="cmp-slot">
+          <div class="cmp-panel cmp-panel-1">
+            <div class="bar-caption">
+              <span class="bar-caption-text">西班牙全国同期增量</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--secondary"></div>
+              <span class="bar-value bar-value--secondary">7,246.537 GWh</span>
+            </div>
+          </div>
+
+          <div class="cmp-panel cmp-panel-2">
+            <div class="bar-caption">
+              <span class="bar-caption-text">马耳他和塞浦路斯合计全年终端用电</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--secondary"></div>
+              <span class="bar-value bar-value--secondary">8,664.912 GWh</span>
+            </div>
+          </div>
+
+          <div class="cmp-panel cmp-panel-3">
+            <div class="bar-caption">
+              <span class="bar-caption-text">欧洲九国全年铁路用电合计</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--secondary"></div>
+              <span class="bar-value bar-value--secondary">8,120.986 GWh</span>
+            </div>
+          </div>
+
+          <div class="cmp-panel cmp-panel-4">
+            <div class="bar-caption">
+              <span class="bar-caption-text">欧洲九国全年道路交通用电合计</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill bar-fill--secondary"></div>
+              <span class="bar-value bar-value--secondary">8,834.693 GWh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <figcaption class="chart-footer">
+      <p class="chart-note"><span class="chart-note-lead">说明：</span>九国是西班牙、比利时、塞浦路斯、爱尔兰、卢森堡、马耳他、荷兰、葡萄牙和斯洛文尼亚，分项数据齐全。铁路和道路分开比较，仅计电力。公司增量不能都归因于 AI。<span class="chart-source">来源 Google 2026 环境报告、Eurostat nrg_cb_e 2026-12-17 快照。Gemini 整理，未独立复算。</span></p>
+    </figcaption>
+  </figure>
+</body>
+</html>
