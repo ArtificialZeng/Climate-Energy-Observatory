@@ -2,13 +2,22 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Data center electricity and corporate emissions
+
+**15 studies in this collection** · Hourly matching describes electricity use at data centers. Scope 2 accounts cover entire companies.
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [A higher clean energy share left a larger gap](studies/HourlyMatch/README.md) | Google’s global data center hourly carbon-free energy share rose from **64% to 66%** in 2023–24. Estimated unmatched electricity rose from **8.63 to 10.42 TWh**. | [CSV](studies/HourlyMatch/evidence/hourlymatch.csv) · [Offline report](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HourlyMatch/evidence/HourlyMatch.html) · [Evidence ZIP](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HourlyMatch/HourlyMatch-evidence.zip) |
+| [Two ways to count purchased electricity emissions](studies/ScopeCompare/README.md) | Alphabet’s Scope 2 emissions rose **66.73%** by the location-based method and fell **14.39%** by the market-based method in 2023–25. Starting in 2022, both measures rose. | [CSV](studies/ScopeCompare/evidence/comparison_windows.csv) · [Evidence ZIP](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/ScopeCompare/ScopeCompare-evidence.zip) |
+
 ## Where do global trends change with the comparison?
 
 Compare revised electricity data, repeated satellite detections and two temperature and ice tests. The collection includes the heat hypothesis that failed its primary test.
 
 ![Climate and energy](overview.svg)
 
-**13 studies** · Start with a topic. Several carbon studies examine the same workbook. Their results are related.
+**15 studies** · Start with a topic. Several carbon studies examine the same workbook. Their results are related.
 
 ### Carbon accounting
 
@@ -76,6 +85,6 @@ Download the [complete repository](https://github.com/ArtificialZeng/Climate-Ene
 (cd studies/HeatCheck && python3 verify.py && python3 missing_days.py)
 ~~~
 
-Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
+Independent analysis of public data, with source dates in the study notes. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
 
 The [methane aggregates](studies/MethaneReturn/REPRODUCE.md) are adapted from UNEP IMEO under CC BY-NC-SA. Ember electricity data are adapted under CC BY 4.0.

@@ -2,13 +2,22 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 数据中心用电与企业排放
+
+**本仓库共 15 个专题** · 小时匹配率描述数据中心用电，范围二排放披露覆盖整个公司。
+
+| 研究 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [无碳能源匹配率提高，缺口却变大了](studies/HourlyMatch/README.zh-CN.md) | 2023 至 2024 年，谷歌全球数据中心按小时匹配的无碳能源占比从 **64% 升至 66%**，估算的未匹配电量从 **8.63 增至 10.42 太瓦时**。 | [CSV](studies/HourlyMatch/evidence/hourlymatch.csv) · [离线报告](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HourlyMatch/evidence/HourlyMatch.html) · [证据包 ZIP](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/HourlyMatch/HourlyMatch-evidence.zip) |
+| [同一家公司的购电排放为何一升一降？](studies/ScopeCompare/README.zh-CN.md) | 2023 至 2025 年，Alphabet 的范围二排放按所在地法增长 **66.73%**，按市场法下降 **14.39%**。把起点改为 2022 年，两种口径都上升。 | [CSV](studies/ScopeCompare/evidence/comparison_windows.csv) · [证据包 ZIP](https://github.com/ArtificialZeng/Climate-Energy-Observatory/raw/refs/heads/main/studies/ScopeCompare/ScopeCompare-evidence.zip) |
+
 ## 换一个比较口径，全球趋势还成立吗？
 
 核查电力数据修订、甲烷重复观测、两极海冰与高温站点。高温假设未通过主要检验，相关样本和门槛一并保留。
 
 ![气候与能源](overview.zh-CN.svg)
 
-**13 个专题** · 可按主题阅读。多项碳核算研究使用同一份工作簿，结果相互关联。
+**15 个专题** · 可按主题阅读。多项碳核算研究使用同一份工作簿，结果相互关联。
 
 ### 碳核算
 
@@ -76,6 +85,6 @@
 (cd studies/HeatCheck && python3 verify.py && python3 missing_days.py)
 ~~~
 
-独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
+独立分析使用公开数据，采集日期见各专题。署名与数据许可见各专题。结论由本项目负责。
 
 [甲烷汇总](studies/MethaneReturn/REPRODUCE.md)来自 UNEP IMEO，遵循署名、非商业、相同方式共享许可。电力数据来自 Ember，遵循 CC BY 4.0。
