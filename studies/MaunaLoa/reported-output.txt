@@ -1,0 +1,24 @@
+Selected console output reported by Gemini. No independent rerun. The script also prints the annual rows.
+
+[CO27 / 01] AUTOMATED SELF-CHECK & LOCKED ALGORITHM EXECUTION LOG
+
+GML Archive Rows : 825 (1958-03..2026-11) | SHA256_match=True
+PSL Archive Rows : 69 (1958..2026, 2026-12=-99.99->NaN) | SHA256_match=True
+Early SIO Rows   : 194 (1958-03..1974-04) | Post-1974 NOAA Interp: [(1975,12), (1984,4)]
+All Integrity, No-Leakage, Telescopic & OLS Orthogonality Assertions: PASSED
+
+FOUR SIMULTANEOUS CLAIM CRITERIA (UNROUNDED FLOATING-POINT):
+[C1] MAE_M2 <= 0.90 * MAE_M1 : 0.298519230504 <= 0.380086750861 (ratio=0.706857860332, rel_imp=29.314214%) -> PASS
+[C2] MAE_M2 <  MAE_Baseline  : 0.298519230504 <  0.481031531532 (rel_imp=37.941858%) -> PASS
+[C3] max_[1960..2026] y <= 4 : max=3.598333333333 ppm (in 2016) <= 4.00 -> PASS
+[C4] pred_2027_M2 > 4.00 ppm : pred_M2=3.243089098227 ppm (pred_M1=3.465808584570 ppm) > 4.00 -> FAIL
+OVERALL CLAIM DECISION         : CLAIM REJECTED / TERMINATED (FAILED C4)
+
+2027 PREDICTION INTERVALS & OUT-OF-DISTRIBUTION DIAGNOSTICS:
+2027 Inputs        : B=2.474667 ppm, X=+2.716667 C (train max=+2.316667 C), Z=-0.394667 ppm
+2027 Leverage/OOD  : hat_h=0.1717 (3p/n=0.1579), Mahalanobis_D=2.9381, X_excess=+0.400000 C
+Model 2 2027 Coefs : b0=+0.087506, bX=+0.328216, bZ=+0.533962 (resid_SD=0.351010)
+Parametric Student-t PIs (df=54, SE_pred=0.379950; 1990-2026 cov: 90%->91.9%, 95%->97.3%):
+80% PI: [2.7501, 3.7360] | 90% PI: [2.6072, 3.8790] | 95% PI: [2.4813, 4.0048]
+Causal Conformal OOS Residual PIs (from 1990-2026 |e_t|, n=37):
+80% PI: [2.7676, 3.7186] | 90% PI: [2.5411, 3.9450] | 95% PI: [2.4140, 4.0722]

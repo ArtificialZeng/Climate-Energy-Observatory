@@ -2,9 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+**23 studies**
+
+## A CO₂ forecast for Mauna Loa
+
+[Testing a 4 ppm rise in the first half of 2027](studies/MaunaLoa/README.md) · Adding autumn station readings reduced the reported mean absolute error from 0.422 to 0.299 ppm across 37 historical forecasts. The 2027 estimate of 3.24 ppm fell short of the alert threshold. Observations are pending.
+
 ## Temperature records and corporate disclosures
 
-**22 studies** · The regional comparison extends the existing Scope 2 study. All eight links below lead to source notes and comparison tables.
+The regional comparison extends the existing Scope 2 study. All eight links below lead to source notes and comparison tables.
 
 | Study | One finding | Records |
 | --- | --- | --- |
