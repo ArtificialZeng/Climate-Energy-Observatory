@@ -2,9 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+**23 个专题**
+
+## 茂纳罗亚二氧化碳预报
+
+[2027 年上半年同比增幅检验](studies/MaunaLoa/README.zh-CN.md) · 在 37 年回测中，加入秋季地面读数后，平均绝对误差由 0.422 降至 0.299 ppm。2027 年点预测为 3.24 ppm，未达到预警门槛。实测值尚待公布。
+
 ## 气温纪录与企业披露
 
-**22 个专题** · 范围二地区对照延伸自原有核算专题。以下八个入口均可查阅资料来源与对照表。
+范围二地区对照延伸自原有核算专题。以下八个入口均可查阅资料来源与对照表。
 
 | 专题 | 代表性发现 | 记录 |
 | --- | --- | --- |
