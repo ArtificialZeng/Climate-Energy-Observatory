@@ -2,7 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**23 个专题**
+**27 个专题**
+
+## 季节变化、气温纪录与企业排放
+
+以下四个专题采用 Gemini 报告的数字，每篇附数据与解读范围，归档时未独立复算。
+
+| 专题 | 主要发现 | 数据 |
+| --- | --- | --- |
+| [从二月到九月看南极海冰范围](studies/AntarcticSeasons/README.zh-CN.md) | 2023 至 2026 年连续四个 9 月的南极海冰月均范围都低于 1979 至 2022 年 9 月的最低值 1,768.3 万平方公里。2026 年为 1,732.2 万平方公里。 | [CSV](studies/AntarcticSeasons/data.csv) |
+| [连续 69 个月超过二十世纪同月最高温度距平](studies/MonthlyThreshold/README.zh-CN.md) | 在归档的 GISTEMP 镜像中，2021 年 3 月至 2026 年 11 月，全球平均地表温度距平逐月高于 1901 至 2000 年同月最高值。 | [CSV](studies/MonthlyThreshold/data.csv) |
+| [微软两张排放表为何给出相反的同比方向](studies/MicrosoftTotals/README.zh-CN.md) | 微软两种核算口径在 2022 和 2024 财年给出相反的同比方向，2025 财年都上升超过 25%。 | [CSV](studies/MicrosoftTotals/data.csv) |
+| [Meta 资本货物排放与五年碳移除量](studies/MetaCapitalGoods/README.zh-CN.md) | Meta 资本货物排放从 2024 年到 2025 年的增量相当于 2021 至 2025 年累计已应用碳移除信用的 9.09 倍。 | [CSV](studies/MetaCapitalGoods/data.csv) |
 
 ## 茂纳罗亚二氧化碳预报
 
@@ -23,7 +34,7 @@
 | [Meta 重列数据后，排放趋势怎样变化？](studies/MetaRevisions/README.zh-CN.md) | Gemini 对照两版年报。Meta 2023 至 2024 年的市场法范围二排放，原报由 1,658 降至 1,358 吨，重列后由 5,912 升至 7,876 吨。原报下降 18.09%，重列后上升 33.22%。 | [2](studies/MetaRevisions/README.zh-CN.md#r099) |
 | [五版 Google 年报如何改写排放历史](studies/GoogleRevisions/README.zh-CN.md) | Gemini 汇集五版年报。按 2023 年版表内的 2019 和 2022 年总量直接比较，表面下降 18.71%。旧表跨年方法不同。2024 年版追溯调整后，同期变为增长 30.46%。 | [2](studies/GoogleRevisions/README.zh-CN.md#r101) |
 
-[按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
+[按学科浏览研究索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
 
 ## 数据中心用电与企业排放
 
@@ -98,7 +109,7 @@
 
 ## 离线复算
 
-下载[完整仓库](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
+下载[完整仓库](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。下列专题列出来源、版本和校验值。
 
 ~~~sh
 (cd studies/MethaneSignals && python3 audit.py && python3 sql_check.py && python3 windows.py)
