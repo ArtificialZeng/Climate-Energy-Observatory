@@ -2,7 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**23 studies**
+**27 studies**
+
+## Comparing seasons, temperature records and emissions
+
+These four studies use figures reported by Gemini. Each links to the data and explains the limits of the comparison. The figures have not been independently recalculated.
+
+| Study | Finding | Data |
+| --- | --- | --- |
+| [Antarctic sea ice from February to September](studies/AntarcticSeasons/README.md) | All four September means in 2023–26 fell below the 1979–2022 September minimum of 17.683 million km². In 2026 the mean was 17.322 million km². | [CSV](studies/AntarcticSeasons/data.csv) |
+| [Global temperature anomalies exceeded twentieth-century monthly highs for 69 months](studies/MonthlyThreshold/README.md) | In the archived GISTEMP mirror, every month from March 2021 to November 2026 exceeded the highest global anomaly for that calendar month in 1901–2000. | [CSV](studies/MonthlyThreshold/data.csv) |
+| [Why Microsoft’s two emissions tables show opposite trends in two fiscal years](studies/MicrosoftTotals/README.md) | Microsoft’s two accounting methods gave opposite annual changes in FY2022 and FY2024. Both showed growth above 25% in FY2025. | [CSV](studies/MicrosoftTotals/data.csv) |
+| [Meta’s capital goods emissions and five years of carbon removals](studies/MetaCapitalGoods/README.md) | The 2024–25 increase in Meta’s capital goods emissions was 9.09 times the removal credits the company applied across 2021–25. | [CSV](studies/MetaCapitalGoods/data.csv) |
 
 ## A CO₂ forecast for Mauna Loa
 
@@ -23,7 +34,7 @@ The regional comparison extends the existing Scope 2 study. All eight links belo
 | [How a restatement changed Meta’s emissions trend](studies/MetaRevisions/README.md) | Meta’s 2023–24 market-based Scope 2 series went from a reported 18.09% decline to a 33.22% increase after restatement. The endpoints changed from 1,658 and 1,358 to 5,912 and 7,876 tCO₂e. | [2](studies/MetaRevisions/README.md#r099) |
 | [Five editions of Google’s emissions history](studies/GoogleRevisions/README.md) | Reading 2019 and 2022 directly from Google’s 2023 report gives an apparent 18.71% decline. The 2024 edition restated the same interval as a 30.46% increase. | [2](studies/GoogleRevisions/README.md#r101) |
 
-[Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
+[Browse the research index by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
 
 ## Data center electricity and corporate emissions
 
@@ -98,7 +109,7 @@ Start with a topic. Several carbon studies examine the same workbook. Their resu
 
 ## Reproduce offline
 
-Download the [complete repository](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. Each study lists its source versions, optional retrieval steps and checksums.
+Download the [complete repository](https://github.com/ArtificialZeng/Climate-Energy-Observatory/archive/refs/heads/main.zip) and open the HTML files locally. The following commands run from the repository root with Python 3.10 or later. See the studies listed below for source versions, retrieval steps and checksums.
 
 ~~~sh
 (cd studies/MethaneSignals && python3 audit.py && python3 sql_check.py && python3 windows.py)
