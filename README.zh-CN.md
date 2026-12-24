@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**33 个专题**
+**34 个专题**
+
+## 2026 年气温纪录
+
+[哪个半球可能没刷新 2026 年气温纪录？](studies/YearEndReplay/README.zh-CN.md) · 146 组年末情景中全球和南半球都破纪录，北半球有 14 组未破。仍需十二月实测判定。
 
 ## 全球化石二氧化碳排放预测
 

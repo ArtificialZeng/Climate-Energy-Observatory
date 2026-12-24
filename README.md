@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**33 studies**
+**34 studies**
+
+## The 2026 temperature record
+
+[Which hemisphere could miss the 2026 temperature record?](studies/YearEndReplay/README.md) · All 146 historical year-end scenarios break the global and Southern Hemisphere records. The north misses in 14. December observations remain the test.
 
 ## The projected decline in fossil CO₂
 
