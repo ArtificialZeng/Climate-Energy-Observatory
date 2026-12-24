@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**27 个专题**
+**28 个专题**
+
+## 2026 年十一月与两度门槛
+
+[改变三十年校准期](studies/NovemberCalibration/README.zh-CN.md)后，在同一套历史资料下，两种产品的单月估计在全部 57 个窗口仍高于两度。脚本校验值有差异，待复现。
 
 ## 季节变化、气温纪录与企业排放
 

@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**27 studies**
+**28 studies**
+
+## November 2026 and the 2 °C threshold
+
+[Changing the 30-year calibration period](studies/NovemberCalibration/README.md) left both products above the threshold in all 57 windows with one historical record. This single-month test awaits replication. The script digest differs.
 
 ## Comparing seasons, temperature records and emissions
 
