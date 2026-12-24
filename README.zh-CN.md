@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**29 个专题**
+**30 个专题**
+
+## 欧盟纯电与汽油车登记
+
+[欧盟纯电与汽油车登记](studies/ElectricCrossover/README.zh-CN.md) · 扣掉德国仍领先，恢复德国原有份额就落后。两期滚动年，待复现。
 
 ## 海平面外推与历史修订
 

@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**29 studies**
+**30 studies**
+
+## EU electric and petrol registrations
+
+[EU electric and petrol registrations](studies/ElectricCrossover/README.md) · The lead survives removing Germany but disappears if its previous shares are restored. Two rolling years, replication pending.
 
 ## Sea-level extrapolation
 
