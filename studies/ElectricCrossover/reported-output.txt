@@ -1,0 +1,285 @@
+EV01 Block Bytes : 14294 (expected 14294, match=True)
+EV01 Block SHA256: 54110d32ad85ca275abbb70efaea154195faa9f060a9278ab204951847a16ba8
+SHA256 Match     : True
+EU27 vs EU Row Reconciliation across 11 tables x 6 cols (66 sums): ALL_EXACT=True
+
+SPEC A - WINDOW 1: 12M ENDING OCT 2026 (O62 + N51 + D51, in-table prev)
+EU27 Current: B=2617699 P=2385547 T=11306514 D=232152 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1748874 P=2987320 T=10751272 prevD=-1238446 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Country | d | D-d | D-d+T*s | Shift_1y | s_cur% | s_prev% | s_crit% | alpha | Pass
+
+Austria | 6837 | 225315 | 202467.59 | 29684.41 | 2.20 | -7.35 | -72.53 | 7.8207 | False
+Belgium | 6012 | 226140 | 194037.09 | 38114.91 | 1.47 | -7.84 | -55.25 | 6.0908 | False
+Bulgaria | -34190 | 266342 | 225474.26 | 6677.74 | -64.03 | -76.54 | -498.82 | 34.7650 | False
+Croatia | -22934 | 255086 | 222686.20 | 9465.80 | -31.82 | -44.96 | -353.97 | 24.5254 | False
+Cyprus | -2580 | 234732 | 231336.40 | 815.60 | -19.23 | -25.30 | -1749.25 | 284.6404 | False
+Czechia | -89806 | 321958 | 216778.27 | 15373.73 | -36.05 | -42.22 | -129.24 | 15.1006 | False
+Denmark | 157168 | 74984 | 179428.74 | 52723.26 | 76.65 | 50.94 | -36.57 | 4.4032 | False
+Estonia | -1581 | 233733 | 230520.67 | 1631.33 | -8.48 | -17.22 | -1253.26 | 142.3081 | False
+Finland | 31659 | 200493 | 217156.55 | 14995.45 | 42.59 | 22.42 | -269.70 | 15.4815 | False
+France | 288095 | -55943 | -123377.74 | 355529.74 | 17.05 | -3.99 | 3.31 | 0.6530 | False
+Germany | 191265 | 40887 | -272227.51 | 504379.51 | 6.43 | -10.53 | -1.38 | 0.4603 | True
+Greece | -19375 | 251527 | 216356.49 | 15795.51 | -12.88 | -23.38 | -167.23 | 14.6973 | False
+Hungary | -16355 | 248507 | 224888.85 | 7263.15 | -11.56 | -16.70 | -175.67 | 31.9630 | False
+Ireland | 11257 | 220895 | 212961.02 | 19190.98 | 8.54 | -6.02 | -167.56 | 12.0969 | False
+Italy | -181596 | 413748 | 82126.35 | 150025.65 | -11.13 | -20.32 | -25.35 | 1.5474 | False
+Latvia | -11293 | 243445 | 230640.02 | 1511.98 | -50.08 | -56.78 | -1079.48 | 153.5422 | False
+Lithuania | -3796 | 235948 | 229673.95 | 2478.05 | -8.06 | -13.33 | -501.23 | 93.6832 | False
+Luxembourg | 4811 | 227341 | 227055.62 | 5096.38 | 9.86 | -0.58 | -465.81 | 45.5523 | False
+Malta | 1647 | 230505 | 231621.99 | 530.01 | 21.58 | 14.64 | -3020.24 | 438.0143 | False
+Netherlands | 147806 | 84346 | 165605.96 | 66546.04 | 38.77 | 21.31 | -22.12 | 3.4886 | False
+Poland | -141474 | 373626 | 212899.40 | 19252.60 | -21.99 | -24.99 | -58.09 | 12.0582 | False
+Portugal | 27213 | 204939 | 196273.66 | 35878.34 | 11.21 | -3.57 | -84.39 | 6.4705 | False
+Romania | -13943 | 246095 | 218673.97 | 13478.03 | -9.65 | -18.97 | -170.28 | 17.2245 | False
+Slovakia | -27687 | 259839 | 225235.14 | 6916.86 | -31.26 | -39.07 | -293.35 | 33.5632 | False
+Slovenia | -17743 | 249895 | 218849.64 | 13302.36 | -26.88 | -47.03 | -378.58 | 17.4519 | False
+Spain | -128184 | 360336 | 106835.91 | 125316.09 | -10.61 | -20.99 | -29.84 | 1.8525 | False
+Sweden | 70919 | 161233 | 201358.08 | 30793.92 | 25.21 | 14.26 | -57.31 | 7.5389 | False
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=   40887, D-d+Ts = -385167360549/1414873 (-272227.51), alpha = 109488532232/237877652415 (0.460272)
+France     : D-d=  -55943, D-d+Ts = -202744294778/1643281 (-123377.74), alpha = 190745485356/292117632745 (0.652975)
+Italy      : D-d=  413748, D-d+Ts = 125036465909/1522489 (82126.35), alpha = 353448866328/228412400419 (1.547415)
+Spain      : D-d=  360336, D-d+T*s = 121818679712/1140241 (106835.91), alpha = 33088653579/17861318615 (1.852531)
+Min countries to erase D (all EU27): k=1, revert_sets=2, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=1, revert_sets=1, dual_pass_sets=0, strongest=('France',) (revert_D=-123377.74, D-sum_d=-55943)
+Min dual-pass countries (excl. Germany): k=2, count=5, strongest=('France', 'Italy') (revert_D=-273403.39, D-sum_d=125653)
+
+SPEC A - WINDOW 2: 12M ENDING NOV 2026 (N62 + D51, in-table prev)
+EU27 Current: B=2734397 P=2331696 T=11374677 D=402701 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1806723 P=2927031 T=10769413 prevD=-1120308 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Country | d | D-d | D-d+T*s | Shift_1y | s_cur% | s_prev% | s_crit% | alpha | Pass
+
+Austria | 13983 | 388718 | 366135.26 | 36565.74 | 4.46 | -7.21 | -124.06 | 11.0131 | False
+Belgium | 10981 | 391720 | 362602.70 | 40098.30 | 2.67 | -7.09 | -95.36 | 10.0428 | False
+Bulgaria | -32326 | 435027 | 394901.77 | 7799.23 | -59.44 | -73.78 | -799.86 | 51.6334 | False
+Croatia | -22153 | 424854 | 392732.70 | 9968.30 | -30.78 | -44.63 | -590.36 | 40.3982 | False
+Cyprus | -2501 | 405202 | 401791.95 | 909.05 | -18.71 | -25.51 | -3031.81 | 442.9934 | False
+Czechia | -86001 | 488702 | 385144.11 | 17556.89 | -34.90 | -42.02 | -198.31 | 22.9369 | False
+Denmark | 166026 | 236675 | 348073.83 | 54627.17 | 78.74 | 52.83 | -112.24 | 7.3718 | False
+Estonia | -1369 | 404070 | 400931.67 | 1769.33 | -7.28 | -16.69 | -2149.08 | 227.6004 | False
+Finland | 33250 | 369451 | 387357.60 | 15343.40 | 44.21 | 23.81 | -491.27 | 26.2459 | False
+France | 334341 | 68360 | 22139.57 | 380561.43 | 19.58 | -2.71 | -4.00 | 1.0582 | False
+Germany | 256620 | 146081 | -128726.91 | 531427.91 | 8.60 | -9.21 | -4.89 | 0.7578 | True
+Greece | -17748 | 420449 | 385956.59 | 16744.41 | -11.71 | -22.76 | -277.46 | 24.0499 | False
+Hungary | -15950 | 418651 | 395790.71 | 6910.29 | -11.15 | -15.99 | -292.79 | 58.2755 | False
+Ireland | 11353 | 391348 | 383220.98 | 19480.02 | 8.58 | -6.14 | -295.66 | 20.6725 | False
+Italy | -183947 | 586648 | 271838.69 | 130862.31 | -11.23 | -19.22 | -35.82 | 3.0773 | False
+Latvia | -10671 | 413372 | 400393.60 | 2307.40 | -47.26 | -57.49 | -1830.94 | 174.5262 | False
+Lithuania | -2831 | 405532 | 398789.09 | 3911.91 | -6.02 | -14.35 | -862.98 | 102.9423 | False
+Luxembourg | 5641 | 397060 | 396975.21 | 5725.79 | 11.49 | -0.17 | -808.96 | 70.3310 | False
+Malta | 1933 | 400768 | 401752.63 | 948.37 | 24.91 | 12.69 | -5165.20 | 424.6256 | False
+Netherlands | 152516 | 250185 | 338558.36 | 64142.64 | 40.01 | 23.19 | -65.64 | 6.2782 | False
+Poland | -143152 | 545853 | 392770.31 | 9930.69 | -22.02 | -23.55 | -83.96 | 40.5511 | False
+Portugal | 30913 | 371788 | 366493.52 | 36207.48 | 12.63 | -2.16 | -151.87 | 11.1220 | False
+Romania | -11521 | 414222 | 388039.56 | 14661.44 | -7.90 | -17.94 | -283.86 | 27.4667 | False
+Slovakia | -26677 | 429378 | 396496.40 | 6204.60 | -30.62 | -37.74 | -492.78 | 64.9036 | False
+Slovenia | -16513 | 419214 | 388919.91 | 13781.09 | -25.03 | -45.91 | -635.36 | 29.2213 | False
+Spain | -116821 | 519522 | 277163.81 | 125537.19 | -9.60 | -19.91 | -42.69 | 3.2078 | False
+Sweden | 75325 | 327376 | 369289.11 | 33411.89 | 26.46 | 14.72 | -115.00 | 12.0526 | False
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=  146081, D-d+Ts = -365053162351/2835873 (-128726.91), alpha = 1142008892973/1507062055324 (0.757772)
+France     : D-d=   68360, D-d+Ts = 36372851018/1642889 (22139.57), alpha = 661593043189/625220192171 (1.058176)
+Italy      : D-d=  586648, D-d+Ts = 4056920601/14924 (271838.69), alpha = 6009909724/1952989123 (3.077288)
+Spain      : D-d=  519522, D-d+T*s = 319016376458/1151003 (277163.81), alpha = 35654619931/11114898665 (3.207822)
+Min countries to erase D (all EU27): k=1, revert_sets=1, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=2, revert_sets=8, dual_pass_sets=5, strongest=('France', 'Italy') (revert_D=-108722.74, D-sum_d=252307)
+
+SPEC B - WINDOW 1: 12M ENDING OCT 2026 (first-release baseline O52+N41+D41)
+EU27 Current: B=2617699 P=2385547 T=11306514 D=232152 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1748571 P=2994526 T=10754347 prevD=-1245955 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=   40887, D-d+Ts = -385167360549/1414873 (-272227.51), alpha = 109488532232/237877652415 (0.460272)
+France     : D-d=  -55943, D-d+Ts = -202745873035/1643279 (-123378.85), alpha = 381490506408/584236379443 (0.652973)
+Italy      : D-d=  413748, D-d+Ts = 124322883948/1524097 (81571.50), alpha = 29485180562/19124940233 (1.541714)
+Spain      : D-d=  360336, D-d+T*s = 121679875129/1140201 (106717.92), alpha = 264699942552/143020067423 (1.850789)
+Min countries to erase D (all EU27): k=1, revert_sets=2, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=1, revert_sets=1, dual_pass_sets=0, strongest=('France',) (revert_D=-123378.85, D-sum_d=-55943)
+Min dual-pass countries (excl. Germany): k=2, count=5, strongest=('France', 'Italy') (revert_D=-273959.35, D-sum_d=125653)
+
+SPEC B - WINDOW 2: 12M ENDING NOV 2026 (first-release baseline N52+D41)
+EU27 Current: B=2734397 P=2331696 T=11374677 D=402701 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1806766 P=2934999 T=10770597 prevD=-1128233 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=  146081, D-d+Ts = -365053162351/2835873 (-128726.91), alpha = 1142008892973/1507062055324 (0.757772)
+France     : D-d=   68360, D-d+Ts = 12123668965/547629 (22138.47), alpha = 220530745929/208407076964 (1.058173)
+Italy      : D-d=  586648, D-d+Ts = 413414281694/1522831 (271477.45), alpha = 613245566531/199831284837 (3.068817)
+Spain      : D-d=  519522, D-d+T*s = 79749192297/287746 (277151.35), alpha = 115875601946/36126409649 (3.207504)
+Min countries to erase D (all EU27): k=1, revert_sets=1, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=2, revert_sets=9, dual_pass_sets=6, strongest=('France', 'Italy') (revert_D=-109085.08, D-sum_d=252307)
+
+SPEC C - WINDOW 1: 12M ENDING OCT 2026 (cumulative diff O62+D52-O52)
+EU27 Current: B=2617994 P=2383754 T=11304509 D=234240 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1748865 P=2986261 T=10750260 prevD=-1237396 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=   42975, D-d+Ts = -382213105725/1414873 (-270139.51), alpha = 22094656768/47575530483 (0.464412)
+France     : D-d=  -53855, D-d+Ts = -199313124050/1643281 (-121289.74), alpha = 38492214144/58423526549 (0.658848)
+Italy      : D-d=  415114, D-d+Ts = 128150534200/1521537 (84224.40), alpha = 8910120672/5706357317 (1.561438)
+Spain      : D-d=  362335, D-d+T*s = 124098500159/1140241 (108835.33), alpha = 267090051840/142991551681 (1.867873)
+Min countries to erase D (all EU27): k=1, revert_sets=2, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=1, revert_sets=1, dual_pass_sets=0, strongest=('France',) (revert_D=-121289.74, D-sum_d=-53855)
+Min dual-pass countries (excl. Germany): k=2, count=5, strongest=('France', 'Italy') (revert_D=-271305.34, D-sum_d=127019)
+
+SPEC C - WINDOW 2: 12M ENDING NOV 2026 (cumulative diff N62+D52-N52)
+EU27 Current: B=2734470 P=2329763 T=11374097 D=404707 (BEV>Petrol in 12/27 states)
+EU27 Prior  : B=1806725 P=2925623 T=10769418 prevD=-1118898 (BEV>Petrol in 5/27 states)
+Single-country witnesses (D>0 & D-d>0 & D-d+T*s<=0): ['Germany']
+
+Exact rational D-d+Ts for top 4 lowest share-revert balances:
+Germany    : D-d=  148087, D-d+Ts = -359364401113/2835873 (-126720.91), alpha = 1147697654211/1507062055324 (0.761546)
+France     : D-d=   70366, D-d+Ts = 39668486352/1642889 (24145.57), alpha = 664888678523/625220192171 (1.063447)
+Italy      : D-d=  588438, D-d+Ts = 416612834812/1522247 (273682.81), alpha = 616064016629/199451181817 (3.088796)
+Spain      : D-d=  521522, D-d+T*s = 321318382458/1151003 (279163.81), alpha = 465818971121/144500588663 (3.223648)
+Min countries to erase D (all EU27): k=1, revert_sets=1, dual_pass_sets=1
+Min countries to erase D (excl. Germany): k=2, revert_sets=8, dual_pass_sets=5, strongest=('France', 'Italy') (revert_D=-106878.62, D-sum_d=254097)
+
+COUNTRY-BY-COUNTRY COMPARISON: OCT 2026 SPEC A (Ref) vs SPEC B (Alt)
+Country | Ref D-d+Ts | Alt D-d+Ts | Diff(Alt-Ref) | Ref_Pass | Alt_Pass
+
+Austria | 202467.59 | 202467.59 | +0.00 | False | False
+Belgium | 194037.09 | 193867.75 | -169.34 | False | False
+Bulgaria | 225474.26 | 226661.78 | +1187.53 | False | False
+Croatia | 222686.20 | 222686.20 | +0.00 | False | False
+Cyprus | 231336.40 | 231336.63 | +0.23 | False | False
+Czechia | 216778.27 | 217654.92 | +876.65 | False | False
+Denmark | 179428.74 | 179468.72 | +39.97 | False | False
+Estonia | 230520.67 | 230520.67 | +0.00 | False | False
+Finland | 217156.55 | 217156.67 | +0.12 | False | False
+France | -123377.74 | -123378.85 | -1.11 | False | False
+Germany | -272227.51 | -272227.51 | +0.00 | True | True
+Greece | 216356.49 | 216356.49 | +0.00 | False | False
+Hungary | 224888.85 | 224884.29 | -4.56 | False | False
+Ireland | 212961.02 | 212976.89 | +15.87 | False | False
+Italy | 82126.35 | 81571.50 | -554.85 | False | False
+Latvia | 230640.02 | 231331.58 | +691.56 | False | False
+Lithuania | 229673.95 | 229674.02 | +0.08 | False | False
+Luxembourg | 227055.62 | 227056.77 | +1.14 | False | False
+Malta | 231621.99 | 230652.41 | -969.58 | False | False
+Netherlands | 165605.96 | 165121.28 | -484.68 | False | False
+Poland | 212899.40 | 199989.55 | -12909.85 | False | False
+Portugal | 196273.66 | 196273.66 | +0.00 | False | False
+Romania | 218673.97 | 218673.97 | +0.00 | False | False
+Slovakia | 225235.14 | 225580.60 | +345.46 | False | False
+Slovenia | 218849.64 | 218478.41 | -371.23 | False | False
+Spain | 106835.91 | 106717.92 | -117.99 | False | False
+Sweden | 201358.08 | 205522.71 | +4164.63 | False | False
+
+COUNTRY-BY-COUNTRY COMPARISON: NOV 2026 SPEC A (Ref) vs SPEC B (Alt)
+Country | Ref D-d+Ts | Alt D-d+Ts | Diff(Alt-Ref) | Ref_Pass | Alt_Pass
+
+Austria | 366135.26 | 366135.26 | +0.00 | False | False
+Belgium | 362602.70 | 362610.73 | +8.03 | False | False
+Bulgaria | 394901.77 | 393526.13 | -1375.64 | False | False
+Croatia | 392732.70 | 392732.70 | +0.00 | False | False
+Cyprus | 401791.95 | 401789.85 | -2.10 | False | False
+Czechia | 385144.11 | 385551.15 | +407.04 | False | False
+Denmark | 348073.83 | 348112.18 | +38.35 | False | False
+Estonia | 400931.67 | 400931.67 | +0.00 | False | False
+Finland | 387357.60 | 387357.50 | -0.10 | False | False
+France | 22139.57 | 22138.47 | -1.10 | False | False
+Germany | -128726.91 | -128726.91 | +0.00 | True | True
+Greece | 385956.59 | 385956.59 | +0.00 | False | False
+Hungary | 395790.71 | 395786.29 | -4.42 | False | False
+Ireland | 383220.98 | 383237.06 | +16.08 | False | False
+Italy | 271838.69 | 271477.45 | -361.24 | False | False
+Latvia | 400393.60 | 400788.78 | +395.17 | False | False
+Lithuania | 398789.09 | 398788.28 | -0.81 | False | False
+Luxembourg | 396975.21 | 396975.21 | +0.00 | False | False
+Malta | 401752.63 | 401490.41 | -262.22 | False | False
+Netherlands | 338558.36 | 338231.33 | -327.03 | False | False
+Poland | 392770.31 | 380461.49 | -12308.81 | False | False
+Portugal | 366493.52 | 366493.52 | +0.00 | False | False
+Romania | 388039.56 | 388039.56 | +0.00 | False | False
+Slovakia | 396496.40 | 396496.40 | +0.00 | False | False
+Slovenia | 388919.91 | 388553.11 | -366.80 | False | False
+Spain | 277163.81 | 277151.35 | -12.46 | False | False
+Sweden | 369289.11 | 374061.75 | +4772.65 | False | False
+
+COUNTRY-BY-COUNTRY COMPARISON: OCT 2026 SPEC A (Ref) vs SPEC C (Alt)
+Country | Ref D-d+Ts | Alt D-d+Ts | Diff(Alt-Ref) | Ref_Pass | Alt_Pass
+
+Austria | 202467.59 | 204555.59 | +2088.00 | False | False
+Belgium | 194037.09 | 196125.17 | +2088.08 | False | False
+Bulgaria | 225474.26 | 227852.62 | +2378.37 | False | False
+Croatia | 222686.20 | 224774.20 | +2088.00 | False | False
+Cyprus | 231336.40 | 233424.66 | +2088.25 | False | False
+Czechia | 216778.27 | 218866.27 | +2088.00 | False | False
+Denmark | 179428.74 | 181516.74 | +2088.00 | False | False
+Estonia | 230520.67 | 232608.67 | +2088.00 | False | False
+Finland | 217156.55 | 219242.16 | +2085.61 | False | False
+France | -123377.74 | -121289.74 | +2088.00 | False | False
+Germany | -272227.51 | -270139.51 | +2088.00 | True | True
+Greece | 216356.49 | 218444.49 | +2088.00 | False | False
+Hungary | 224888.85 | 226972.68 | +2083.83 | False | False
+Ireland | 212961.02 | 215050.20 | +2089.18 | False | False
+Italy | 82126.35 | 84224.40 | +2098.04 | False | False
+Latvia | 230640.02 | 232728.02 | +2088.00 | False | False
+Lithuania | 229673.95 | 231762.01 | +2088.07 | False | False
+Luxembourg | 227055.62 | 229143.62 | +2088.00 | False | False
+Malta | 231621.99 | 233037.07 | +1415.08 | False | False
+Netherlands | 165605.96 | 167514.03 | +1908.06 | False | False
+Poland | 212899.40 | 214973.40 | +2074.00 | False | False
+Portugal | 196273.66 | 198361.66 | +2088.00 | False | False
+Romania | 218673.97 | 220761.97 | +2088.00 | False | False
+Slovakia | 225235.14 | 227323.14 | +2088.00 | False | False
+Slovenia | 218849.64 | 220618.64 | +1769.00 | False | False
+Spain | 106835.91 | 108835.33 | +1999.42 | False | False
+Sweden | 201358.08 | 203446.08 | +2088.00 | False | False
+
+COUNTRY-BY-COUNTRY COMPARISON: NOV 2026 SPEC A (Ref) vs SPEC C (Alt)
+Country | Ref D-d+Ts | Alt D-d+Ts | Diff(Alt-Ref) | Ref_Pass | Alt_Pass
+
+Austria | 366135.26 | 368141.26 | +2006.00 | False | False
+Belgium | 362602.70 | 364608.70 | +2006.00 | False | False
+Bulgaria | 394901.77 | 397282.73 | +2380.96 | False | False
+Croatia | 392732.70 | 394738.70 | +2006.00 | False | False
+Cyprus | 401791.95 | 403798.21 | +2006.26 | False | False
+Czechia | 385144.11 | 387150.11 | +2006.00 | False | False
+Denmark | 348073.83 | 350079.83 | +2006.00 | False | False
+Estonia | 400931.67 | 402937.67 | +2006.00 | False | False
+Finland | 387357.60 | 389361.09 | +2003.49 | False | False
+France | 22139.57 | 24145.57 | +2006.00 | False | False
+Germany | -128726.91 | -126720.91 | +2006.00 | True | True
+Greece | 385956.59 | 387962.59 | +2006.00 | False | False
+Hungary | 395790.71 | 397792.71 | +2002.00 | False | False
+Ireland | 383220.98 | 385228.10 | +2007.12 | False | False
+Italy | 271838.69 | 273682.81 | +1844.12 | False | False
+Latvia | 400393.60 | 402399.60 | +2006.00 | False | False
+Lithuania | 398789.09 | 400795.09 | +2006.00 | False | False
+Luxembourg | 396975.21 | 398981.21 | +2006.00 | False | False
+Malta | 401752.63 | 403535.48 | +1782.85 | False | False
+Netherlands | 338558.36 | 340492.00 | +1933.64 | False | False
+Poland | 392770.31 | 394762.31 | +1992.00 | False | False
+Portugal | 366493.52 | 368499.52 | +2006.00 | False | False
+Romania | 388039.56 | 390045.56 | +2006.00 | False | False
+Slovakia | 396496.40 | 398502.40 | +2006.00 | False | False
+Slovenia | 388919.91 | 390606.91 | +1687.00 | False | False
+Spain | 277163.81 | 279163.81 | +2000.00 | False | False
+Sweden | 369289.11 | 371295.11 | +2006.00 | False | False
+
+CROSS-RELEASE REVISION AUDIT
+N61_prev vs N51_cur (Nov 2025 rev vs init): 12 states revised | EU delta(B,P,T)=(+67,-1322,-440) | delta(B-P)=+1389 | Germany_revised=False
+D52_prev vs D42_cur (FY 2024 rev vs init): 15 states revised | EU delta(B,P,T)=(-303,+221,-1035) | delta(B-P)=-524 | Germany_revised=False
+(N62_cur-O62_cur) vs N61_cur (Jan-Oct 2026 rev): 8 states revised | EU delta(B,P,T)=(-197,-987,-952) | delta(B-P)=+790 | Germany_revised=False
+(D52_cur-N52_cur) vs D51_cur (Spec C Nov diff): 10 states revised | EU delta(B,P,T)=(+73,-1933,-580) | delta(B-P)=+2006 | Germany_revised=False
+(D52_cur-O52_cur) vs (N51_cur+D51_cur) (Spec C Oct diff): 12 states revised | EU delta(B,P,T)=(+295,-1793,-2005) | delta(B-P)=+2088 | Germany_revised=False
+(D52_prev-N52_prev) vs D51_prev (Spec C Dec24 tail): 3 states revised | EU delta(B,P,T)=(+2,-1408,+5) | delta(B-P)=+1410 | Germany_revised=False
+Revision Stress-Test (Oct 2026 replacing N51_cur with N61_prev): D=233541, witnesses=['Germany']
+
+FROZEN DECISION SUMMARY
+Spec A 2-window intersection W_A : ['Germany'] (truth=True)
+Spec B 2-window intersection W_B : ['Germany'] (truth=True)
+Joint intersection W_A cap W_B   : ['Germany']
+Secondary Spec C intersection W_C: ['Germany']
+FINAL PRE-FROZEN VERDICT         : ROBUSTLY SUPPORTED
