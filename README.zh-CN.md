@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**34 个专题**
+**35 个专题**
+
+## 茂纳罗亚 CO₂ 预报
+
+[为什么预报中心值与“低估”一词指向相反方向？](studies/MaunaLoaDirection/README.zh-CN.md) · 按同一基准，新预报隐含 2026 年增幅约 1.66 ppm。实际误差方向仍待十二月观测。
 
 ## 2026 年气温纪录
 

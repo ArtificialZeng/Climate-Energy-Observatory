@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**34 studies**
+**35 studies**
+
+## Mauna Loa CO₂ forecast
+
+[Do the forecast numbers and the word “underprediction” agree?](studies/MaunaLoaDirection/README.md) · The published figures imply a 2026 rise of 1.66 ppm on a common baseline. December observations can test the actual direction.
 
 ## The 2026 temperature record
 

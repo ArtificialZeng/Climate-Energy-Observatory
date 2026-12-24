@@ -1,0 +1,63 @@
+1. TRANSCRIPT INTEGRITY
+bytes=1916 (expected 1916)
+sha256=b9b5154b0e41a6e71b90dd741c43226508413dcca16268de7908f8805aee5fb2
+
+2. PRIMARY CENTRAL-VALUE CONSISTENCY TEST
+S2025_sum=5124.35, S2025_mean=427.029167 (102487/240)
+L26_implied = 432.2 - 3.51 = 428.6900 (42869/100)
+G26_implied = L26_implied - S2025_mean = 1.660833 (1993/1200)
+Delta (G26_implied - 2.37) = -0.709167 (-851/1200)
+
+3. HALF-UNIT ROUNDING HYPER-RECTANGLE
+L26_implied_range=[428.6350, 428.7450]
+G26_implied_range=[1.600833, 1.720833]
+Delta_range=[-0.774167, -0.644167] (-929/1200 to -773/1200)
+Delta_max (if S2025 rounded 427.03+-0.005)=-0.645000
+Delta_max (if S2025 rounded 427.0+-0.05)=-0.570000
+Feasible_underprediction_combinations=0
+
+4. FEASIBLE BASELINE RANGES FOR LITERAL UNDERPREDICTION (G26 > 2.37)
+Required_2025_baseline_point < 426.3200 ppm
+Required_2025_baseline_rounded < 426.3800 ppm
+Required_2026_level_point > 429.399167 ppm
+Required_2026_level_rounded > 429.389167 ppm
+Min_single_param_shift: point > 0.709167 ppm, rounded > 0.644167 ppm
+
+5. TABLE CROSS-CHECKS & Q4 EXTRAPOLATION RECONSTRUCTIONS
+Old_2025_baseline (429.4 - 2.37)=427.0300 vs S2025_mean=427.0292
+Table3_F27_mean=432.250000, F27_mean - 3.51=428.740000
+Table4_F26_mean=429.441667
+Table4_O26_minus_F26_Jan_Sep=[-0.2, -0.3, 0.0, -0.7, -0.2, -0.7, -1.0, -0.6, -1.2], mean=-0.544444
+Fill_A (Sep26 + F26 Q4 cycle): O26->L26=428.733333 (+3.51=432.2433), S26->L26=428.725833 (+3.51=432.2358, G26=1.696667)
+Fill_B (Sep26 + F27 5yr cycle): S26->L26=428.800833, G26=1.771667
+Fill_C (Sep26 + 2025 obs Q4): S26->L26=428.766667, G26=1.737500
+Fill_D (Jan-Sep offset on F26 Q4): O26->L26=428.897222, G26=1.868056
+Fill_E (Raw unshifted F26 Q4): O26->L26=429.033333 (G26=2.004167), S26->L26=429.023333 (G26=1.994167)
+Required_Q4_mean_for_G26_gt_2.37=429.8700 vs F26_Q4_mean=428.3667
+
+6. CORRELATED PREDICTION-BAND SENSITIVITY (2sigma_L27=0.50, 2sigma_G27=0.52)
+rho=+1.000: 2sigma_band=+-0.0200, G26_upper2s=1.6808, z=70.92
+rho=+0.990: 2sigma_band=+-0.0748, G26_upper2s=1.7357, z=18.95
+rho=+0.961: 2sigma_band=+-0.1438, G26_upper2s=1.8046, z=9.86
+rho=+0.900: 2sigma_band=+-0.2289, G26_upper2s=1.8897, z=6.20
+rho=+0.750: 2sigma_band=+-0.3611, G26_upper2s=2.0219, z=3.93
+rho=+0.500: 2sigma_band=+-0.5103, G26_upper2s=2.1711, z=2.78
+rho=+0.000: 2sigma_band=+-0.7214, G26_upper2s=2.3822, z=1.97 [FORBIDDEN_INDEPENDENCE]
+rho=-0.500: 2sigma_band=+-0.8834, G26_upper2s=2.5442, z=1.61
+rho=-1.000: 2sigma_band=+-1.0200, G26_upper2s=2.6808, z=1.39
+rho_crit_2sigma (point)=0.033620, rho_crit_2sigma (with_rounding)=0.202787
+
+7. DECEMBER 2026 FLIP THRESHOLD & HISTORICAL NOV->DEC DISTRIBUTION (1958-2025)
+Scripps_Dec26_threshold (G26 > 2.37): Dec26 > 434.1200 ppm (Nov->Dec jump > +5.0300 ppm)
+Scripps_Dec26_rounding_edges: >=2.365 -> 434.0600 (+4.9700), >2.375 -> 434.1800 (+5.0900), extreme_23m_floor -> 433.9450 (+4.8550)
+Hist_complete_pairs=68 (1958-2025): mean=+1.3044, sd=0.2640, median=+1.2700, min=+0.48 (1973), max=+1.85 (1997)
+Relocation_years: 2022_MLO_to_MKO=+1.44, 2023_MLO=+1.53
+Excl_2022 (n=67): mean=+1.3024, sd=0.2654, z=14.04
+Excl_2022_2023 (n=66): mean=+1.2989, sd=0.2659, z=14.03
+Historical_exceedances_of_+5.03=0/68 (z=+14.11 sigma)
+Proj_2026_with_hist_mean_jump: Dec26=430.39 -> G26=2.0595 ppm (error vs 2.37 = -0.3105)
+Proj_2026_with_1997_max_jump: Dec26=430.94 -> G26=2.1050 ppm (error vs 2.37 = -0.2650)
+
+8. INDEPENDENT PARALLEL NOAA CHECK (CALENDAR-YEAR MEAN DIFFERENCE, NO SPLICING)
+N2025_mean=427.349167 (sum=5128.19), N2026_Jan_Nov_sum=4721.63
+NOAA_Dec26_threshold (G26_NOAA > 2.37): Dec26 > 435.0000 ppm (Nov->Dec jump > +5.8200 ppm from 429.18)
