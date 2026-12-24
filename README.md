@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**32 studies**
+**33 studies**
+
+## The projected decline in fossil CO₂
+
+[Four years of revisions](studies/FossilRevisions/README.md) · Applying the 2024 pattern cuts the projected fall from 0.4% to 0.043%. Two of four precision tests span zero.
 
 ## Atlantic heat transport
 

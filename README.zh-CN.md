@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**32 个专题**
+**33 个专题**
+
+## 全球化石二氧化碳排放预测
+
+[四年修订对照](studies/FossilRevisions/README.zh-CN.md) · 沿用 2024 年的修订，预计降幅从 0.4% 缩至 0.043%。四组精度测试中两组跨零。
 
 ## 北大西洋热输送
 

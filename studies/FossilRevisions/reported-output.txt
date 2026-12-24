@@ -1,0 +1,70 @@
+=== 1. 2025 WEIGHTS AND NET DENOMINATOR AUDIT ===
+Gross fossil 2025 (GtC):      10.642769072846400
+Cement carbonation 2025 (GtC):0.163004834653912
+Net denominator D_2025 (GtC): 10.479764238192488
+Sum of 4 categories (GtC):    10.404971641102619
+Gross residual Flr+Oth (GtC): 0.237797431743781
+Net residual Flr+Oth-C (GtC): 0.074792597089869
+Sum of unnormalized weights:  0.992863141251
+w_coal  : 0.409421126401 (E_2025 = 4.290636878820960 GtC)
+w_oil   : 0.334305928893 (E_2025 = 3.503447318231440 GtC)
+w_gas   : 0.210677096983 (E_2025 = 2.207846306768560 GtC)
+w_cement: 0.038458988974 (E_2025 = 0.403041137281659 GtC)
+Crude 4-fuel 2026 sum (not used as baseline): -0.47580711 pp vs fixed -0.4 pp
+=== 2. WHOLE-YEAR BY-FUEL REVISION REPLAY ON 2026 (-0.4 pp) ===
+Year 2022: rev(C,O,G,M)=[0.6, 1.0, -2.0, -3.5] pp
+contrib(C,O,G,M)=[0.24565268, 0.33430593, -0.42135419, -0.13460646] pp
+delta_g = +0.02399795 pp | g_2026 = -0.37600205 pp | mult_zero = 16.66809084x
+Raw +/-0.05 range:  [-0.52528836, -0.22671574] pp | crosses_0=False
+Diff +/-0.05 range: [-0.47564521, -0.27635889] pp | crosses_0=False
+Critical uniform raw half-width eps* = +/-0.12593320 pp
+Single-fuel total rev for 0 (others fixed at 2022): [1.518375, 2.124724, -0.215269, 6.276701] pp
+Year 2023: rev(C,O,G,M)=[0.3, 1.0, -0.4, -2.8] pp
+contrib(C,O,G,M)=[0.12282634, 0.33430593, -0.08427084, -0.10768517] pp
+delta_g = +0.26517626 pp | g_2026 = -0.13482374 pp | mult_zero = 1.50843066x
+Raw +/-0.05 range:  [-0.28411006, +0.01446257] pp | crosses_0=True
+Diff +/-0.05 range: [-0.23446690, -0.03518058] pp | crosses_0=False
+Critical uniform raw half-width eps* = +/-0.04515610 pp
+Single-fuel total rev for 0 (others fixed at 2023): [0.629303, 1.403294, 0.239954, 0.70565] pp
+Year 2024: rev(C,O,G,M)=[0.7, 0.4, -0.1, -1.1] pp
+contrib(C,O,G,M)=[0.28659479, 0.13372237, -0.02106771, -0.04230489] pp
+delta_g = +0.35694456 pp | g_2026 = -0.04305544 pp | mult_zero = 1.12062220x
+Raw +/-0.05 range:  [-0.19234175, +0.10623088] pp | crosses_0=True
+Diff +/-0.05 range: [-0.14269859, +0.05658772] pp | crosses_0=True
+Critical uniform raw half-width eps* = +/-0.01442042 pp
+Single-fuel total rev for 0 (others fixed at 2024): [0.805162, 0.528791, 0.104367, 0.019516] pp
+Year 2025: rev(C,O,G,M)=[-0.6, 0.8, 0.5, 0.3] pp
+contrib(C,O,G,M)=[-0.24565268, 0.26744474, 0.10533855, 0.0115377] pp
+delta_g = +0.13866831 pp | g_2026 = -0.26133169 pp | mult_zero = 2.88458115x
+Raw +/-0.05 range:  [-0.41061800, -0.11204537] pp | crosses_0=False
+Diff +/-0.05 range: [-0.36097484, -0.16168853] pp | crosses_0=False
+Critical uniform raw half-width eps* = +/-0.08752701 pp
+Single-fuel total rev for 0 (others fixed at 2025): [0.038296, 1.581714, 1.740437, 7.095074] pp
+=== 3. PURE SINGLE-FUEL CRITICAL REVISION FROM -0.4 pp (OTHERS = 0) ===
+coal  : +0.97698915 pp
+oil   : +1.19650884 pp
+gas   : +1.89864017 pp
+cement: +10.40068943 pp
+=== 4. HYPOTHESIS VERDICT AND LEAVE-ONE-YEAR-OUT SENSITIVITY ===
+Max central replayed g_2026: -0.04305544 pp (Year 2024) -> CENTRAL HYPOTHESIS RETAINED
+Drop 2022: max_g=-0.04305544 pp (Year 2024), non_robust_raw005=[2023, 2024]
+Drop 2023: max_g=-0.04305544 pp (Year 2024), non_robust_raw005=[2024]
+Drop 2024: max_g=-0.13482374 pp (Year 2023), non_robust_raw005=[2023]
+Drop 2025: max_g=-0.04305544 pp (Year 2024), non_robust_raw005=[2023, 2024]
+=== 5. EXPANDED ROUNDING STRESS TESTS (INTEGER TYPOGRAPHY) ===
+2022 Coal init "+1 %" (+/-0.5 pp):   [-0.70952787, -0.04247623] pp
+2023 Cement upd "2 %" (+/-0.5 pp):   [-0.30141660, +0.03176912] pp
+2025 Coal "1.0 %" hypothetical +/-0.5:[-0.59485751, +0.07219413] pp
+=== 6. DIRECT TOTAL REVISION VS 4-CATEGORY WEIGHTED REVISION ===
+Year 2022: direct_main=-0.10 pp (abs=-0.10 pp) vs weighted_4f=+0.023998 pp | gap=-0.123998 pp
+Year 2023: direct_main=+0.30 pp (abs=+0.20 pp) vs weighted_4f=+0.265176 pp | gap=+0.034824 pp
+Year 2024: direct_main=+0.30 pp (abs=+0.30 pp) vs weighted_4f=+0.356945 pp | gap=-0.056945 pp
+Year 2025: direct_main=+0.20 pp (abs=+0.20 pp) vs weighted_4f=+0.138668 pp | gap=+0.061332 pp
+=== 7. CROSS-YEAR SPLICING BIAS (ALL 256 COMBINATIONS) ===
+Non-negative spliced combos: 78 / 256 (30.47%) vs 0 / 4 actual years
+Max spliced g_2026: +0.33777696 pp (dg=+0.73777696 pp) years=(2024, 2022, 2025, 2025)
+Min spliced g_2026: -1.06789096 pp (dg=-0.66789096 pp) years=(2025, 2024, 2022, 2022)
+Max upward splicing bias vs 2024 actual: +0.38083240 pp
+Mean across 256 combos: -0.20380323 pp
+=== 8. GCB 2027 QUANTITATIVE VERIFICATION THRESHOLD ===
+Zero-crossing 4-fuel revision threshold: +0.40000000 pp = +41.9191 MtC = +153.5914 MtCO2
