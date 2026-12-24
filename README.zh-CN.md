@@ -2,7 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**30 个专题**
+**32 个专题**
+
+## 北大西洋热输送
+
+[佛罗里达海流增温与上层回流](studies/ReturnFlow/README.zh-CN.md) · 月均网格的报告抵消率为 26.38%，未达到一半。待复现。
+
+## 陆地碳汇
+
+[2025 年反弹补齐了三年缺口吗？](studies/LandSinkBalance/README.zh-CN.md) · 分配收支差额的方法能改变三组基准下的缺口符号。待复现。
 
 ## 欧盟纯电与汽油车登记
 
