@@ -2,7 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**30 studies**
+**32 studies**
+
+## Atlantic heat transport
+
+[Florida Current warming and the return flow](studies/ReturnFlow/README.md) · The reported offset was 26.38% on the monthly grid. The half-offset test failed. Replication pending.
+
+## Land carbon uptake
+
+[Did the 2025 rebound close the three-year gap?](studies/LandSinkBalance/README.md) · How the imbalance is assigned changes the sign for all three baselines. Replication pending.
 
 ## EU electric and petrol registrations
 

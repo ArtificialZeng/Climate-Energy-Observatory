@@ -1,0 +1,70 @@
+=== 1. DATA PROVENANCE AND SHA256 VERIFICATION ===
+Declared original workbook SHA256: b46051d3f255eb39f74c60f3c1a20450d36795a34865bb2dfb90949c0bf3e4a2
+Transcript UTF-8 byte count: 2366
+Transcript actual SHA256:   085806b6bb7fbf5e35b7a2736062724768a1e2188b338a85fb5eac22ca797c50
+Transcript expected SHA256: 085806b6bb7fbf5e35b7a2736062724768a1e2188b338a85fb5eac22ca797c50
+SHA256 verification: PASS
+
+Max closure residual |B+C-D-E-F-G-H|: 5.729e-14 GtC/yr (<= 1e-8: PASS)
+Max a=1 cross-check |(F-C+H)-(B-D-E-G)|: 5.707e-14 GtC/yr (<= 1e-8: PASS)
+
+=== 4. PRIMARY HYPOTHESIS TEST: FIXED PROPORTION a IN [0, 1] ===
+2023-2025 sum(F-C) = 4.093293037 GtC, sum(H) = -0.448782402 GtC
+2023-2024 sum(F-C) = 1.645386764 GtC, sum(H) = -0.914340743 GtC
+2025 single-yr F-C = 2.447906274 GtC, H_2025 = 0.465558341 GtC
+
+--- Baseline 2013-2022 (n=10) ---
+Baseline mean: mean(F-C)=1.008098740, mean(H)=0.613698344, mean(F-C+H)=1.621797084 GtC/yr
+2023-2024 2-yr shortfall D2(a) = 0.370810716 + (2.141737431)*a GtC
+D2(0)=0.370810716 GtC, D2(1)=2.512548147 GtC, min_a D2(a)=0.370810716 GtC (>0 everywhere on [0,1])
+2025 1-yr rebound excess E25(a) = 1.439807534 + (-0.148140003)a GtC
+E25(0)=1.439807534 GtC, E25(1)=1.291667530 GtC
+Payback percentage R(a)=100E25(a)/D2(a): R(0)=388.286387%, R(1)=51.408668%
+dR/da numerator = -3.138621589 (<0 => strictly decreasing); continuous range = [51.408668%, 388.286387%]
+2023-2025 3-yr shortfall D3(a) = -1.068996817 + (2.289877434)*a GtC
+Slope d(D3)/da = 2.289877434 GtC (>0 => strictly increasing on [0,1])
+D3(0)=-1.068996817 GtC (unique minimum on [0,1]), D3(1)=1.220880617 GtC (unique maximum on [0,1])
+Zero-shortfall root D3(a)=0 at a=0.466835823; 1.0-GtC threshold root D3(a)=1 at a=0.903540419
+
+--- Baseline 2015-2022 (n=8) ---
+Baseline mean: mean(F-C)=0.943776246, mean(H)=0.597808268, mean(F-C+H)=1.541584514 GtC/yr
+2023-2024 2-yr shortfall D2(a) = 0.242165729 + (2.109957279)*a GtC
+D2(0)=0.242165729 GtC, D2(1)=2.352123008 GtC, min_a D2(a)=0.242165729 GtC (>0 everywhere on [0,1])
+2025 1-yr rebound excess E25(a) = 1.504130028 + (-0.132249927)a GtC
+E25(0)=1.504130028 GtC, E25(1)=1.371880100 GtC
+Payback percentage R(a)=100E25(a)/D2(a): R(0)=621.115976%, R(1)=58.325185%
+dR/da numerator = -3.205676500 (<0 => strictly decreasing); continuous range = [58.325185%, 621.115976%]
+2023-2025 3-yr shortfall D3(a) = -1.261964299 + (2.242207206)*a GtC
+Slope d(D3)/da = 2.242207206 GtC (>0 => strictly increasing on [0,1])
+D3(0)=-1.261964299 GtC (unique minimum on [0,1]), D3(1)=0.980242907 GtC (unique maximum on [0,1])
+Zero-shortfall root D3(a)=0 at a=0.562822337; 1.0-GtC threshold root D3(a)=1 at a=1.008811448
+
+--- Baseline 2016-2022 (n=7) ---
+Baseline mean: mean(F-C)=1.106660842, mean(H)=0.605872690, mean(F-C+H)=1.712533532 GtC/yr
+2023-2024 2-yr shortfall D2(a) = 0.567934920 + (2.126086122)*a GtC
+D2(0)=0.567934920 GtC, D2(1)=2.694021043 GtC, min_a D2(a)=0.567934920 GtC (>0 everywhere on [0,1])
+2025 1-yr rebound excess E25(a) = 1.341245432 + (-0.140314349)a GtC
+E25(0)=1.341245432 GtC, E25(1)=1.200931083 GtC
+Payback percentage R(a)=100E25(a)/D2(a): R(0)=236.161818%, R(1)=44.577643%
+dR/da numerator = -2.931292717 (<0 => strictly decreasing); continuous range = [44.577643%, 236.161818%]
+2023-2025 3-yr shortfall D3(a) = -0.773310511 + (2.266400471)*a GtC
+Slope d(D3)/da = 2.266400471 GtC (>0 => strictly increasing on [0,1])
+D3(0)=-0.773310511 GtC (unique minimum on [0,1]), D3(1)=1.493089960 GtC (unique maximum on [0,1])
+Zero-shortfall root D3(a)=0 at a=0.341206473; 1.0-GtC threshold root D3(a)=1 at a=0.782434761
+
+Global minimum across all 3 baselines and fixed a in [0,1]: -1.261964299 GtC (2015-2022 at a=0.0)
+Even at most favorable fixed a=1, min across 3 baselines:   0.980242907 GtC (2015-2022 at a=1.0)
+Frozen primary hypothesis (>= 1.0 GtC for all baselines and fixed a in [0,1]): REFUTED
+
+=== 6. SUPPLEMENTARY SENSITIVITY (NOT REPLACING PRIMARY CRITERION) ===
+6A) 2015-2022 OLS Linear Trend Extrapolation to 2023-2025:
+N0(t) = 0.362717954 + 0.166016655*(t-2015); 2023-2025 extrapolated sum = 5.570603543 GtC
+H(t)  = 0.364683019 + 0.066607214*(t-2015); 2023-2025 extrapolated sum = 2.892443836 GtC
+Trend shortfall D3_trend(a) = 1.477310506 + (3.341226239)*a GtC -> D3_trend(0)=1.477310506, D3_trend(1)=4.818536744 GtC
+
+6B) Leave-One-Out (Single Baseline Year Removal) Sensitivity (25 Sub-Baselines):
+2013-2022: -2013:[-1.1608,+1.2583], -2014:[-1.1487,+0.9696], -2015:[-0.6675,+1.6465], -2016:[-0.9346,+1.6133], -2017:[-1.2552,+1.0226], -2018:[-1.1144,+1.1468], -2019:[-0.9145,+1.2087], -2020:[-1.0474,+1.2688], -2021:[-1.1554,+1.1209], -2022:[-1.2915,+0.9534]
+2015-2022: -2015:[-0.7733,+1.4931], -2016:[-1.1168,+1.4504], -2017:[-1.5289,+0.6910], -2018:[-1.3479,+0.8506], -2019:[-1.0909,+0.9302], -2020:[-1.2618,+1.0075], -2021:[-1.4006,+0.8173], -2022:[-1.5756,+0.6019]
+2016-2022: -2016:[-0.5225,+2.1270], -2017:[-1.0033,+1.2411], -2018:[-0.7921,+1.4273], -2019:[-0.4923,+1.5202], -2020:[-0.6917,+1.6103], -2021:[-0.8536,+1.3884], -2022:[-1.0578,+1.1372]
+Across all 25 LOO sub-baselines: D3(0) in [-1.575581, -0.492268] GtC (<0 in all 25/25 cases);
+D3(1) in [0.601945, 2.127025] GtC.
