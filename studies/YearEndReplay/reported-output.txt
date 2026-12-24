@@ -1,0 +1,170 @@
+TRANSCRIPT_CHECK bytes=6879 sha256=711c33fe06ee96420d1f0b0709df362f5331dbf84174fd0366a4830b769a8834 status=PASS
+THRESHOLD region=GLB sum_jan_nov=14.40 mean_jan_nov=1.3091 nov_2026=1.72 hist_max_jd=1.28 max_years=[2024] top5_jd=2024:1.28,2025:1.19,2023:1.17,2020:1.01,2016:1.01 unique_pm0005_gap=0.080 strict_dec_gt=0.96 grid001_dec_ge=0.97 req_delta_gt=-0.76 replay_guar_dec_gt=1.090 obs_guar_dec_gt=1.080
+THRESHOLD region=NH sum_jan_nov=17.87 mean_jan_nov=1.6245 nov_2026=2.36 hist_max_jd=1.65 max_years=[2024] top5_jd=2024:1.65,2023:1.49,2025:1.47,2020:1.34,2016:1.30 unique_pm0005_gap=0.150 strict_dec_gt=1.93 grid001_dec_ge=1.94 req_delta_gt=-0.43 replay_guar_dec_gt=2.060 obs_guar_dec_gt=2.050
+THRESHOLD region=SH sum_jan_nov=11.06 mean_jan_nov=1.0055 nov_2026=1.10 hist_max_jd=0.92 max_years=[2024] top5_jd=2024:0.92,2025:0.90,2023:0.86,2019:0.75,2016:0.73 unique_pm0005_gap=0.010 strict_dec_gt=-0.02 grid001_dec_ge=-0.01 req_delta_gt=-1.12 replay_guar_dec_gt=0.110 obs_guar_dec_gt=0.100
+SHARED_NOV2026_PERTURBATION_CHECK status=PASS replay_bound=0.130 obs_bound=0.120
+WINDOW name=ALL_1880_2025 total=146 G1N1S1=132 G1N0S1=14 G1N1S0_support=0 G0_vacuous=0 GLB_guar_true=146 SH_guar_true=146 NH_true_range=117..141 NH_guar_false=5 verdict=FALSIFIED_DISPLAY_AND_ROUNDING_GUARANTEED
+CLOSEST_FLIP window=ALL_1880_2025 region=GLB top5=1929(dec=1.29,m=+0.33,rec=1),1899(dec=1.33,m=+0.37,rec=1),2010(dec=1.36,m=+0.40,rec=1),1916(dec=1.37,m=+0.41,rec=1),1917(dec=1.38,m=+0.42,rec=1)
+CLOSEST_FLIP window=ALL_1880_2025 region=NH top5=1938(dec=1.93,m=+0.00,rec=0),1948(dec=1.94,m=+0.01,rec=1),1909(dec=1.91,m=-0.02,rec=0),1954(dec=1.91,m=-0.02,rec=0),1926(dec=1.90,m=-0.03,rec=0)
+CLOSEST_FLIP window=ALL_1880_2025 region=SH top5=1973(dec=0.82,m=+0.84,rec=1),1929(dec=0.87,m=+0.89,rec=1),2011(dec=0.90,m=+0.92,rec=1),2020(dec=0.92,m=+0.94,rec=1),1958(dec=0.93,m=+0.95,rec=1)
+WINDOW name=POST1980_1980_2025 total=46 G1N1S1=43 G1N0S1=3 G1N1S0_support=0 G0_vacuous=0 GLB_guar_true=46 SH_guar_true=46 NH_true_range=36..45 NH_guar_false=1 verdict=FALSIFIED_DISPLAY_AND_ROUNDING_GUARANTEED
+CLOSEST_FLIP window=POST1980_1980_2025 region=GLB top5=2010(dec=1.36,m=+0.40,rec=1),2020(dec=1.43,m=+0.47,rec=1),2012(dec=1.46,m=+0.50,rec=1),2004(dec=1.50,m=+0.54,rec=1),1995(dec=1.53,m=+0.57,rec=1)
+CLOSEST_FLIP window=POST1980_1980_2025 region=NH top5=1983(dec=1.98,m=+0.05,rec=1),2020(dec=1.98,m=+0.05,rec=1),2002(dec=2.00,m=+0.07,rec=1),2012(dec=1.84,m=-0.09,rec=0),2004(dec=1.83,m=-0.10,rec=0)
+CLOSEST_FLIP window=POST1980_1980_2025 region=SH top5=2011(dec=0.90,m=+0.92,rec=1),2020(dec=0.92,m=+0.94,rec=1),1993(dec=0.96,m=+0.98,rec=1),2007(dec=0.96,m=+0.98,rec=1),2000(dec=0.98,m=+1.00,rec=1)
+WINDOW name=LAST30_1996_2025 total=30 G1N1S1=27 G1N0S1=3 G1N1S0_support=0 G0_vacuous=0 GLB_guar_true=30 SH_guar_true=30 NH_true_range=23..29 NH_guar_false=1 verdict=FALSIFIED_DISPLAY_AND_ROUNDING_GUARANTEED
+CLOSEST_FLIP window=LAST30_1996_2025 region=GLB top5=2010(dec=1.36,m=+0.40,rec=1),2020(dec=1.43,m=+0.47,rec=1),2012(dec=1.46,m=+0.50,rec=1),2004(dec=1.50,m=+0.54,rec=1),2001(dec=1.56,m=+0.60,rec=1)
+CLOSEST_FLIP window=LAST30_1996_2025 region=NH top5=2020(dec=1.98,m=+0.05,rec=1),2002(dec=2.00,m=+0.07,rec=1),2012(dec=1.84,m=-0.09,rec=0),2004(dec=1.83,m=-0.10,rec=0),2008(dec=2.04,m=+0.11,rec=1)
+CLOSEST_FLIP window=LAST30_1996_2025 region=SH top5=2011(dec=0.90,m=+0.92,rec=1),2020(dec=0.92,m=+0.94,rec=1),2007(dec=0.96,m=+0.98,rec=1),2000(dec=0.98,m=+1.00,rec=1),2006(dec=0.99,m=+1.01,rec=1)
+DOUBLE_CE_ALL count=14 items=1899(mG=+0.37,mN=-0.40,mS=+1.16),1917(mG=+0.42,mN=-0.32,mS=+1.19),2010(mG=+0.40,mN=-0.27,mS=+1.09),1916(mG=+0.41,mN=-0.23,mS=+1.08),1929(mG=+0.33,mN=-0.20,mS=+0.89),2004(mG=+0.54,mN=-0.10,mS=+1.21),1946(mG=+0.50,mN=-0.09,mS=+1.15),2012(mG=+0.50,mN=-0.09,mS=+1.12),1924(mG=+0.53,mN=-0.06,mS=+1.14),1927(mG=+0.48,mN=-0.05,mS=+1.04),1926(mG=+0.53,mN=-0.03,mS=+1.12),1909(mG=+0.51,mN=-0.02,mS=+1.10),1954(mG=+0.50,mN=-0.02,mS=+1.05),1938(mG=+0.56,mN=+0.00,mS=+1.16)
+FORECAST_GLB_UNCONDITIONAL rule=Dec_GLB_2026_gt_0.96 tier=ROUNDING_GUARANTEED_IN_HISTORICAL_ENVELOPE
+FORECAST_CONDITIONAL_H0 status=REFUTED_IN_SAMPLE_146_OF_146 out_of_sample_vacuous_if=Dec_GLB_2026_le_0.96
+FORECAST_CONDITIONAL_SH_GIVEN_GLB rule=If_Dec_GLB_2026_gt_0.96_then_Dec_SH_2026_gt_-0.02 tier=ROUNDING_GUARANTEED
+FORECAST_CONDITIONAL_NH_GIVEN_GLB rule=Dec_NH_2026_gt_1.93 tier=DISPLAY_VALUE_ONLY_NON_DETERMINISTIC
+SCENARIO_TABLE_BEGIN
+1880 G1N1S1 ROBUST dG=+0.04 decG=1.76 meanG=1.3467 mG=+0.80 dN=+0.03 decN=2.39 meanN=1.6883 mN=+0.46 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1881 G1N1S1 ROBUST dG=+0.12 decG=1.84 meanG=1.3533 mG=+0.88 dN=+0.14 decN=2.50 meanN=1.6975 mN=+0.57 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+1882 G1N1S1 NH_AMB dG=-0.19 decG=1.53 meanG=1.3275 mG=+0.57 dN=-0.34 decN=2.02 meanN=1.6575 mN=+0.09 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+1883 G1N1S1 ROBUST dG=+0.11 decG=1.83 meanG=1.3525 mG=+0.87 dN=+0.27 decN=2.63 meanN=1.7083 mN=+0.70 dS=-0.01 decS=1.09 meanS=1.0125 mS=+1.11
+1884 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=+0.11 decN=2.47 meanN=1.6950 mN=+0.54 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1885 G1N1S1 ROBUST dG=+0.13 decG=1.85 meanG=1.3542 mG=+0.89 dN=+0.26 decN=2.62 meanN=1.7075 mN=+0.69 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1886 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=+0.19 decN=2.55 meanN=1.7017 mN=+0.62 dS=-0.14 decS=0.96 meanS=1.0017 mS=+0.98
+1887 G1N1S1 ROBUST dG=-0.07 decG=1.65 meanG=1.3375 mG=+0.69 dN=-0.18 decN=2.18 meanN=1.6708 mN=+0.25 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1888 G1N1S1 ROBUST dG=-0.07 decG=1.65 meanG=1.3375 mG=+0.69 dN=-0.23 decN=2.13 meanN=1.6667 mN=+0.20 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+1889 G1N1S1 ROBUST dG=+0.05 decG=1.77 meanG=1.3475 mG=+0.81 dN=+0.07 decN=2.43 meanN=1.6917 mN=+0.50 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1890 G1N1S1 ROBUST dG=+0.12 decG=1.84 meanG=1.3533 mG=+0.88 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+1891 G1N1S1 ROBUST dG=+0.27 decG=1.99 meanG=1.3658 mG=+1.03 dN=+0.51 decN=2.87 meanN=1.7283 mN=+0.94 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1892 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=-0.09 decS=1.01 meanS=1.0058 mS=+1.03
+1893 G1N1S1 ROBUST dG=-0.13 decG=1.59 meanG=1.3325 mG=+0.63 dN=-0.28 decN=2.08 meanN=1.6625 mN=+0.15 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+1894 G1N1S1 ROBUST dG=+0.05 decG=1.77 meanG=1.3475 mG=+0.81 dN=+0.12 decN=2.48 meanN=1.6958 mN=+0.55 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1895 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=-0.10 decN=2.26 meanN=1.6775 mN=+0.33 dS=+0.15 decS=1.25 meanS=1.0258 mS=+1.27
+1896 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=-0.01 decN=2.35 meanN=1.6850 mN=+0.42 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1897 G1N1S1 ROBUST dG=-0.03 decG=1.69 meanG=1.3408 mG=+0.73 dN=-0.03 decN=2.33 meanN=1.6833 mN=+0.40 dS=-0.02 decS=1.08 meanS=1.0117 mS=+1.10
+1898 G1N1S1 ROBUST dG=+0.15 decG=1.87 meanG=1.3558 mG=+0.91 dN=+0.24 decN=2.60 meanN=1.7058 mN=+0.67 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1899 G1N0S1 ROBUST dG=-0.39 decG=1.33 meanG=1.3108 mG=+0.37 dN=-0.83 decN=1.53 meanN=1.6167 mN=-0.40 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1900 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=+0.09 decN=2.45 meanN=1.6933 mN=+0.52 dS=-0.10 decS=1.00 meanS=1.0050 mS=+1.02
+1901 G1N1S1 ROBUST dG=-0.10 decG=1.62 meanG=1.3350 mG=+0.66 dN=-0.21 decN=2.15 meanN=1.6683 mN=+0.22 dS=-0.01 decS=1.09 meanS=1.0125 mS=+1.11
+1902 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.14 decN=2.22 meanN=1.6742 mN=+0.29 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1903 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.16 decN=2.20 meanN=1.6725 mN=+0.27 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1904 G1N1S1 ROBUST dG=-0.16 decG=1.56 meanG=1.3300 mG=+0.60 dN=-0.26 decN=2.10 meanN=1.6642 mN=+0.17 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+1905 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.26 decN=2.10 meanN=1.6642 mN=+0.17 dS=+0.13 decS=1.23 meanS=1.0242 mS=+1.25
+1906 G1N1S1 ROBUST dG=+0.23 decG=1.95 meanG=1.3625 mG=+0.99 dN=+0.43 decN=2.79 meanN=1.7217 mN=+0.86 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1907 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=-0.03 decN=2.33 meanN=1.6833 mN=+0.40 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1908 G1N1S1 ROBUST dG=+0.02 decG=1.74 meanG=1.3450 mG=+0.78 dN=+0.08 decN=2.44 meanN=1.6925 mN=+0.51 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1909 G1N0S1 NH_AMB dG=-0.25 decG=1.47 meanG=1.3225 mG=+0.51 dN=-0.45 decN=1.91 meanN=1.6483 mN=-0.02 dS=-0.02 decS=1.08 meanS=1.0117 mS=+1.10
+1910 G1N1S1 ROBUST dG=-0.11 decG=1.61 meanG=1.3342 mG=+0.65 dN=-0.20 decN=2.16 meanN=1.6692 mN=+0.23 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+1911 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=-0.10 decN=2.26 meanN=1.6775 mN=+0.33 dS=+0.10 decS=1.20 meanS=1.0217 mS=+1.22
+1912 G1N1S1 ROBUST dG=-0.04 decG=1.68 meanG=1.3400 mG=+0.72 dN=-0.05 decN=2.31 meanN=1.6817 mN=+0.38 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1913 G1N1S1 ROBUST dG=+0.18 decG=1.90 meanG=1.3583 mG=+0.94 dN=+0.25 decN=2.61 meanN=1.7067 mN=+0.68 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+1914 G1N1S1 ROBUST dG=+0.11 decG=1.83 meanG=1.3525 mG=+0.87 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1915 G1N1S1 ROBUST dG=-0.08 decG=1.64 meanG=1.3367 mG=+0.68 dN=-0.21 decN=2.15 meanN=1.6683 mN=+0.22 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1916 G1N0S1 ROBUST dG=-0.35 decG=1.37 meanG=1.3142 mG=+0.41 dN=-0.66 decN=1.70 meanN=1.6308 mN=-0.23 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1917 G1N0S1 ROBUST dG=-0.34 decG=1.38 meanG=1.3150 mG=+0.42 dN=-0.75 decN=1.61 meanN=1.6233 mN=-0.32 dS=+0.07 decS=1.17 meanS=1.0192 mS=+1.19
+1918 G1N1S1 NH_AMB dG=-0.18 decG=1.54 meanG=1.3283 mG=+0.58 dN=-0.34 decN=2.02 meanN=1.6575 mN=+0.09 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1919 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=-0.07 decN=2.29 meanN=1.6800 mN=+0.36 dS=+0.07 decS=1.17 meanS=1.0192 mS=+1.19
+1920 G1N1S1 ROBUST dG=-0.21 decG=1.51 meanG=1.3258 mG=+0.55 dN=-0.27 decN=2.09 meanN=1.6633 mN=+0.16 dS=-0.12 decS=0.98 meanS=1.0033 mS=+1.00
+1921 G1N1S1 ROBUST dG=-0.03 decG=1.69 meanG=1.3408 mG=+0.73 dN=-0.02 decN=2.34 meanN=1.6842 mN=+0.41 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1922 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.04 decN=2.32 meanN=1.6825 mN=+0.39 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+1923 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=-0.05 decN=2.31 meanN=1.6817 mN=+0.38 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1924 G1N0S1 NH_AMB dG=-0.23 decG=1.49 meanG=1.3242 mG=+0.53 dN=-0.49 decN=1.87 meanN=1.6450 mN=-0.06 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1925 G1N1S1 ROBUST dG=+0.01 decG=1.73 meanG=1.3442 mG=+0.77 dN=+0.00 decN=2.36 meanN=1.6858 mN=+0.43 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1926 G1N0S1 NH_AMB dG=-0.23 decG=1.49 meanG=1.3242 mG=+0.53 dN=-0.46 decN=1.90 meanN=1.6475 mN=-0.03 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+1927 G1N0S1 NH_AMB dG=-0.28 decG=1.44 meanG=1.3200 mG=+0.48 dN=-0.48 decN=1.88 meanN=1.6458 mN=-0.05 dS=-0.08 decS=1.02 meanS=1.0067 mS=+1.04
+1928 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.07 decN=2.29 meanN=1.6800 mN=+0.36 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+1929 G1N0S1 ROBUST dG=-0.43 decG=1.29 meanG=1.3075 mG=+0.33 dN=-0.63 decN=1.73 meanN=1.6333 mN=-0.20 dS=-0.23 decS=0.87 meanS=0.9942 mS=+0.89
+1930 G1N1S1 NH_AMB dG=-0.23 decG=1.49 meanG=1.3242 mG=+0.53 dN=-0.36 decN=2.00 meanN=1.6558 mN=+0.07 dS=-0.10 decS=1.00 meanS=1.0050 mS=+1.02
+1931 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=-0.16 decN=2.20 meanN=1.6725 mN=+0.27 dS=+0.16 decS=1.26 meanS=1.0267 mS=+1.28
+1932 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=+0.10 decN=2.46 meanN=1.6942 mN=+0.53 dS=-0.09 decS=1.01 meanS=1.0058 mS=+1.03
+1933 G1N1S1 NH_AMB dG=-0.14 decG=1.58 meanG=1.3317 mG=+0.62 dN=-0.31 decN=2.05 meanN=1.6600 mN=+0.12 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1934 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.10 decN=2.26 meanN=1.6775 mN=+0.33 dS=-0.02 decS=1.08 meanS=1.0117 mS=+1.10
+1935 G1N1S1 ROBUST dG=+0.09 decG=1.81 meanG=1.3508 mG=+0.85 dN=+0.14 decN=2.50 meanN=1.6975 mN=+0.57 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1936 G1N1S1 ROBUST dG=-0.02 decG=1.70 meanG=1.3417 mG=+0.74 dN=+0.00 decN=2.36 meanN=1.6858 mN=+0.43 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+1937 G1N1S1 ROBUST dG=-0.16 decG=1.56 meanG=1.3300 mG=+0.60 dN=-0.24 decN=2.12 meanN=1.6658 mN=+0.19 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+1938 G1N0S1 NH_AMB dG=-0.20 decG=1.52 meanG=1.3267 mG=+0.56 dN=-0.43 decN=1.93 meanN=1.6500 mN=+0.00 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1939 G1N1S1 ROBUST dG=+0.35 decG=2.07 meanG=1.3725 mG=+1.11 dN=+0.53 decN=2.89 meanN=1.7300 mN=+0.96 dS=+0.20 decS=1.30 meanS=1.0300 mS=+1.32
+1940 G1N1S1 ROBUST dG=+0.15 decG=1.87 meanG=1.3558 mG=+0.91 dN=+0.06 decN=2.42 meanN=1.6908 mN=+0.49 dS=+0.24 decS=1.34 meanS=1.0333 mS=+1.36
+1941 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=+0.02 decN=2.38 meanN=1.6875 mN=+0.45 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1942 G1N1S1 ROBUST dG=+0.02 decG=1.74 meanG=1.3450 mG=+0.78 dN=+0.00 decN=2.36 meanN=1.6858 mN=+0.43 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1943 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=+0.01 decN=2.37 meanN=1.6867 mN=+0.44 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+1944 G1N1S1 ROBUST dG=-0.07 decG=1.65 meanG=1.3375 mG=+0.69 dN=-0.20 decN=2.16 meanN=1.6692 mN=+0.23 dS=+0.06 decS=1.16 meanS=1.0183 mS=+1.18
+1945 G1N1S1 NH_AMB dG=-0.14 decG=1.58 meanG=1.3317 mG=+0.62 dN=-0.30 decN=2.06 meanN=1.6608 mN=+0.13 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1946 G1N0S1 NH_AMB dG=-0.26 decG=1.46 meanG=1.3217 mG=+0.50 dN=-0.52 decN=1.84 meanN=1.6425 mN=-0.09 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1947 G1N1S1 ROBUST dG=-0.15 decG=1.57 meanG=1.3308 mG=+0.61 dN=-0.24 decN=2.12 meanN=1.6658 mN=+0.19 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+1948 G1N1S1 NH_AMB dG=-0.10 decG=1.62 meanG=1.3350 mG=+0.66 dN=-0.42 decN=1.94 meanN=1.6508 mN=+0.01 dS=+0.20 decS=1.30 meanS=1.0300 mS=+1.32
+1949 G1N1S1 ROBUST dG=-0.08 decG=1.64 meanG=1.3367 mG=+0.68 dN=-0.19 decN=2.17 meanN=1.6700 mN=+0.24 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1950 G1N1S1 ROBUST dG=+0.12 decG=1.84 meanG=1.3533 mG=+0.88 dN=+0.21 decN=2.57 meanN=1.7033 mN=+0.64 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1951 G1N1S1 ROBUST dG=+0.16 decG=1.88 meanG=1.3567 mG=+0.92 dN=+0.30 decN=2.66 meanN=1.7108 mN=+0.73 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1952 G1N1S1 ROBUST dG=+0.11 decG=1.83 meanG=1.3525 mG=+0.87 dN=+0.22 decN=2.58 meanN=1.7042 mN=+0.65 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1953 G1N1S1 ROBUST dG=+0.08 decG=1.80 meanG=1.3500 mG=+0.84 dN=+0.14 decN=2.50 meanN=1.6975 mN=+0.57 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+1954 G1N0S1 NH_AMB dG=-0.26 decG=1.46 meanG=1.3217 mG=+0.50 dN=-0.45 decN=1.91 meanN=1.6483 mN=-0.02 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+1955 G1N1S1 ROBUST dG=-0.03 decG=1.69 meanG=1.3408 mG=+0.73 dN=+0.06 decN=2.42 meanN=1.6908 mN=+0.49 dS=-0.10 decS=1.00 meanS=1.0050 mS=+1.02
+1956 G1N1S1 ROBUST dG=+0.09 decG=1.81 meanG=1.3508 mG=+0.85 dN=+0.15 decN=2.51 meanN=1.6983 mN=+0.58 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1957 G1N1S1 ROBUST dG=+0.07 decG=1.79 meanG=1.3492 mG=+0.83 dN=+0.12 decN=2.48 meanN=1.6958 mN=+0.55 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1958 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=+0.15 decN=2.51 meanN=1.6983 mN=+0.58 dS=-0.17 decS=0.93 meanS=0.9992 mS=+0.95
+1959 G1N1S1 ROBUST dG=+0.08 decG=1.80 meanG=1.3500 mG=+0.84 dN=+0.07 decN=2.43 meanN=1.6917 mN=+0.50 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+1960 G1N1S1 ROBUST dG=+0.30 decG=2.02 meanG=1.3683 mG=+1.06 dN=+0.48 decN=2.84 meanN=1.7258 mN=+0.91 dS=+0.12 decS=1.22 meanS=1.0233 mS=+1.24
+1961 G1N1S1 ROBUST dG=-0.19 decG=1.53 meanG=1.3275 mG=+0.57 dN=-0.25 decN=2.11 meanN=1.6650 mN=+0.18 dS=-0.15 decS=0.95 meanS=1.0008 mS=+0.97
+1962 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.02 decN=2.34 meanN=1.6842 mN=+0.41 dS=-0.15 decS=0.95 meanS=1.0008 mS=+0.97
+1963 G1N1S1 NH_AMB dG=-0.18 decG=1.54 meanG=1.3283 mG=+0.58 dN=-0.40 decN=1.96 meanN=1.6525 mN=+0.03 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1964 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.06 decN=2.30 meanN=1.6808 mN=+0.37 dS=-0.12 decS=0.98 meanS=1.0033 mS=+1.00
+1965 G1N1S1 ROBUST dG=-0.02 decG=1.70 meanG=1.3417 mG=+0.74 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+1966 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=-0.05 decN=2.31 meanN=1.6817 mN=+0.38 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1967 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=-0.02 decN=2.34 meanN=1.6842 mN=+0.41 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1968 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=-0.08 decS=1.02 meanS=1.0067 mS=+1.04
+1969 G1N1S1 ROBUST dG=+0.12 decG=1.84 meanG=1.3533 mG=+0.88 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+1970 G1N1S1 NH_AMB dG=-0.14 decG=1.58 meanG=1.3317 mG=+0.62 dN=-0.32 decN=2.04 meanN=1.6592 mN=+0.11 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1971 G1N1S1 ROBUST dG=-0.01 decG=1.71 meanG=1.3425 mG=+0.75 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+1972 G1N1S1 ROBUST dG=+0.16 decG=1.88 meanG=1.3567 mG=+0.92 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=+0.17 decS=1.27 meanS=1.0275 mS=+1.29
+1973 G1N1S1 ROBUST dG=-0.11 decG=1.61 meanG=1.3342 mG=+0.65 dN=+0.06 decN=2.42 meanN=1.6908 mN=+0.49 dS=-0.28 decS=0.82 meanS=0.9900 mS=+0.84
+1974 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=-0.06 decN=2.30 meanN=1.6808 mN=+0.37 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1975 G1N1S1 ROBUST dG=+0.00 decG=1.72 meanG=1.3433 mG=+0.76 dN=+0.08 decN=2.44 meanN=1.6925 mN=+0.51 dS=-0.08 decS=1.02 meanS=1.0067 mS=+1.04
+1976 G1N1S1 ROBUST dG=+0.17 decG=1.89 meanG=1.3575 mG=+0.93 dN=+0.06 decN=2.42 meanN=1.6908 mN=+0.49 dS=+0.26 decS=1.36 meanS=1.0350 mS=+1.38
+1977 G1N1S1 ROBUST dG=-0.13 decG=1.59 meanG=1.3325 mG=+0.63 dN=-0.26 decN=2.10 meanN=1.6642 mN=+0.17 dS=-0.02 decS=1.08 meanS=1.0117 mS=+1.10
+1978 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.14 decN=2.22 meanN=1.6742 mN=+0.29 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+1979 G1N1S1 ROBUST dG=+0.19 decG=1.91 meanG=1.3592 mG=+0.95 dN=+0.30 decN=2.66 meanN=1.7108 mN=+0.73 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+1980 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1981 G1N1S1 ROBUST dG=+0.18 decG=1.90 meanG=1.3583 mG=+0.94 dN=+0.19 decN=2.55 meanN=1.7017 mN=+0.62 dS=+0.17 decS=1.27 meanS=1.0275 mS=+1.29
+1982 G1N1S1 ROBUST dG=+0.25 decG=1.97 meanG=1.3642 mG=+1.01 dN=+0.49 decN=2.85 meanN=1.7267 mN=+0.92 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+1983 G1N1S1 NH_AMB dG=-0.13 decG=1.59 meanG=1.3325 mG=+0.63 dN=-0.38 decN=1.98 meanN=1.6542 mN=+0.05 dS=+0.11 decS=1.21 meanS=1.0225 mS=+1.23
+1984 G1N1S1 NH_AMB dG=-0.10 decG=1.62 meanG=1.3350 mG=+0.66 dN=-0.31 decN=2.05 meanN=1.6600 mN=+0.12 dS=+0.11 decS=1.21 meanS=1.0225 mS=+1.23
+1985 G1N1S1 ROBUST dG=+0.09 decG=1.81 meanG=1.3508 mG=+0.85 dN=+0.14 decN=2.50 meanN=1.6975 mN=+0.57 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1986 G1N1S1 ROBUST dG=+0.03 decG=1.75 meanG=1.3458 mG=+0.79 dN=+0.03 decN=2.39 meanN=1.6883 mN=+0.46 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+1987 G1N1S1 ROBUST dG=+0.17 decG=1.89 meanG=1.3575 mG=+0.93 dN=+0.40 decN=2.76 meanN=1.7192 mN=+0.83 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+1988 G1N1S1 ROBUST dG=+0.17 decG=1.89 meanG=1.3575 mG=+0.93 dN=+0.37 decN=2.73 meanN=1.7167 mN=+0.80 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1989 G1N1S1 ROBUST dG=+0.17 decG=1.89 meanG=1.3575 mG=+0.93 dN=+0.22 decN=2.58 meanN=1.7042 mN=+0.65 dS=+0.12 decS=1.22 meanS=1.0233 mS=+1.24
+1990 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.07 decN=2.29 meanN=1.6800 mN=+0.36 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+1991 G1N1S1 ROBUST dG=+0.02 decG=1.74 meanG=1.3450 mG=+0.78 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=+0.16 decS=1.26 meanS=1.0267 mS=+1.28
+1992 G1N1S1 ROBUST dG=+0.19 decG=1.91 meanG=1.3592 mG=+0.95 dN=+0.30 decN=2.66 meanN=1.7108 mN=+0.73 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+1993 G1N1S1 ROBUST dG=+0.15 decG=1.87 meanG=1.3558 mG=+0.91 dN=+0.43 decN=2.79 meanN=1.7217 mN=+0.86 dS=-0.14 decS=0.96 meanS=1.0017 mS=+0.98
+1994 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.14 decN=2.22 meanN=1.6742 mN=+0.29 dS=+0.03 decS=1.13 meanS=1.0158 mS=+1.15
+1995 G1N1S1 NH_AMB dG=-0.19 decG=1.53 meanG=1.3275 mG=+0.57 dN=-0.30 decN=2.06 meanN=1.6608 mN=+0.13 dS=-0.08 decS=1.02 meanS=1.0067 mS=+1.04
+1996 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=+0.00 decN=2.36 meanN=1.6858 mN=+0.43 dS=-0.09 decS=1.01 meanS=1.0058 mS=+1.03
+1997 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.08 decN=2.28 meanN=1.6792 mN=+0.35 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+1998 G1N1S1 ROBUST dG=+0.12 decG=1.84 meanG=1.3533 mG=+0.88 dN=+0.25 decN=2.61 meanN=1.7067 mN=+0.68 dS=-0.02 decS=1.08 meanS=1.0117 mS=+1.10
+1999 G1N1S1 ROBUST dG=+0.04 decG=1.76 meanG=1.3467 mG=+0.80 dN=+0.14 decN=2.50 meanN=1.6975 mN=+0.57 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+2000 G1N1S1 ROBUST dG=-0.03 decG=1.69 meanG=1.3408 mG=+0.73 dN=+0.07 decN=2.43 meanN=1.6917 mN=+0.50 dS=-0.12 decS=0.98 meanS=1.0033 mS=+1.00
+2001 G1N1S1 NH_AMB dG=-0.16 decG=1.56 meanG=1.3300 mG=+0.60 dN=-0.31 decN=2.05 meanN=1.6600 mN=+0.12 dS=-0.01 decS=1.09 meanS=1.0125 mS=+1.11
+2002 G1N1S1 NH_AMB dG=-0.14 decG=1.58 meanG=1.3317 mG=+0.62 dN=-0.36 decN=2.00 meanN=1.6558 mN=+0.07 dS=+0.07 decS=1.17 meanS=1.0192 mS=+1.19
+2003 G1N1S1 ROBUST dG=+0.22 decG=1.94 meanG=1.3617 mG=+0.98 dN=+0.32 decN=2.68 meanN=1.7125 mN=+0.75 dS=+0.11 decS=1.21 meanS=1.0225 mS=+1.23
+2004 G1N0S1 NH_AMB dG=-0.22 decG=1.50 meanG=1.3250 mG=+0.54 dN=-0.53 decN=1.83 meanN=1.6417 mN=-0.10 dS=+0.09 decS=1.19 meanS=1.0208 mS=+1.21
+2005 G1N1S1 ROBUST dG=-0.07 decG=1.65 meanG=1.3375 mG=+0.69 dN=-0.23 decN=2.13 meanN=1.6667 mN=+0.20 dS=+0.08 decS=1.18 meanS=1.0200 mS=+1.20
+2006 G1N1S1 ROBUST dG=+0.06 decG=1.78 meanG=1.3483 mG=+0.82 dN=+0.22 decN=2.58 meanN=1.7042 mN=+0.65 dS=-0.11 decS=0.99 meanS=1.0042 mS=+1.01
+2007 G1N1S1 ROBUST dG=-0.09 decG=1.63 meanG=1.3358 mG=+0.67 dN=-0.04 decN=2.32 meanN=1.6825 mN=+0.39 dS=-0.14 decS=0.96 meanS=1.0017 mS=+0.98
+2008 G1N1S1 NH_AMB dG=-0.16 decG=1.56 meanG=1.3300 mG=+0.60 dN=-0.32 decN=2.04 meanN=1.6592 mN=+0.11 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+2009 G1N1S1 ROBUST dG=-0.12 decG=1.60 meanG=1.3333 mG=+0.64 dN=-0.17 decN=2.19 meanN=1.6717 mN=+0.26 dS=-0.07 decS=1.03 meanS=1.0075 mS=+1.05
+2010 G1N0S1 ROBUST dG=-0.36 decG=1.36 meanG=1.3133 mG=+0.40 dN=-0.70 decN=1.66 meanN=1.6275 mN=-0.27 dS=-0.03 decS=1.07 meanS=1.0108 mS=+1.09
+2011 G1N1S1 ROBUST dG=+0.01 decG=1.73 meanG=1.3442 mG=+0.77 dN=+0.22 decN=2.58 meanN=1.7042 mN=+0.65 dS=-0.20 decS=0.90 meanS=0.9967 mS=+0.92
+2012 G1N0S1 NH_AMB dG=-0.26 decG=1.46 meanG=1.3217 mG=+0.50 dN=-0.52 decN=1.84 meanN=1.6425 mN=-0.09 dS=+0.00 decS=1.10 meanS=1.0133 mS=+1.12
+2013 G1N1S1 ROBUST dG=-0.14 decG=1.58 meanG=1.3317 mG=+0.62 dN=-0.29 decN=2.07 meanN=1.6617 mN=+0.14 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+2014 G1N1S1 ROBUST dG=+0.11 decG=1.83 meanG=1.3525 mG=+0.87 dN=+0.28 decN=2.64 meanN=1.7092 mN=+0.71 dS=-0.06 decS=1.04 meanS=1.0083 mS=+1.06
+2015 G1N1S1 ROBUST dG=+0.11 decG=1.83 meanG=1.3525 mG=+0.87 dN=+0.17 decN=2.53 meanN=1.7000 mN=+0.60 dS=+0.04 decS=1.14 meanS=1.0167 mS=+1.16
+2016 G1N1S1 ROBUST dG=-0.06 decG=1.66 meanG=1.3383 mG=+0.70 dN=-0.07 decN=2.29 meanN=1.6800 mN=+0.36 dS=-0.04 decS=1.06 meanS=1.0100 mS=+1.08
+2017 G1N1S1 ROBUST dG=+0.06 decG=1.78 meanG=1.3483 mG=+0.82 dN=+0.16 decN=2.52 meanN=1.6992 mN=+0.59 dS=-0.05 decS=1.05 meanS=1.0092 mS=+1.07
+2018 G1N1S1 ROBUST dG=+0.09 decG=1.81 meanG=1.3508 mG=+0.85 dN=+0.13 decN=2.49 meanN=1.6967 mN=+0.56 dS=+0.05 decS=1.15 meanS=1.0175 mS=+1.17
+2019 G1N1S1 ROBUST dG=+0.13 decG=1.85 meanG=1.3542 mG=+0.89 dN=+0.22 decN=2.58 meanN=1.7042 mN=+0.65 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+2020 G1N1S1 NH_AMB dG=-0.29 decG=1.43 meanG=1.3192 mG=+0.47 dN=-0.38 decN=1.98 meanN=1.6542 mN=+0.05 dS=-0.18 decS=0.92 meanS=0.9983 mS=+0.94
+2021 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.12 decN=2.24 meanN=1.6758 mN=+0.31 dS=+0.02 decS=1.12 meanS=1.0150 mS=+1.14
+2022 G1N1S1 ROBUST dG=+0.07 decG=1.79 meanG=1.3492 mG=+0.83 dN=-0.03 decN=2.33 meanN=1.6833 mN=+0.40 dS=+0.16 decS=1.26 meanS=1.0267 mS=+1.28
+2023 G1N1S1 ROBUST dG=-0.05 decG=1.67 meanG=1.3392 mG=+0.71 dN=-0.11 decN=2.25 meanN=1.6767 mN=+0.32 dS=+0.01 decS=1.11 meanS=1.0142 mS=+1.13
+2024 G1N1S1 ROBUST dG=-0.03 decG=1.69 meanG=1.3408 mG=+0.73 dN=-0.19 decN=2.17 meanN=1.6700 mN=+0.24 dS=+0.11 decS=1.21 meanS=1.0225 mS=+1.23
+2025 G1N1S1 ROBUST dG=-0.16 decG=1.56 meanG=1.3300 mG=+0.60 dN=-0.27 decN=2.09 meanN=1.6633 mN=+0.16 dS=-0.05 decS=1.05 meanS=1.0092 mS=+1.07
+SCENARIO_TABLE_END
