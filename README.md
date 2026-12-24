@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**28 studies**
+**29 studies**
+
+## Sea-level extrapolation
+
+[Eight years of held-out observations](studies/SeaLevelHoldout/README.md) favor a 25-year line with the archived data. A quadratic narrowly leads after historical revisions, with a ranking sensitive to omitted years. Independent replication is pending.
 
 ## November 2026 and the 2 °C threshold
 

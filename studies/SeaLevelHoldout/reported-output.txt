@@ -1,0 +1,96 @@
+=== SL01 DATA INTEGRITY & PROVENANCE CHECK ===
+SL01 block lines: 2078, UTF-8 bytes: 42876
+Computed SHA256 : e719193fe6e515d8e32324326dc9c0856bd49b1252df9d1729143600f12664fc
+Expected SHA256 : e719193fe6e515d8e32324326dc9c0856bd49b1252df9d1729143600f12664fc
+SHA256 Verified : True
+OLD records     : 891 across 25 complete years (1993-2017)
+NEW records     : 1183 across 33 complete years (1993-2025)
+
+=== ANNUAL RECORD COUNTS & UNINTERPOLATED ARITHMETIC MEANS (mm) ===
+Year  N_OLD   Mean_OLD   N_NEW   Mean_NEW   NEW_minus_OLD
+1993     34   -28.6206      34   -16.1416        +12.4790
+1994     34   -24.8824      34   -11.3291        +13.5533
+1995     31   -21.7323      31    -6.0750        +15.6573
+1996     34   -19.4706      34    -2.7323        +16.7383
+1997     33   -16.3121      33     1.9535        +18.2656
+1998     33   -17.9636      33     0.9430        +18.9066
+1999     33   -14.8636      33     0.1293        +14.9930
+2000     34   -11.8647      34     4.6748        +16.5395
+2001     36    -6.2000      36    10.7082        +16.9082
+2002     36    -2.8944      36    11.3452        +14.2397
+2003     37    -0.1595      37    14.3807        +14.5402
+2004     37     2.7595      37    16.5245        +13.7651
+2005     37     7.7730      37    21.1014        +13.3284
+2006     36     8.9306      36    22.8476        +13.9171
+2007     37     8.9216      37    23.9532        +15.0316
+2008     36    12.6000      36    27.0039        +14.4039
+2009     37    17.0270      37    31.1001        +14.0731
+2010     37    18.3838      37    32.8986        +14.5148
+2011     37    17.6270      37    32.1755        +14.5485
+2012     37    28.1757      37    42.6342        +14.4586
+2013     37    30.6324      37    45.3991        +14.7666
+2014     36    34.5972      36    48.6879        +14.0907
+2015     37    44.4514      37    58.3571        +13.9057
+2016     38    47.1684      37    60.7604        +13.5920
+2017     37    48.4892      37    61.3181        +12.8289
+2018     --         --      37    64.5922              --
+2019     --         --      37    71.5990              --
+2020     --         --      35    73.4611              --
+2021     --         --      37    78.2972              --
+2022     --         --      36    80.8920              --
+2023     --         --      37    87.7157              --
+2024     --         --      37    91.3233              --
+2025     --         --      37    91.3173              --
+
+=== PRIMARY OLS PARAMETERS FITTED ON OLD (CU 2018_rel1, 1993-2017) ===
+Quadratic (x0=2005) : c0=4.002690, c1=3.134435 mm/yr, c2=0.04808131 mm/yr^2 (accel 2*c2=0.096163 mm/yr^2)
+Quadratic (raw x)   : b0=187007.529813, b1=-189.671619, b2=0.04808131
+LinFull 1993-2017   : c0(2005)=6.502918, slope=3.134435 mm/yr (raw b0=-6278.038444)
+Lin10   2008-2017   : c0(2005)=-2.707407, slope=4.349683 mm/yr (raw b0=-8723.821167)
+
+=== PRIMARY HOLDOUT EVALUATION (2018-2025, BASELINE 2015-2017) ===
+2015-2017 Baselines : Quad_fit=44.3314, LinFull_fit=40.9817, Lin10_fit=45.1391, NEW_obs=60.1452 mm
+Year   Obs_dGMSL  Quad_Pred  Quad_Err   LinFull_P  LinFull_E  Lin10_Pred   Lin10_Err
+2018      4.4470     8.5447   +4.0977      6.2689   +1.8219      8.6994    +4.2523
+2019     11.4538    12.9773   +1.5236      9.4033   -2.0505     13.0490    +1.5953
+2020     13.3159    17.5061   +4.1902     12.5377   -0.7782     17.3987    +4.0828
+2021     18.1520    22.1311   +3.9791     15.6722   -2.4798     21.7484    +3.5964
+2022     20.7468    26.8522   +6.1054     18.8066   -1.9402     26.0981    +5.3513
+2023     27.5705    31.6695   +4.0990     21.9410   -5.6294     30.4478    +2.8773
+2024     31.1781    36.5829   +5.4049     25.0755   -6.1026     34.7975    +3.6194
+2025     31.1721    41.5925  +10.4204     28.2099   -2.9622     39.1471    +7.9750
+8-Year MAE (mm)     : Quad=4.977539, LinFull=2.970595, Lin10=4.168732
+
+=== LEAVE-ONE-YEAR-OUT (LOO) 7-YEAR MAE WITHOUT REFITTING ===
+Drop 2018: Quad=5.103230, LinFull=3.134701, Lin10=4.156787 | Quad_Strictly_Best=False (margin=-1.968529 mm)
+Drop 2019: Quad=5.470963, LinFull=3.102041, Lin10=4.536369 | Quad_Strictly_Best=False (margin=-2.368921 mm)
+Drop 2020: Quad=5.090012, LinFull=3.283797, Lin10=4.181006 | Quad_Strictly_Best=False (margin=-1.806215 mm)
+Drop 2021: Quad=5.120172, LinFull=3.040706, Lin10=4.250491 | Quad_Strictly_Best=False (margin=-2.079467 mm)
+Drop 2022: Quad=4.816418, LinFull=3.117791, Lin10=3.999799 | Quad_Strictly_Best=False (margin=-1.698627 mm)
+Drop 2023: Quad=5.103042, LinFull=2.590760, Lin10=4.353223 | Quad_Strictly_Best=False (margin=-2.512282 mm)
+Drop 2024: Quad=4.916492, LinFull=2.523166, Lin10=4.247210 | Quad_Strictly_Best=False (margin=-2.393326 mm)
+Drop 2025: Quad=4.199981, LinFull=2.971796, Lin10=3.624974 | Quad_Strictly_Best=False (margin=-1.228185 mm)
+Most adverse LOO for Quad  : Drop 2023 (margin -2.512282 mm)
+Least adverse LOO for Quad : Drop 2025 (margin -1.228185 mm)
+PRIMARY HYPOTHESIS VERDICT : REFUTED (Quadratic fails 8-yr MAE and 0/8 LOO)
+
+=== PROSPECTIVE SAME-BASELINE PREDICTIONS (mm vs. 2015-2017 fitted mean) ===
+Year 2026: Quad=46.6983 mm, LinFull=31.3443 mm, Lin10=43.4968 mm
+Year 2027: Quad=51.9002 mm, LinFull=34.4788 mm, Lin10=47.8465 mm
+
+=== SECONDARY SENSITIVITY ANALYSES ===
+
+1. Base 2013-2017 (OLD fit) : Quad=3.816887, LinFull=4.621383, Lin10=3.277730 | LOO wins=0/8 | Pass=False
+
+2. Base 2017 only (OLD fit) : Quad=2.320140, LinFull=4.476657, Lin10=1.462202 | LOO wins=0/8 | Pass=False
+
+3. NEW 1993-2017 refit      : accel 2*c2=0.082349 mm/yr^2, LinFull=3.043395, Lin10=4.218452 mm/yr
+Base 2015-2017 scores    : Quad=3.400482, LinFull=3.425791, Lin10=3.446966 | LOO wins=2/8 | Pass=False
+
+=== LIVE-COMPUTED RANKING-CHANGE THRESHOLD CONDITIONS ===
+
+⚬ Trailing k-year baseline [2018-k..2017] (OLD fit): Quad strictly wins 8-yr MAE + 8/8 LOO iff k >= 9 (2009-2017; at k=9, Quad=2.8236 < Lin10=2.9982 < LinFull=7.3314 mm).
+
+⚬ Baseline offset dB added to NEW 2015-2017 mean (OLD fit): Lin10 < LinFull for dB < -0.6847 mm; Quad < LinFull for dB < -1.1468 mm; Quad < Lin10 requires dB < -5.3602 mm.
+
+⚬ Quadratic acceleration a = 2*c2 (holding OLD 25-yr rate 3.134435 mm/yr, base 2015-2017): 8-yr MAE win requires 0 < a < 0.070405 mm/yr^2; strict 8-yr MAE + 8/8 LOO win requires 0 < a < 0.062484 mm/yr^2.

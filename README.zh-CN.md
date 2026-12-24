@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**28 个专题**
+**29 个专题**
+
+## 海平面外推与历史修订
+
+[八年留出比较](studies/SeaLevelHoldout/README.zh-CN.md)中，旧档的长期直线平均误差最小。回修后再拟合，二次曲线略胜，但对删年敏感。待独立复现。
 
 ## 2026 年十一月与两度门槛
 
