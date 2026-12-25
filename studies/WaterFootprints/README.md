@@ -14,6 +14,16 @@ Withdrawal measures water taken from a source. Consumption tracks water used up 
 
 [Source links by record](sources.csv) · [Detailed tables in Chinese](tables.zh-CN.md)
 
+## Does growth persist outside the five largest increases?
+
+**Yes.** For the 31 other matched campuses combined, annual water consumption rose **22.22%** from 2024 to 2025. The 36 matched locations include 30 increases, two ties and four declines. The five largest increases were at New Albany, Council Bluffs, Mayes County, Lockbourne and Bristow. Two Ohio sites accounted for 25.56% of the global net increase.
+
+The global data center total rose from 7,787 to 10,523 million US gallons. It includes unallocated consumption and four sites listed separately only in 2025. A new line in a report need not indicate a new facility. This comparison concerns consumption, distinct from water withdrawal, and does not isolate AI use.
+
+[Site changes](WaterLedger/changes.csv) · [Annual observations](WaterLedger/water_sites.csv) · [Sources](WaterLedger/sources.csv) · [Offline interactive report](WaterLedger/WaterLedger.html) · [Download data and scripts](WaterLedger-evidence.zip)
+
+This extends [record 090](#r090). The [method notes](WaterLedger/README.md) explain the two denominators. Download the HTML and open it locally. Package checksums were verified. The reported results await independent replication.
+
 ## Findings and limits
 
 <a id="r085"></a>

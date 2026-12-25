@@ -2,7 +2,12 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**37 个专题**
+**38 个专题**
+
+## 企业能源与用水
+
+- [四家公司、六个报告时间窗](studies/ScopeLens/README.zh-CN.md) · 四家公司 2025 年的市场法范围二排放都高于 2022 年，其中三家在中间出现过年度下降。
+- [谷歌耗水增量集中在哪里](studies/WaterFootprints/README.zh-CN.md) · 去掉增量最大的五处，其他 31 个匹配园区的合计耗水量仍增长 22.22%。新增逐园区数据和双语交互报告。
 
 ## 1.5°C 外推日期
 
