@@ -2,11 +2,12 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**39 个专题**
+**40 个专题**
 
 ## 航空与气候
 
-[航空尾迹试验，补 41 行能对齐两套数字吗？](studies/ContrailTrial/README.zh-CN.md) · 在直接用总量计算的条件下，仅补行无法对齐未调整指标。按机型调整的三项降幅都与论文吻合。
+- [只能筛选 115 条航班记录，按什么排序？](studies/ContrailScreening/README.zh-CN.md) · 1,148 条对照记录中，预报增温最高的 115 条覆盖了增温指标的 34.15%。按预报尾迹长度选取时覆盖 29.55%。
+- [航空尾迹试验，补 41 行能对齐两套数字吗？](studies/ContrailTrial/README.zh-CN.md) · 在直接用总量计算的条件下，仅补行无法对齐未调整指标。按机型调整的三项降幅都与论文吻合。
 
 ## 企业能源与用水
 
