@@ -2,11 +2,12 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**39 studies**
+**40 studies**
 
 ## Aviation and climate
 
-[Can 41 extra rows reconcile a contrail trial?](studies/ContrailTrial/README.md) · The published and public counts differ. Appending rows alone fails a direct comparison of unadjusted rates. All three aircraft-adjusted reductions match at published precision.
+- [Which 115 flights would a warming forecast flag?](studies/ContrailScreening/README.md) · The top 115 of 1,148 control records captured 34.15% of a warming indicator. Ranking by predicted contrail length captured 29.55%.
+- [Can 41 extra rows reconcile a contrail trial?](studies/ContrailTrial/README.md) · The published and public counts differ. Appending rows alone fails a direct comparison of unadjusted rates. All three aircraft-adjusted reductions match at published precision.
 
 ## Corporate energy and water
 
