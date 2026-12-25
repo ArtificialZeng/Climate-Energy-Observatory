@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="617" viewBox="0 0 1000 617" role="img" aria-labelledby="title desc"><title id="title">哪些连续三个月的大气信号超过了 2026 年秋季？</title><desc id="desc">两个厄尔尼诺事件中的八个时段在部分权重下领先。没有一个来自历年九至十一月。</desc><rect width="1000" height="617" fill="#ffffff"/><g font-family="Arial, PingFang SC, sans-serif">
+<text x="28" y="40" text-anchor="start" font-weight="700" font-size="26" fill="#193547">哪些连续三个月的大气信号超过了 2026 年秋季？</text>
+<text x="28" y="72" text-anchor="start" font-weight="500" font-size="18" fill="#435865">2026 年 9 至 11 月综合得分减去历史得分，单位为综合分</text>
+<circle cx="36" cy="105" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="53" y="111" text-anchor="start" font-weight="600" font-size="16" fill="#244d7c">四项等权</text>
+<path d="M 228 97 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<text x="245" y="111" text-anchor="start" font-weight="600" font-size="16" fill="#193547">允许权重下 2026 年的最低分差</text>
+<text x="28" y="154" text-anchor="start" font-weight="700" font-size="15" fill="#193547">历史时段</text>
+<text x="235" y="154" text-anchor="start" font-weight="700" font-size="15" fill="#b14317">历史时段领先</text>
+<text x="734" y="154" text-anchor="end" font-weight="700" font-size="15" fill="#007569">2026 年领先</text>
+<text x="837" y="154" text-anchor="middle" font-weight="700" font-size="15" fill="#244d7c">等权</text>
+<text x="937" y="154" text-anchor="middle" font-weight="700" font-size="15" fill="#193547">最低</text>
+<rect x="18" y="506" width="964" height="42" rx="4" fill="#e7f6f1"/>
+<path d="M275 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="275" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">−0.5</text>
+<path d="M345 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="345" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">−0.4</text>
+<path d="M415 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="415" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">−0.3</text>
+<path d="M485 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="485" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">−0.2</text>
+<path d="M555 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="555" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">−0.1</text>
+<path d="M625 171V548" stroke="#54717d" stroke-width="2"/>
+<text x="625" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">0</text>
+<path d="M695 171V548" stroke="#d3dfe4" stroke-width="1"/>
+<text x="695" y="569" text-anchor="middle" font-weight="500" font-size="14" fill="#496677">+0.1</text>
+<text x="28" y="197" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1982-12  –  1983-02</text>
+<path d="M261.16683996 191H389.42804268" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 261.16683996 183 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="389.42804268" cy="191" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="197" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.337</text>
+<text x="937" y="197" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.520</text>
+<text x="28" y="239" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1983-01  –  1983-03</text>
+<path d="M275.0293335 233H447.02096436" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 275.0293335 225 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="447.02096436" cy="233" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="239" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.254</text>
+<text x="937" y="239" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.500</text>
+<text x="28" y="281" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1997-12  –  1998-02</text>
+<path d="M333.65260492 275H584.4254835" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 333.65260492 267 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="584.4254835" cy="275" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="281" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.058</text>
+<text x="937" y="281" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.416</text>
+<text x="28" y="323" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1997-11  –  1998-01</text>
+<path d="M367.39156773 317H568.43891339" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 367.39156773 309 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="568.43891339" cy="317" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="323" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.081</text>
+<text x="937" y="323" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.368</text>
+<text x="28" y="365" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1982-11  –  1983-01</text>
+<path d="M378.41997974000003 359H432.29038283" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 378.41997974000003 351 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="432.29038283" cy="359" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="365" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.275</text>
+<text x="937" y="365" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.352</text>
+<text x="28" y="407" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1998-01  –  1998-03</text>
+<path d="M400.35763387 401H696.14126194" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 400.35763387 393 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="696.14126194" cy="401" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="407" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">+0.102</text>
+<text x="937" y="407" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.321</text>
+<text x="28" y="449" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1983-02  –  1983-04</text>
+<path d="M475.95339194 443H713.08892806" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 475.95339194 435 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="713.08892806" cy="443" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="449" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">+0.126</text>
+<text x="937" y="449" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.213</text>
+<text x="28" y="491" text-anchor="start" font-weight="500" font-size="17" fill="#193547">1997-10  –  1997-12</text>
+<path d="M521.44422887 485H589.50649727" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 521.44422887 477 l 8 8 -8 8 -8 -8 Z" fill="#b14317" stroke="white" stroke-width="1.5"/>
+<circle cx="589.50649727" cy="485" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="491" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">−0.051</text>
+<text x="937" y="491" text-anchor="middle" font-weight="600" font-size="17" fill="#b14317">−0.148</text>
+<text x="28" y="533" text-anchor="start" font-weight="600" font-size="17" fill="#007569">1997-09  –  1997-11</text>
+<path d="M671.7875387 527H712.75891537" stroke="#8ba1b1" stroke-width="3"/>
+<path d="M 671.7875387 519 l 8 8 -8 8 -8 -8 Z" fill="#007569" stroke="white" stroke-width="1.5"/>
+<circle cx="712.75891537" cy="527" r="6" fill="#244d7c" stroke="white" stroke-width="1.5"/>
+<text x="837" y="533" text-anchor="middle" font-weight="600" font-size="17" fill="#244d7c">+0.125</text>
+<text x="937" y="533" text-anchor="middle" font-weight="600" font-size="17" fill="#007569">+0.067</text>
+<text x="28" y="601" text-anchor="start" font-weight="500" font-size="16" fill="#405c69">高亮行是历年 9 至 11 月中最接近 2026 年的一次。历史时段存在重叠。</text>
+</g></svg>

@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**40 个专题**
+**41 个专题**
+
+## 厄尔尼诺的大气信号
+
+- [2026 年 9 至 11 月的大气得分破纪录了吗？](studies/ElNinoAtmosphere/README.zh-CN.md) · 对比历年同期，2026 年在允许的权重下都领先。跨季节比较时，等权下有六个历史时段更高。
 
 ## 航空与气候
 
