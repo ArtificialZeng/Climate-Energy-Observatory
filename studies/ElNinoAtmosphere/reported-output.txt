@@ -1,0 +1,120 @@
+=== 1. INPUT INTEGRITY & PROVENANCE CHECK ===
+File: EN01.txt | Bytes: 8053 (expected 8053) | SingleTrailingLF: True | HasCR: False
+SHA256: f5496daf4f2f70d69273d8360d3407a7fdd0cb5d5204b6a3bf8f479102c69138
+SHA256_Match: True
+Columns: ['EQ10', 'C8510', 'Z2010', 'OLR100'] | Monthly_Rows: 575 (1979-01 to 2026-11)
+
+=== 2. RAW MONTHLY BASE-PERIOD AUDIT (1981-2010 vs 1991-2020) ===
+Period 1981-2010 | EQ10 | overall_mean=  -0.3000 | max_abs_cal_month_mean=  1.7333 | pop_std=  10.5052
+Period 1981-2010 | C8510 | overall_mean=  +0.0444 | max_abs_cal_month_mean=  0.4667 | pop_std=  25.3072
+Period 1981-2010 | Z2010 | overall_mean=  +0.0222 | max_abs_cal_month_mean=  0.4667 | pop_std=  48.6575
+Period 1981-2010 | OLR100 | overall_mean= -76.4556 | max_abs_cal_month_mean=255.0000 | pop_std=1522.3272
+Period 1991-2020 | EQ10 | overall_mean=  +0.0111 | max_abs_cal_month_mean=  0.1333 | pop_std=  10.0286
+Period 1991-2020 | C8510 | overall_mean=  +0.9250 | max_abs_cal_month_mean=  5.4000 | pop_std=  22.0293
+Period 1991-2020 | Z2010 | overall_mean=  +2.3083 | max_abs_cal_month_mean= 17.8667 | pop_std=  46.4870
+Period 1991-2020 | OLR100 | overall_mean=  -0.0028 | max_abs_cal_month_mean=  0.1333 | pop_std=1504.0767
+
+=== 3. POOLED 1991-01..2020-12 THREE-MONTH BASELINE (N=358 WINDOWS) ===
+First_Baseline_Window: 1991-01..1991-03 | Last_Baseline_Window: 2020-10..2020-12
+EQ10  : pooled_mean =   -0.02048417 | pooled_pop_std =    9.35861580
+C8510 : pooled_mean =   +0.81750466 | pooled_pop_std =   19.91169747
+Z2010 : pooled_mean =   +2.13314711 | pooled_pop_std =   39.11604709
+OLR100: pooled_mean =   -5.67318436 | pooled_pop_std = 1398.16254307
+
+=== 4. TARGET WINDOW (2026-09..2026-11) & SINGLE-COLUMN STANDING vs 562 HIST WINDOWS ===
+Month 2026-09 raw: [-25, -76, -54, -3619]
+Month 2026-10 raw: [-27, -86, -86, -4354]
+Month 2026-11 raw: [-33, -84, -124, -4464]
+Target 3-mo raw means : [-28.333333, -82.000000, -88.000000, -4145.666667]
+Target negated z-score: [3.02532445, 4.15923880, 2.30424989, 2.96102446]
+Col EQ10  : hist_strictly_above=4, hist_ge(incl_ties)=5 | max_hist=1982-12..1983-02 (mean=-32.67, z_neg=3.488356)
+Col C8510 : hist_strictly_above=1, hist_ge(incl_ties)=1 | max_hist=1997-09..1997-11 (mean=-84.00, z_neg=4.259682)
+Col Z2010 : hist_strictly_above=11, hist_ge(incl_ties)=11 | max_hist=1998-01..1998-03 (mean=-166.67, z_neg=4.315360)
+Col OLR100: hist_strictly_above=6, hist_ge(incl_ties)=6 | max_hist=2015-12..2016-02 (mean=-4978.67, z_neg=3.556806)
+
+=== 5. MAIN FROZEN HYPOTHESIS TEST (1979-01..2025-12, RATIO <= 2) ===
+Historical_Windows_Tested: 562 (1979-01..1979-03 to 2025-10..2025-12)
+Verdict: REFUTED (global_min_weighted_diff = -0.5197616572)
+Counterexample_or_Tie_Windows: 8 under ratio<=2 | 6 under equal_weights
+Strongest_Historical_Opponent(s): ['1982-12..1983-02'] (Episode 1982/1983)
+Most_Adverse_Weights: raw_endpoint=(1.0, 1.0, 2.0, 1.0) -> normalized=[0.200000, 0.200000, 0.400000, 0.200000]
+Equal_Weight_Diff_vs_Strongest_Opponent: -0.3365313676
+Column-by-column decomposition (Target 2026-09..2026-11 vs Opponent 1982-12..1983-02):
+EQ10  : target_mean=   -28.33 (z_neg=+3.02532445) | opp_mean=   -32.67 (z_neg=+3.48835589) | z_diff=-0.46303144 | wz_diff=-0.09260629
+C8510 : target_mean=   -82.00 (z_neg=+4.15923880) | opp_mean=   -74.00 (z_neg=+3.75746492) | z_diff=+0.40177388 | wz_diff=+0.08035478
+Z2010 : target_mean=   -88.00 (z_neg=+2.30424989) | opp_mean=  -137.00 (z_neg=+3.55693270) | z_diff=-1.25268282 | wz_diff=-0.50107313
+OLR100: target_mean= -4145.67 (z_neg=+2.96102446) | opp_mean= -4190.67 (z_neg=+2.99320955) | z_diff=-0.03218510 | wz_diff=-0.00643702
+
+Top 15 closest historical windows (all seasons, retaining any ties):
+1. 1982-12..1983-02 (Ep 1982/1983) | min_diff=-0.5197616572 | eq_diff=-0.3365313676 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[-0.46303, 0.40177, -1.25268, -0.03219] | means=[-32.67, -74.00, -137.00, -4190.67]
+2. 1983-01..1983-03 (Ep 1982/1983) | min_diff=-0.4999580950 | eq_diff=-0.2542557652 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[-0.32056, 0.31807, -1.48277, 0.46823] | means=[-31.33, -75.67, -146.00, -3491.00]
+3. 1997-12..1998-02 (Ep 1997/1998) | min_diff=-0.4162105644 | eq_diff=-0.0579635950 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[0.32056, 0.87051, -1.84920, 0.42627] | means=[-25.33, -64.67, -160.33, -3549.67]
+4. 1997-11..1998-01 (Ep 1997/1998) | min_diff=-0.3680120461 | eq_diff=-0.0808015523 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[0.07124, 0.68636, -1.51685, 0.43605] | means=[-27.67, -68.33, -147.33, -3536.00]
+5. 1982-11..1983-01 (Ep 1982/1983) | min_diff=-0.3522571718 | eq_diff=-0.2752994531 | raw_w=(2.0, 1.0, 2.0, 1.0) | d=[-0.35618, 0.10044, -0.65617, -0.18930] | means=[-31.67, -80.00, -113.67, -4410.33]
+6. 1998-01..1998-03 (Ep 1997/1998) | min_diff=-0.3209176659 | eq_diff=+0.1016303742 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[0.85483, 0.70310, -2.01111, 0.85970] | means=[-20.33, -68.00, -166.67, -2943.67]
+7. 1983-02..1983-04 (Ep 1982/1983) | min_diff=-0.2129237258 | eq_diff=+0.1258413258 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[0.53427, 0.25111, -1.56798, 1.28597] | means=[-23.33, -77.00, -149.33, -2347.67]
+8. 1997-10..1997-12 (Ep 1997/1998) | min_diff=-0.1479368159 | eq_diff=-0.0507050039 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[0.03562, 0.13392, -0.53686, 0.16450] | means=[-28.00, -79.33, -109.00, -3915.67]
+9. 1997-09..1997-11 (Ep 1997/1998) | min_diff=+0.0668393410 | eq_diff=+0.1253698791 | raw_w=(2.0, 2.0, 1.0, 1.0) | d=[0.00000, -0.10044, 0.34087, 0.26106] | means=[-28.33, -84.00, -74.67, -3780.67]
+10. 1982-10..1982-12 (Ep 1982/1983) | min_diff=+0.1682452691 | eq_diff=+0.2086395877 | raw_w=(1.0, 1.0, 2.0, 2.0) | d=[0.39180, 0.26785, 0.11078, 0.06413] | means=[-24.67, -76.67, -83.67, -4056.00]
+11. 1998-02..1998-04 (Ep 1997/1998) | min_diff=+0.2207291323 | eq_diff=+0.7169068964 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[1.78089, 1.02118, -1.76398, 1.82954] | means=[-11.67, -61.67, -157.00, -1587.67]
+12. 1983-03..1983-05 (Ep 1982/1983) | min_diff=+0.2785599645 | eq_diff=+0.5825453803 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[1.03292, 0.55244, -0.93738, 1.68221] | means=[-18.67, -71.00, -124.67, -1793.67]
+13. 2015-12..2016-02 (Ep 2015/2016) | min_diff=+0.3308633273 | eq_diff=+0.6185271251 | raw_w=(2.0, 1.0, 1.0, 2.0) | d=[0.10685, 2.49435, 0.46869, -0.59578] | means=[-27.33, -32.33, -69.67, -4978.67]
+14. 1997-08..1997-10 (Ep 1997/1998) | min_diff=+0.3318993962 | eq_diff=+0.4440522038 | raw_w=(2.0, 1.0, 1.0, 2.0) | d=[-0.03562, 0.38503, 1.17599, 0.25081] | means=[-28.67, -74.33, -42.00, -3795.00]
+15. 2015-11..2016-01 (Ep 2015/2016) | min_diff=+0.3806317667 | eq_diff=+0.6113649125 | raw_w=(2.0, 1.0, 2.0, 2.0) | d=[0.24932, 2.22650, 0.14487, -0.17523] | means=[-26.00, -37.67, -82.33, -4390.67]
+
+Top 5 opponents from distinct ENSO event episodes (strictly disjoint calendar-year sets):
+1. Episode 1982/1983 | 1982-12..1983-02 | min_diff=-0.5197616572 | eq_diff=-0.3365313676 | raw_w=(1.0, 1.0, 2.0, 1.0) | means=[-32.67, -74.00, -137.00, -4190.67]
+2. Episode 1997/1998 | 1997-12..1998-02 | min_diff=-0.4162105644 | eq_diff=-0.0579635950 | raw_w=(1.0, 1.0, 2.0, 1.0) | means=[-25.33, -64.67, -160.33, -3549.67]
+3. Episode 2015/2016 | 2015-12..2016-02 | min_diff=+0.3308633273 | eq_diff=+0.6185271251 | raw_w=(2.0, 1.0, 1.0, 2.0) | means=[-27.33, -32.33, -69.67, -4978.67]
+4. Episode 1991/1992 | 1992-01..1992-03 | min_diff=+0.4374174540 | eq_diff=+0.5542220720 | raw_w=(1.0, 1.0, 1.0, 2.0) | means=[-20.00, -64.67, -69.00, -4187.33]
+5. Episode 1986/1987 | 1987-03..1987-05 | min_diff=+1.1580763943 | eq_diff=+1.2961965763 | raw_w=(1.0, 1.0, 2.0, 2.0) | means=[-14.33, -43.67, -57.67, -2764.00]
+
+Top 5 opponents by distinct center-month calendar year (and start-month calendar year):
+[CenterYear 1983] #1: 1982-12..1983-02 | min_diff=-0.5197616572 | eq_diff=-0.3365313676 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[CenterYear 1998] #2: 1997-12..1998-02 | min_diff=-0.4162105644 | eq_diff=-0.0579635950 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[CenterYear 1997] #3: 1997-11..1998-01 | min_diff=-0.3680120461 | eq_diff=-0.0808015523 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[CenterYear 1982] #4: 1982-11..1983-01 | min_diff=-0.3522571718 | eq_diff=-0.2752994531 | raw_w=(2.0, 1.0, 2.0, 1.0)
+[CenterYear 2016] #5: 2015-12..2016-02 | min_diff=+0.3308633273 | eq_diff=+0.6185271251 | raw_w=(2.0, 1.0, 1.0, 2.0)
+[StartYear 1982] #1: 1982-12..1983-02 | min_diff=-0.5197616572 | eq_diff=-0.3365313676 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[StartYear 1983] #2: 1983-01..1983-03 | min_diff=-0.4999580950 | eq_diff=-0.2542557652 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[StartYear 1997] #3: 1997-12..1998-02 | min_diff=-0.4162105644 | eq_diff=-0.0579635950 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[StartYear 1998] #4: 1998-01..1998-03 | min_diff=-0.3209176659 | eq_diff=+0.1016303742 | raw_w=(1.0, 1.0, 2.0, 1.0)
+[StartYear 2015] #5: 2015-12..2016-02 | min_diff=+0.3308633273 | eq_diff=+0.6185271251 | raw_w=(2.0, 1.0, 1.0, 2.0)
+
+=== 6. ADDITIONAL CHECK A: LEAVE-ONE-OUT (DROP 1 INDICATOR, RATIO <= 2) ===
+Drop EQ10   (keep ['C8510', 'Z2010', 'OLR100']): REFUTED | min_diff=-0.6148539001 (opp=1998-01..1998-03, raw_w=(1.0, 2.0, 1.0), eq_at_opp=-0.1494352580) | min_eq_diff=-0.2943646774 (eq_opp=1982-12..1983-02) | counterexamples=9
+Drop C8510  (keep ['EQ10', 'Z2010', 'OLR100']): REFUTED | min_diff=-0.7501455422 (opp=1982-12..1983-02, raw_w=(1.0, 2.0, 1.0), eq_at_opp=-0.5826331177) | min_eq_diff=-0.5826331177 (eq_opp=1982-12..1983-02) | counterexamples=9
+Drop Z2010  (keep ['EQ10', 'C8510', 'OLR100']): REFUTED | min_diff=-0.2003021632 (opp=1982-11..1983-01, raw_w=(2.0, 1.0, 1.0), eq_at_opp=-0.1483435410) | min_eq_diff=-0.1483435410 (eq_opp=1982-11..1983-01) | counterexamples=2
+Drop OLR100 (keep ['EQ10', 'C8510', 'Z2010']): REFUTED | min_diff=-0.7420060163 (opp=1983-01..1983-03, raw_w=(1.0, 1.0, 2.0), eq_at_opp=-0.4950855502) | min_eq_diff=-0.4950855502 (eq_opp=1983-01..1983-03) | counterexamples=10
+
+=== 7. ADDITIONAL CHECK B: SAME-SEASON ONLY (SON 1979..2025, 47 WINDOWS) ===
+SON_Verdict (ratio<=2): PASSES_SAME_SEASON | min_diff=+0.0668393410
+1. 1997-09..1997-11 | min_diff=+0.0668393410 | eq_diff=+0.1253698791 | raw_w=(2.0, 2.0, 1.0, 1.0) | d=[0.00000, -0.10044, 0.34087, 0.26106]
+2. 1982-09..1982-11 | min_diff=+0.6932285939 | eq_diff=+0.7354450561 | raw_w=(2.0, 1.0, 1.0, 2.0) | d=[0.64112, 0.78681, 0.93738, 0.57647]
+3. 2015-09..2015-11 | min_diff=+0.8013080607 | eq_diff=+0.9864576217 | raw_w=(2.0, 1.0, 2.0, 1.0) | d=[0.42741, 2.22650, 0.43460, 0.85732]
+4. 1994-09..1994-11 | min_diff=+1.7851230899 | eq_diff=+2.0354058708 | raw_w=(1.0, 1.0, 2.0, 1.0) | d=[2.27954, 2.76220, 0.78399, 2.31590]
+5. 2023-09..2023-11 | min_diff=+1.8079694916 | eq_diff=+2.0131625217 | raw_w=(2.0, 1.0, 2.0, 1.0) | d=[1.38909, 3.18071, 1.40607, 2.07677]
+
+=== 8. ADDITIONAL CHECK C: INCLUDE PRE-TARGET 2026 WINDOWS (UP TO 2026-08..2026-10) ===
+2025-11..2026-01 | min_diff=+3.8593953282 | eq_diff=+4.0583062482 | raw_w=(2.0, 1.0, 1.0, 2.0)
+2025-12..2026-02 | min_diff=+3.9813840973 | eq_diff=+4.1043723531 | raw_w=(2.0, 1.0, 1.0, 2.0)
+2026-01..2026-03 | min_diff=+3.9699365218 | eq_diff=+4.2125431367 | raw_w=(2.0, 1.0, 1.0, 2.0)
+2026-02..2026-04 | min_diff=+3.8093940428 | eq_diff=+4.0244171507 | raw_w=(2.0, 1.0, 1.0, 2.0)
+2026-03..2026-05 | min_diff=+3.1284996474 | eq_diff=+3.3229308106 | raw_w=(2.0, 1.0, 1.0, 1.0)
+2026-04..2026-06 | min_diff=+2.3264791592 | eq_diff=+2.4532234175 | raw_w=(2.0, 1.0, 2.0, 1.0)
+2026-05..2026-07 | min_diff=+1.4629521506 | eq_diff=+1.5870278487 | raw_w=(2.0, 1.0, 2.0, 1.0)
+2026-06..2026-08 | min_diff=+0.9404282068 | eq_diff=+1.0063506946 | raw_w=(2.0, 1.0, 1.0, 1.0)
+2026-07..2026-09 | min_diff=+0.5654913977 | eq_diff=+0.6215714895 | raw_w=(2.0, 1.0, 1.0, 2.0)
+2026-08..2026-10 | min_diff=+0.3075152104 | eq_diff=+0.3534057054 | raw_w=(2.0, 1.0, 1.0, 2.0)
+
+=== 9. ADDITIONAL CHECK D: RELAXING WEIGHT RATIO UPPER BOUND R FROM 1 UPWARD ===
+(a) All-season universal-weight min_w min_h: at R=1 already -0.3365313676 < 0 (opp 1982-12..1983-02); non-increasing for all R>=1 -> inf limit -2.0111098265 (1998-01..1998-03 Z2010). Never positive for any R>=1.
+(b) Same-season (SON-only) universal-weight min_w min_h: positive for 1<=R<5.9926542098; first hits 0 (tie) at exact R_SON_crit = 5.9926542098 vs 1997-09..1997-11.
+(c) All-season cherry-picked max_w min_h (existential flip): impossible for 1<=R<27.7133238975; first ties all 562 windows at R_exist_crit = 27.7133238975 (dual certificate check=27.7133238975, min_margin=-2.776e-17, w=[0.025595, 0.709316, 0.025595, 0.239495]).
+
+=== 10. ADDITIONAL CHECK E: MONTHLY +/-0.5 LAST-DIGIT ROUNDING SENSITIVITY ===
+Fixed-baseline max |Delta d_c| = 1/sigma_c = [0.10685341, 0.05022174, 0.02556496, 0.00071522]
+Fixed-baseline global min_diff (ratio<=2) conservative interval: [-0.5629355688, -0.4779776013] (strictly < 0)
+Fixed-baseline global eq_diff  (ratio=1)  conservative interval: [-0.3823701986, -0.2906925366] (strictly < 0)
+Re-estimated-std (Minkowski sigma_tilde in [sigma-0.5, sigma+0.5], mean cancels) global min_diff interval: [-0.5806115540, -0.4658389660] (strictly < 0)
+Fixed-baseline SON-only min_diff conservative interval: [+0.0101009296, +0.1235777523]

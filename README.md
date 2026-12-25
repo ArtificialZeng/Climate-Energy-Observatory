@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**40 studies**
+**41 studies**
+
+## El Niño in the atmosphere
+
+- [Did September–November 2026 set an atmospheric record?](studies/ElNinoAtmosphere/README.md) · The four-indicator score led all earlier September–November periods across the allowed weights. Six periods from other seasons scored higher at equal weights.
 
 ## Aviation and climate
 
