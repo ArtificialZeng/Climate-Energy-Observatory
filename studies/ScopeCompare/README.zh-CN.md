@@ -8,6 +8,8 @@
 
 **结论边界**　Alphabet 采用自然年，微软采用财年，且微软在 2025 财年改变了证书处理办法。公司整体排放不能直接归因于云计算或 AI。
 
+另见[四家公司扩展研究](../ScopeLens/README.zh-CN.md)，收录 Meta、亚马逊及重述对趋势的影响。
+
 ## 数据与方法
 
 [comparison_windows.csv](evidence/comparison_windows.csv) · [scopecompare.csv](evidence/scopecompare.csv) · [sources.csv](evidence/sources.csv)

@@ -8,6 +8,8 @@ Location-based reporting reflects the local electricity mix. Market-based report
 
 **Limits**　Alphabet reports calendar years. Microsoft uses fiscal years and changed its certificate treatment in FY2025. These are company-wide inventories. They do not isolate cloud services or AI.
 
+See the [four-company extension](../ScopeLens/README.md) for Meta, Amazon and the effects of reporting revisions.
+
 ## Data and methods
 
 [comparison_windows.csv](evidence/comparison_windows.csv) · [scopecompare.csv](evidence/scopecompare.csv) · [sources.csv](evidence/sources.csv)

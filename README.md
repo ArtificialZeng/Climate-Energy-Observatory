@@ -2,7 +2,12 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**37 studies**
+**38 studies**
+
+## Corporate energy and water
+
+- [Four companies, six reporting windows](studies/ScopeLens/README.md) · All four had higher market-based Scope 2 emissions in 2025 than in 2022. Three recorded an annual decline along the way.
+- [Where Google’s water consumption rose](studies/WaterFootprints/README.md) · Even after removing the five largest increases, consumption across the other 31 matched campuses rose 22.22%. Includes the site data and a bilingual interactive report.
 
 ## Sensitivity of the 1.5°C date
 

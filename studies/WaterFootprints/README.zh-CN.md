@@ -14,6 +14,16 @@
 
 [逐条资料链接](sources.csv) · [中文明细表](tables.zh-CN.md)
 
+## 去掉增量最大的五处，其余园区还在增长吗？
+
+**仍在增长。** 从 2024 到 2025 年，其余 31 个可配对园区的合计耗水量增长 **22.22%**。全部 36 个匹配园区里，30 个增加，2 个持平，4 个下降。增量最大的五处是 New Albany、Council Bluffs、Mayes County、Lockbourne 和 Bristow。俄亥俄州的两处增量占全球净增量的 25.56%。
+
+全球数据中心合计耗水量由 77.87 亿增至 105.23 亿美制加仑。该合计包含未分配的耗水量及 2025 年才单列的四个园区。单列不代表新建。耗水与取水的定义不同，园区总数也无法单独识别 AI 用水。
+
+[逐园区变化](WaterLedger/changes.csv) · [年度记录](WaterLedger/water_sites.csv) · [来源](WaterLedger/sources.csv) · [离线交互报告](WaterLedger/WaterLedger.html) · [数据与脚本包](WaterLedger-evidence.zip)
+
+这是[第 090 条记录](#r090)的补充。[方法说明](WaterLedger/README.zh-CN.md)解释两种分母。下载网页后可在本地打开。已核对研究包校验值，未独立复算。
+
 ## 发现与边界
 
 <a id="r085"></a>
