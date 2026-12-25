@@ -2,7 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**35 studies**
+**37 studies**
+
+## Sensitivity of the 1.5°C date
+
+[How stable is a 2029 crossing of 1.5°C in the Copernicus trend chart?](studies/WarmingWindow/README.md) · Across 350 tests that each leave out a year of data, 18 move the fitted date into 2030. Warming stays positive in every fit.
+
+## Data centers and retail power prices
+
+[Did households in early data center hubs see a bigger price increase than businesses?](studies/DataCenterPrices/README.md) · The comparison changes with the customer class. A seven-byte code discrepancy leaves the results provisional.
 
 ## Mauna Loa CO₂ forecast
 
