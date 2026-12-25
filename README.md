@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**38 studies**
+**39 studies**
+
+## Aviation and climate
+
+[Can 41 extra rows reconcile a contrail trial?](studies/ContrailTrial/README.md) · The published and public counts differ. Appending rows alone fails a direct comparison of unadjusted rates. All three aircraft-adjusted reductions match at published precision.
 
 ## Corporate energy and water
 

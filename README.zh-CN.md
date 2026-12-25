@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**38 个专题**
+**39 个专题**
+
+## 航空与气候
+
+[航空尾迹试验，补 41 行能对齐两套数字吗？](studies/ContrailTrial/README.zh-CN.md) · 在直接用总量计算的条件下，仅补行无法对齐未调整指标。按机型调整的三项降幅都与论文吻合。
 
 ## 企业能源与用水
 
