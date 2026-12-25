@@ -1,0 +1,66 @@
+=== 0. INPUT INTEGRITY ===
+File: CT01.txt | Bytes: 918 | SHA256: 45af8bd3e6fc3d67c4da557672d89f0ad71d879d4ed44251400a76b31c2f99c2
+
+=== 1. DISJOINT SUBSET SAMPLE FLOW (2363 CSV) ===
+C     : n=1148 | region_km=5033573.9750867645 | contrail_km=299316.9628411623
+T1only: n=1025 | region_km=4494929.1160784616 | contrail_km=248990.8882182896
+T2only: n=  78 | region_km=346212.5667240959 | contrail_km=21583.3303069744
+T3    : n= 112 | region_km=503760.3628101881 | contrail_km=10639.9029692657
+Total CSV rows: 2363 (Paper N_C+N_L1 = 2404; deficit = 41 = 24 C + 17 T1only)
+
+=== 2. BASELINE NESTED GROUPS: UNADJUSTED METRICS ===
+C : N=1148 (paper 1172, diff +24) | C_km=299316.962841 (F1 299317, match=True) | D_km=5033573.975087 | rate=5.94641033% (T1 5.9%, match=True)
+L1: N=1215 (paper 1232, diff +17) | C_km=281214.121495 (F1 281214, match=True) | D_km=5344902.045613 | rate=5.26135220% (T1 5.3%, match=True)
+L2: N= 190 (paper  190, diff  +0) | C_km=32223.233276 (F1 32223, match=True) | D_km=849972.929534 | rate=3.79108936% (T1 3.8%, match=True)
+L3: N= 112 (paper  112, diff  +0) | C_km=10639.902969 (F1 10640, match=True) | D_km=503760.362810 | rate=2.11209610% (T1 2.1%, match=True)
+Unadj reduction L1 vs C: [11.520532386375%, 11.520532386376%] (paper 11.6%, in +/-0.05 pp=False)
+Unadj reduction L2 vs C: [36.245749162354%, 36.245749162355%] (paper 36.4%, in +/-0.05 pp=False)
+Unadj reduction L3 vs C: [64.481157853738%, 64.481157853739%] (paper 64.5%, in +/-0.05 pp=True)
+
+=== 3. AIRCRAFT-TYPE ADJUSTED MAIN ESTIMATES (2363 CSV) ===
+Adj L1 vs C: weights=(B772:1037/2363, B77W:421/2363, B788:662/2363, B789:243/2363) | C_adj=5.97390555% | L1_adj=5.28057241% | red_adj=[11.606027780788%, 11.606027780789%] (paper 11.6%, rounds_to_paper=True)
+Adj L2 vs C: weights=(B772:650/1338, B77W:281/1338, B788:318/1338, B789:89/1338) | C_adj=5.95291461% | L2_adj=4.19761367% | red_adj=[29.486412150830%, 29.486412150831%] (paper 29.5%, rounds_to_paper=True)
+Adj L3 vs C: weights=(B772:619/1260, B77W:275/1260, B788:288/1260, B789:78/1260) | C_adj=5.94613026% | L3_adj=2.25966844% | red_adj=[61.997663319729%, 61.997663319730%] (paper 62.0%, rounds_to_paper=True)
+
+=== 4. DECISIVE 41-ROW TEST (+24 C, +17 T1only; D>0, C>=0) ===
+-- Standard (+/-0.5 km, +/-0.05 pp) --
+Printed C rate interval:      [5.8500000000%, 5.9500000000%]
+CSV C + F1 C strict upper:    lam_C < 5.9464210019%
+Fixed L2 rate + L2 reduction: [5.9561498160%, 5.9655221996%]
+Fixed L3 rate + L3 reduction: [5.9411985896%, 5.9579579651%]
+Feasible WITH F1? False | Feasible WITHOUT F1 (Table 1 only)? False
+-- Doubled  (+/-1.0 km, +/-0.10 pp) --
+Printed C rate interval:      [5.8000000000%, 6.0000000000%]
+CSV C + F1 C strict upper:    lam_C < 5.9464309352%
+Fixed L2 rate + L2 reduction: [5.9514746591%, 5.9702194612%]
+Fixed L3 rate + L3 reduction: [5.9328542096%, 5.9663731599%]
+Feasible WITH F1? False | Feasible WITHOUT F1 (Table 1 only)? True
+
+=== 5. STRONGEST COUNTEREXAMPLE ATTEMPT (14 OF 15 CONSTRAINTS SATISFIED) ===
+Add 24 C rows (each D=100 km, C=0 km => dD_C=2400 km) and 17 T1only rows (each D=432.679857 km, C=0 km => dD_L1=7355.557570 km):
+lam_C=5.94357644% (ok) | lam_L1=5.25412158% (ok) | R_L1=11.60000000% (ok) | R_L3=64.46422253% (ok) | R_L2=36.21535124% (FAILS [36.35%, 36.45%])
+
+=== 6. JOURNAL TABLES ALONE (NO CSV): SYNTHETIC ILLUSTRATION ONLY ===
+SYNTHETIC C : N=1172 | C=299317 km | D=5034768.713204 km | rate=5.945000% | red=---
+SYNTHETIC L1: N=1232 | C=281214 km | D=5351360.608944 km | rate=5.255000% | red=11.606392%
+SYNTHETIC L2: N= 190 | C=32223 km | D=852234.858503 km | rate=3.781000% | red=36.400336%
+SYNTHETIC L3: N= 112 | C=10640 km | D=504265.402844 km | rate=2.110000% | red=64.507990%
+SYNTHETIC disjoint check: T3(0<=c<=d:True), T2only(c=21583, d=347969.456, 0<=c<=d:True), T1only(c=248991, d=4499125.750, 0<=c<=d:True)
+
+=== 7. STRESS-TEST MINIMUM SYMMETRIC HALF-WIDTHS h (PERCENTAGE POINTS) ===
+7a. Fixed CSV L2 & L3 reductions only (exact rational):
+h_1 = 7260845769409681768983051864008524609 / 168509447886022346013023461085479181902
+h_1 in [0.0430886568112241, 0.0430886568112242] pp
+7b. Fixed CSV L2 & L3 + all Table 1 percentages +/- h (NO F1, exact quadratic):
+Equation: 84997292953428391490000h^2 + 5907311860263273208555000h + (-328849068395656314292400) = 0
+h_2 in [0.0556236229967011, 0.0556236229967012] pp
+7c. Fixed CSV L2 & L3 with C rate capped at 5.95% (NO F1, exact rational):
+h_2_fixedC = 585576768037540293542 / 5057338930728989293655
+h_2_fixedC in [0.1157875270094133, 0.1157875270094134] pp
+7d. Full 41-row system WITH F1 fixed at +/-0.5 km (strict rational infimum):
+h_3_05km = 3921412068136921371556989989887987189 / 25441177233587802569808075000000000000
+h_3_05km in [0.1541364234890757, 0.1541364234890758] pp
+7e. Full 41-row system WITH F1 scaled as 10*h km (strict quadratic infimum):
+h_3_scaled in [0.1539150868274426, 0.1539150868274427] pp
+7f. Paper Table 1 + Table F1 alone without CSV (exact quadratic minimum):
+h_paper = -1943/20 + sqrt(151145)/4 in [0.0434282757841606, 0.0434282757841607] pp
