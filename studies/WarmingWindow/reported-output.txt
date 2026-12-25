@@ -1,0 +1,99 @@
+=== 1. INPUT VERIFICATION ===
+Embedded ASCII bytes : 5589 (expected 5589)
+Embedded ASCII SHA256: d89a48f5907997984c211d2813e388c1421552b9082f277f033dedfae7569665
+Checksum match       : True
+Total monthly points : 489 (1985-12 to 2026-08)
+=== 2. DUAL SLIDER BASELINE REPLICATION ===
+2015-12 Slider (1985-12..2015-12, N=361):
+Slope              : 0.0014767433112772 degC/mo (0.1772091974 degC/decade)
+Intercept (x=0)    : 0.5022163818925329 degC
+Fit at x=360 (end) : 1.0338439739523424 degC
+Fit at x=361 (gtt) : 1.0353207172636196 degC (public=1.0353207172859555, diff=-2.234e-11)
+Continuous x*      : 675.6648975403 months from 1985-12
+Primary crossing   : 2042-04 (public=2042-03, diff=+1 mo, aligned<=1mo=True)
+2026-08 Slider (1996-08..2026-08, N=361):
+Slope              : 0.0022415949872107 degC/mo (0.2689913985 degC/decade)
+Intercept (x=0)    : 0.6271090672882262 degC
+Fit at x=360 (end) : 1.4340832626840725 degC
+Fit at x=361 (gtt) : 1.4363248576712833 degC (public=1.4363248578427643, diff=-1.715e-10)
+Continuous x*      : 389.4061762682 months from 1996-08
+Primary crossing   : 2029-02 (public=2029-01, diff=+1 mo, aligned<=1mo=True)
+=== 3. FIXED-WINDOW CONTIGUOUS 12-MONTH LEAVE-OUT AUDIT (350 WINDOWS) ===
+Hypothesis verdict   : FALSIFIED (18 / 350 blocks cross >= 2030-01)
+Flipping block span  : 2023-02..2024-01 (id=318) to 2024-07..2025-06 (id=335)
+Earliest 12m crossing: 2028-05 (x*=380.696595, omit 1997-09..1998-08, slope=0.286582/dec)
+Latest 12m crossing  : 2030-09 (x*=408.317161, omit 2023-07..2024-06, slope=0.252124/dec)
+12m slope range      : 0.252124 to 0.286582 degC/decade
+Saved 350-window CSV : window_table_12m.csv (39244 bytes, SHA256=6e1efcf37651e40f791646596e596287a1ee5ce01479377fa47c6fc32637197b)
+Crossing month histogram across 350 12-month blocks:
+2028-05:   2
+2028-06:  11
+2028-07:  11
+2028-08:  13
+2028-09:   4
+2028-10:   2
+2028-11:  45
+2028-12:  42
+2029-01:  53
+2029-02:  65
+2029-03:  15
+2029-04:  27
+2029-05:  15
+2029-06:  10
+2029-07:   7
+2029-08:   5
+2029-09:   1
+2029-10:   3
+2029-12:   1
+2030-01:   2
+2030-03:   1
+2030-04:   3
+2030-05:   3
+2030-06:   2
+2030-07:   3
+2030-08:   3
+2030-09:   1
+All 18 flipping 12-month blocks:
+id=318; omit 2023-02..2024-01; mean=1.5185; b=0.259075/dec; end=1.413085; x*=400.257752; cross=2030-01
+id=319; omit 2023-03..2024-02; mean=1.5616; b=0.256605/dec; end=1.407869; x*=403.084676; cross=2030-04
+id=320; omit 2023-04..2024-03; mean=1.5797; b=0.255573/dec; end=1.405731; x*=404.262622; cross=2030-05
+id=321; omit 2023-05..2024-04; mean=1.6088; b=0.253937/dec; end=1.402280; x*=406.178550; cross=2030-07
+id=322; omit 2023-06..2024-05; mean=1.6302; b=0.252757/dec; end=1.399798; x*=407.572161; cross=2030-08
+id=323; omit 2023-07..2024-06; mean=1.6421; b=0.252124/dec; end=1.398484; x*=408.317161; cross=2030-09
+id=324; omit 2023-08..2024-07; mean=1.6383; b=0.252416/dec; end=1.399136; x*=407.951167; cross=2030-08
+id=325; omit 2023-09..2024-08; mean=1.6384; b=0.252468/dec; end=1.399285; x*=407.870534; cross=2030-08
+id=326; omit 2023-10..2024-09; mean=1.6216; b=0.253524/dec; end=1.401568; x*=406.590682; cross=2030-07
+id=327; omit 2023-11..2024-10; mean=1.6173; b=0.253788/dec; end=1.402195; x*=406.245717; cross=2030-07
+id=328; omit 2023-12..2024-11; mean=1.6068; b=0.254446/dec; end=1.403644; x*=405.442888; cross=2030-06
+id=329; omit 2024-01..2024-12; mean=1.5996; b=0.254884/dec; end=1.404640; x*=404.895810; cross=2030-05
+id=330; omit 2024-02..2025-01; mean=1.6070; b=0.254408/dec; end=1.403724; x*=405.411537; cross=2030-06
+id=331; omit 2024-03..2025-02; mean=1.5918; b=0.255395/dec; end=1.405846; x*=404.239252; cross=2030-05
+id=332; omit 2024-04..2025-03; mean=1.5853; b=0.255841/dec; end=1.406832; x*=403.699693; cross=2030-04
+id=333; omit 2024-05..2025-04; mean=1.5795; b=0.256282/dec; end=1.407783; x*=403.179101; cross=2030-04
+id=334; omit 2024-06..2025-05; mean=1.5694; b=0.257047/dec; end=1.409386; x*=402.302311; cross=2030-03
+id=335; omit 2024-07..2025-06; mean=1.5527; b=0.258278/dec; end=1.411937; x*=400.915328; cross=2030-01
+=== 4. COMPLETE CONTIGUOUS SCAN L = 1..60 & SHORTEST FLIP CERTIFICATE ===
+Total regressions L=1..60 : 19890
+Global slope range L=1..60: 0.224872 to 0.294393 degC/decade (all strictly positive)
+Shortest flip length L*   : 6 months (2 minimal certificates)
+Certificate omit 2023-09..2024-02 (id=325): b=0.002153670080/mo (0.25844041/dec), a=0.636461603633, end_fit=1.4117828325, x*=400.96131916 -> 2030-01
+Omitted values: 1.74132277 1.70007874 1.74413247 1.77500039 1.65795704 1.76933476
+Certificate omit 2023-10..2024-03 (id=326): b=0.002156149115/mo (0.25873789/dec), a=0.636238401892, end_fit=1.4124520834, x*=400.60383209 -> 2030-01
+Omitted values: 1.70007874 1.74413247 1.77500039 1.65795704 1.76933476 1.67727989
+=== 5. LEVERAGE, FULCRUM, & SINGLE-MONTH INFLUENCE ===
+Zero-influence fulcrum x  : 128.1391 (near 2007-04)
+Right/left leverage ratio : 1.8094x (0.012385 vs 0.006844)
+Top single-month delay    : omit 2023-12 (obs=1.7750, resid=+0.4126) -> dx*=+1.9957 mo
+Top single-month advance  : omit 2022-11 (obs=1.0525, resid=-0.2807) -> dx*=-1.2536 mo
+=== 6. ALTERNATIVE DEFINITIONS & ROUNDING ROBUSTNESS CHECKS ===
+Primary (361, int, ceil) ; s2015=2042-04; s2026=2029-02; 12m_flips=18/350; range=2028-05..2030-09; shortest_L=6
+DayMid (first mid >= 1.5); s2015=2042-04; s2026=2029-02; 12m_flips=18/350; range=2028-05..2030-09; shortest_L=6
+DayMid (calendar month)  ; s2015=2042-04; s2026=2029-01; 12m_flips=17/350; range=2028-05..2030-08; shortest_L=6
+Day15th (first 15 >= 1.5); s2015=2042-04; s2026=2029-02; 12m_flips=18/350; range=2028-05..2030-09; shortest_L=6
+Day1st (first 1st >= 1.5); s2015=2042-04; s2026=2029-02; 12m_flips=18/350; range=2028-05..2030-09; shortest_L=6
+Day1st (calendar month)  ; s2015=2042-03; s2026=2029-01; 12m_flips=16/350; range=2028-04..2030-08; shortest_L=7
+360-month (drop earliest); s2015=2042-06; s2026=2029-02; 12m_flips=18/349; range=2028-05..2030-09; shortest_L=6
+Nearest month (round x*) ; s2015=2042-04; s2026=2029-01; 12m_flips=17/350; range=2028-05..2030-08; shortest_L=6
+gtt.json shifted (ceil-1); s2015=2042-03; s2026=2029-01; 12m_flips=16/350; range=2028-04..2030-08; shortest_L=7
+Max +/-0.5e-8 rounding shift (12m): 4.979e-06 mo (any L=1..60 flip change: False)
+Closest L=1..60 block to x*=400.0 : dist=0.010032 mo vs bound 4.416e-06 mo

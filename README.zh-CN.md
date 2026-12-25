@@ -2,7 +2,15 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**35 个专题**
+**37 个专题**
+
+## 1.5°C 外推日期
+
+[哥白尼趋势图中，2029 年跨越 1.5°C 的读数有多稳？](studies/WarmingWindow/README.zh-CN.md) · 350 次连续留出一年观测的检验中，18 次将外推日期推到 2030 年。所有估计的升温趋势仍为正。
+
+## 数据中心与分类电价
+
+[早期数据中心大州的居民电价比企业涨得更快吗？](studies/DataCenterPrices/README.zh-CN.md) · 居民自身涨价和相对企业的涨价指向不同方向。脚本长度相差 7 字节，结果待复核。
 
 ## 茂纳罗亚 CO₂ 预报
 
