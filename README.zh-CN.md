@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**41 个专题**
+**42 个专题**
+
+## 大气滞留比例
+
+- [大气二氧化碳激增，排放滞留比例也破纪录了吗？](studies/AirborneFraction/README.zh-CN.md) · 纳入 2025 年后，在 3 至 10 年的八种时段中，没有一个时段的大气滞留比例超过此前同长度的全部时段。只比较互不重叠的时段时，八年期有条件地例外。
 
 ## 厄尔尼诺的大气信号
 

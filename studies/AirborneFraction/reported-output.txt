@@ -1,0 +1,13 @@
+* **Dataset & Budget Identity Check**: Total years loaded: 67 (1959 to 2025); Max budget identity residual |(F - C + L) - (G + O + S) - B|: 5.600e-14.
+ * **Primary Run (target_end=2025, T<=2024, subtract_cement=True, x in [0.7, 1.3])**:
+   * k=3 (2023-2025): EMPTY | max_lower: x > 2.239111839601 (vs 1987-1989) | min_upper: x < -13.159469716299 (vs 2022-2024)
+   * k=4 (2022-2025): EMPTY | max_lower: x > 1.911959843925 (vs 1977-1980) | min_upper: x < -34.861680346109 (vs 2021-2024)
+   * k=5 (2021-2025): EMPTY | max_lower: x > 1.451858774109 (vs 1977-1981) | min_upper: x < -27.024493776335 (vs 2020-2024)
+   * k=6 (2020-2025): EMPTY | max_lower: x > 19.878042890842 (vs 2019-2024) | min_upper: None
+   * k=7 (2019-2025): EMPTY | max_lower: x > 5.966806017432 (vs 2018-2024) | min_upper: None
+   * k=8 (2018-2025): EMPTY | max_lower: x > 5.767590960162 (vs 2017-2024) | min_upper: None
+   * k=9 (2017-2025): EMPTY | max_lower: x > 1.738571551874 (vs 2015-2023) | min_upper: x < -36.909972375253 (vs 2016-2024)
+   * k=10 (2016-2025): EMPTY | max_lower: x > 38.267472782697 (vs 2015-2024) | min_upper: None
+ * **Non-Overlapping Run (target_end=2025, T<=2025-k, subtract_cement=True)**: EMPTY for k \in \{3, 4, 5, 6, 7, 9, 10\}; (1.1297094728, 1.3000000000] for k = 8 (binding rival 1977-1984).
+ * **2024-Ending Run (target_end=2024, T<=2023, subtract_cement=True)**: EMPTY for k \in \{3, 4, 6\}; (1.1359208105, 1.3000000000] (k=5), (1.2118774976, 1.3000000000] (k=7), (1.0473171122, 1.3000000000] (k=8), (1.0192520500, 1.3000000000] (k=9), (1.1330088523, 1.3000000000] (k=10).
+ * **No-Cement Run (target_end=2025, T<=2024, subtract_cement=False)**: EMPTY for all k \in \{3, \dots, 10\} (and (1.2096363555, 1.3000000000] at k=8 when additionally restricted to T \le 2017).

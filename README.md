@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**41 studies**
+**42 studies**
+
+## Airborne fraction
+
+- [Did the share of CO₂ left in the air set a record?](studies/AirborneFraction/README.md) · None of the eight periods ending in 2025 set a record for the fraction of emissions remaining in the atmosphere. Excluding overlapping periods changes the answer in one eight-year scenario.
 
 ## El Niño in the atmosphere
 
