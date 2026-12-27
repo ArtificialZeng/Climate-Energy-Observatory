@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**42 studies**
+**43 studies**
+
+## Antarctic sea ice
+
+[Can earlier years reproduce recent seasons?](studies/AntarcticSeasonalShape/README.md) · Preliminary. The best fit misses by 45,307 km² in one month. The tolerance also flags 13 of 18 historical controls. The script export is incomplete.
 
 ## Airborne fraction
 

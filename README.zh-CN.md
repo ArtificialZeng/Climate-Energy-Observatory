@@ -2,7 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**42 个专题**
+**43 个专题**
+
+## 南极海冰
+
+[历史年份能拼出近十年的海冰季节曲线吗？](studies/AntarcticSeasonalShape/README.zh-CN.md) · 初步记录。最优拟合仍有一个月相差 45,307 平方公里。18 个历史对照中也有 13 个超界。脚本导出不完整。
 
 ## 大气滞留比例
 
