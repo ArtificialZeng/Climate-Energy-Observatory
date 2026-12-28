@@ -2,7 +2,24 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
-**43 个专题**
+## 公开数据研究记录
+
+**8 个专题 · 24 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-climate-energy-observatory)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [可再生电力与煤电的交点](studies/PowerTransitions/README.zh-CN.md) | 按 Ember 年表，中国以外市场合计可再生发电量自 2020 年起高于煤电，全球在 2025 年超过。 | [124](studies/PowerTransitions/README.zh-CN.md#r124) · [126](studies/PowerTransitions/README.zh-CN.md#r126) · [176](studies/PowerTransitions/README.zh-CN.md#r176) · [177](studies/PowerTransitions/README.zh-CN.md#r177) |
+| [电力贸易、化石发电与排放](studies/PowerMix/README.zh-CN.md) | 全球化石发电量下降 38 太瓦时，印度下降 52 太瓦时。印度以外合计增加 14 太瓦时。 | [189](studies/PowerMix/README.zh-CN.md#r189) · [190](studies/PowerMix/README.zh-CN.md#r190) · [223](studies/PowerMix/README.zh-CN.md#r223) · [254](studies/PowerMix/README.zh-CN.md#r254) |
+| [算力的用水、用电与排放](studies/ComputingFootprint/README.zh-CN.md) | Meta 数据中心施工项目约占 2024 至 2025 年施工与运营合计取水增量的 85%。 | [123](studies/ComputingFootprint/README.zh-CN.md#r123) · [156](studies/ComputingFootprint/README.zh-CN.md#r156) · [178](studies/ComputingFootprint/README.zh-CN.md#r178) · [217](studies/ComputingFootprint/README.zh-CN.md#r217) |
+| [南极冰量与排冰量](studies/IceBalance/README.zh-CN.md) | 南极陆地冰盖 2023 年比 2020 年多出的年均冰量，到 2024 年已全部回落。2025 年全年仍低于起点。 | [154](studies/IceBalance/README.zh-CN.md#r154) · [204](studies/IceBalance/README.zh-CN.md#r204) |
+| [火灾、高温与甲烷监测](studies/EnvironmentalMonitoring/README.zh-CN.md) | 1997 至 2016 年的 19 次相邻年度比较中，两版全球火灾碳排放估计有 7 次升降相反。 | [181](studies/EnvironmentalMonitoring/README.zh-CN.md#r181) · [215](studies/EnvironmentalMonitoring/README.zh-CN.md#r215) · [247](studies/EnvironmentalMonitoring/README.zh-CN.md#r247) |
+| [航空燃料与乙醇掺混](studies/TransportFuels/README.zh-CN.md) | 原料来自中国的航油约占欧盟供应商申报的可持续航油增量的 65.9%，同期申报覆盖面也在扩大。 | [145](studies/TransportFuels/README.zh-CN.md#r145) · [146](studies/TransportFuels/README.zh-CN.md#r146) · [249](studies/TransportFuels/README.zh-CN.md#r249) |
+| [不同情景下的铜与石墨需求](studies/MineralScenarios/README.zh-CN.md) | 2050 年两种情景的清洁能源用铜相差 3,013 千吨，总需求仅相差 494 千吨。 | [238](studies/MineralScenarios/README.zh-CN.md#r238) · [239](studies/MineralScenarios/README.zh-CN.md#r239) |
+| [塑料生产与包装回收](studies/PlasticsFlow/README.zh-CN.md) | 2022 至 2024 年，欧洲以外化石基塑料年产量的增量约为欧洲减量的 7.3 倍。 | [162](studies/PlasticsFlow/README.zh-CN.md#r162) · [258](studies/PlasticsFlow/README.zh-CN.md#r258) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
+**此前收录的 43 个专题**
 
 ## 南极海冰
 
