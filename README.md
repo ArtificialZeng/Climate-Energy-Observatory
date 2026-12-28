@@ -2,7 +2,24 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
-**43 studies**
+## Public data notes
+
+**8 studies · 24 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-climate-energy-observatory)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [When renewables overtake coal](studies/PowerTransitions/README.md) | In Ember’s annual series, renewable generation exceeded coal across markets outside China from 2020. The global total crossed in 2025, when renewables led by 184.73 TWh. | [124](studies/PowerTransitions/README.md#r124) · [126](studies/PowerTransitions/README.md#r126) · [176](studies/PowerTransitions/README.md#r176) · [177](studies/PowerTransitions/README.md#r177) |
+| [Electricity trade, fossil generation and emissions](studies/PowerMix/README.md) | India generated 52 terawatt-hours less electricity from fossil fuels in 2025 than in 2024, according to Ember’s estimates. Worldwide, fossil generation fell by 38 TWh. Across all economies outside India, including China, it rose by a net 14 TWh. | [189](studies/PowerMix/README.md#r189) · [190](studies/PowerMix/README.md#r190) · [223](studies/PowerMix/README.md#r223) · [254](studies/PowerMix/README.md#r254) |
+| [Water, power and emissions from computing](studies/ComputingFootprint/README.md) | Construction accounted for about 85% of the increase in combined construction and operating water withdrawals at Meta data centres from 2024 to 2025. | [123](studies/ComputingFootprint/README.md#r123) · [156](studies/ComputingFootprint/README.md#r156) · [178](studies/ComputingFootprint/README.md#r178) · [217](studies/ComputingFootprint/README.md#r217) |
+| [Antarctic ice mass and discharge](studies/IceBalance/README.md) | By 2024 the Antarctic ice sheet had lost the entire increase in annual mean mass recorded between 2020 and 2023. The 2025 mean remained below the 2020 baseline. | [154](studies/IceBalance/README.md#r154) · [204](studies/IceBalance/README.md#r204) |
+| [What fire, heat and methane records measure](studies/EnvironmentalMonitoring/README.md) | Was more carbon released by fires in 1998 than in 1997? Version 4s of the Global Fire Emissions Database (GFED) puts 1997 higher, at 3.03 versus 2.89 petagrams of carbon. Version 5.1 puts 1998 higher, at 4.44 versus 3.95. That swap also changes which year tops the estimates for 1997–2016. | [181](studies/EnvironmentalMonitoring/README.md#r181) · [215](studies/EnvironmentalMonitoring/README.md#r215) · [247](studies/EnvironmentalMonitoring/README.md#r247) |
+| [Aviation fuels and ethanol blending](studies/TransportFuels/README.md) | Fuel made from Chinese feedstocks accounted for about 65.9% of the increase in sustainable aviation fuel reported by EU suppliers. Supplier reporting coverage rose from 67% to nearly 90%. | [145](studies/TransportFuels/README.md#r145) · [146](studies/TransportFuels/README.md#r146) · [249](studies/TransportFuels/README.md#r249) |
+| [Copper and graphite demand across scenarios](studies/MineralScenarios/README.md) | The IEA’s High Demand Scenario (HDS) puts 2050 copper use for clean energy 3,013 kilotonnes above the Stated Policies Scenario (STEPS). Other uses come in 2,519 kilotonnes lower, offsetting 83.60% of that gap. The comparable share in 2040 is 71.68%. | [238](studies/MineralScenarios/README.md#r238) · [239](studies/MineralScenarios/README.md#r239) |
+| [Plastic production and packaging recovery](studies/PlasticsFlow/README.md) | From 2022 to 2024, annual fossil-based plastic production fell 3.9 million tonnes in Europe and rose 28.6 million tonnes elsewhere, about 7.3 times the European decline. | [162](studies/PlasticsFlow/README.md#r162) · [258](studies/PlasticsFlow/README.md#r258) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
+**43 earlier studies**
 
 ## Antarctic sea ice
 
